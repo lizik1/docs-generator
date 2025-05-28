@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<!-- aurora-controls-appbar.qdoc -->
+  <meta name="description" content="Styled container for organizing navigation in applications.">
+  <title>AppBar QML Type | Aurora Controls QML Module 1.0</title>
+</head>
+<body>
+<header class="header" id="qtdocheader">
+  <div class="breadcrumb toolblock">
+    <ul>
+      <!--  Breadcrumbs go here -->
+<li><a href="aurora-controls.html">Aurora Controls QML Module</a></li>
+<li><a href="aurora-controls-qmlmodule.html" translate="no">QML Types</a></li>
+<li>AppBar</li>
+    </ul>
+  </div>
+</header>
+<main class="content mainContent">
+<div class="sidebar">
+<div class="toc">
+<h3 id="toc">Contents</h3>
+<ul>
+<li class="level1"><a href="#properties">Properties</a></li>
+<li class="level1"><a href="#signals">Signals</a></li>
+<li class="level1"><a href="#methods">Methods</a></li>
+<li class="level1"><a href="#details">Detailed Description</a></li>
+<li class="level2"><a href="#context-hint">Context Hint</a></li>
+<li class="level2"><a href="#controls-positioning">Controls Positioning</a></li>
+<li class="level2"><a href="#header-block">Header block</a></li>
+</ul>
+</div>
+<div class="sidebar-content" id="sidebar-content"></div></div>
+<h1 class="title" translate="no">AppBar QML Type</h1>
+<!-- $$$AppBar-brief -->
+<p>Styled container for organizing navigation in applications. <a href="#details">More...</a></p>
+<!-- @@@AppBar -->
+<div class="table"><table class="alignedsummary requisites" translate="no">
+<tr><td class="memItemLeft rightAlign topAlign"> Import Statement:</td><td class="memItemRight bottomAlign"> <code translate="no">import Aurora.Controls 1.0</code></td></tr>
+</table></div>
+<ul>
+<li><a href="aurora-controls-appbar-members.html">List of all members, including inherited members</a></li>
+</ul>
+<h2 id="properties">Properties</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#background-prop" translate="no">background</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#content-prop" translate="no">content</a></b> : list&lt;Item&gt;</li>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#divider-prop" translate="no">divider</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#headerClickable-prop" translate="no">headerClickable</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#headerText-prop" translate="no">headerText</a></b> : string</li>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#iconContainer-prop" translate="no">iconContainer</a></b><ul>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#iconContainer.backgroundColor-prop" translate="no">iconContainer.backgroundColor</a></b> : color</li>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#iconContainer.imageItem-prop" translate="no">iconContainer.imageItem</a></b> : Image</li>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#iconContainer.radius-prop" translate="no">iconContainer.radius</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#iconContainer.textItem-prop" translate="no">iconContainer.textItem</a></b> : Text</li>
+</ul>
+</li>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#maximumHeaderWidth-prop" translate="no">maximumHeaderWidth</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#minimumHeaderWidth-prop" translate="no">minimumHeaderWidth</a></b> : real</li>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#monochrome-prop" translate="no">monochrome</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#opened-prop" translate="no">opened</a></b> : bool</li>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#subHeaderText-prop" translate="no">subHeaderText</a></b> : string</li>
+</ul>
+<h2 id="signals">Signals</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#headerClicked-signal" translate="no">headerClicked</a></b>()</li>
+</ul>
+<h2 id="methods">Methods</h2>
+<ul>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#close-method" translate="no">close</a></b>()</li>
+<li class="fn" translate="no"><b><a href="aurora-controls-appbar.html#open-method" translate="no">open</a></b>()</li>
+</ul>
+<!-- $$$AppBar-description -->
+<h2 id="details">Detailed Description</h2>
+<p>AppBar is a styled component for organizing navigation in applications. AppBar consists of the <a href="aurora-controls-appbar.html#header-block" translate="no">Header block</a>, the controls block and the <a href="aurora-controls-appbar.html#context-hint" translate="no">Context Hint</a>. The header block is optional, to see more: <a href="aurora-controls-appbar.html#header-block" translate="no">Header block</a>. The controls block is used to layout AppBar controls (<a href="aurora-controls-appbarbutton.html" translate="no">AppBarButton</a>, <a href="aurora-controls-appbarspacer.html" translate="no">AppBarSpacer</a>, <a href="aurora-controls-appbarsearchfield.html" translate="no">AppBarSearchField</a>) which can be added into it. Note that adding other types of controls results in undefined behavior. The <a href="aurora-controls-appbar.html#context-hint" translate="no">Context Hint</a> is used to display hint when the corresponding controls are focused by Pulley gesture.</p>
+<p class="centerAlign"><img src="images/appbar_scheme.png" alt="&quot;AppBar scheme&quot;" /></p><h3 id="context-hint">Context Hint</h3>
+<p>Some description can be specified for the AppBar element, which will be displayed when the element is focused by Pulley gesture. To do this, set the property <code translate="no">context</code> of the element with the desired description.</p>
+<p>The example below demonstrates AppBar containing <a href="aurora-controls-appbarbutton.html" translate="no">AppBarButton</a> with a <a href="aurora-controls-appbar.html#context-hint" translate="no">Context Hint</a>:</p>
+<pre class="qml" translate="no">import Sailfish.Silica 1.0
+import Aurora.Controls 1.0
+
+<span class="type">Page</span> {
+    <span class="type"><a href="aurora-controls-appbar.html" translate="no">AppBar</a></span> {
+        <span class="type"><a href="aurora-controls-appbarspacer.html" translate="no">AppBarSpacer</a></span> {}
+
+        <span class="type"><a href="aurora-controls-appbarbutton.html" translate="no">AppBarButton</a></span> {
+            <span class="name">context</span>: <span class="string">&quot;Print document&quot;</span>
+
+            <span class="name">icon</span>.source: <span class="string">&quot;image://theme/icon-m-print&quot;</span>
+        }
+    }
+}</pre>
+<p>When the button is focused by the gesture, a floating rectangle with &quot;Print document&quot; label will be displayed below the AppBar.</p>
+<h3 id="controls-positioning">Controls Positioning</h3>
+<p>Controls positioning in the AppBar is achieved by using a combination of <a href="aurora-controls-appbarspacer.html" translate="no">AppBarSpacer</a> and others interactive controls. The whole available space inside the AppBar is divided equally between all <a href="aurora-controls-appbarspacer.html" translate="no">AppBarSpacer</a> instances. All AppBarSpacers dynamically change their width, to fill the available space execept AppBarSpacers with defined <a href="aurora-controls-appbarspacer.html#fixedWidth-prop" translate="no">AppBarSpacer::fixedWidth</a>.</p>
+<p class="centerAlign"><img src="images/appbar_spacers.png" alt="&quot;AppBar spacers examlple&quot;" /></p><h3 id="header-block">Header block</h3>
+<p>The header block consists of the <a href="aurora-controls-appbar.html#iconContainer-prop" translate="no">AppBar::iconContainer</a>, the title and the subtitle. For example, the header block can be useful for showing title of a page or showing a contact with an avatar. The header block could be clickable and width of the block could be limited by <a href="aurora-controls-appbar.html#maximumHeaderWidth-prop" translate="no">AppBar::maximumHeaderWidth</a> and <a href="aurora-controls-appbar.html#minimumHeaderWidth-prop" translate="no">AppBar::minimumHeaderWidth</a>.</p>
+<p>The example below demonstrates AppBar containing icon, icon background and header text:</p>
+<pre class="qml" translate="no">import Sailfish.Silica 1.0
+import Aurora.Controls 1.0
+
+<span class="type">Page</span> {
+    <span class="type"><a href="aurora-controls-appbar.html" translate="no">AppBar</a></span> {
+        <span class="name">headerText</span>: <span class="string">&quot;Header text&quot;</span>
+        <span class="name">iconContainer</span>.background: <span class="name">Theme</span>.<span class="name">rgba</span>(<span class="name">Theme</span>.<span class="name">highlightColor</span>, <span class="name">Theme</span>.<span class="name">opacityHigh</span>)
+        <span class="name">iconContainer</span>.imageItem.source: <span class="string">&quot;image://theme/icon-splus-contact&quot;</span>
+    }
+}</pre>
+<p class="centerAlign"><img src="images/appbar_header_block_scheme.png" alt="&quot;Header block schematic view&quot;" /></p><p><b>See also </b><a href="aurora-controls-appbarbutton.html" translate="no">AppBarButton</a> and <a href="aurora-controls-appbarspacer.html" translate="no">AppBarSpacer</a>.</p>
+<!-- @@@AppBar -->
+<h2>Property Documentation</h2>
+<!-- $$$background -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="background-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">background</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-bool.html" translate="no">bool</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This property holds whether the <a href="aurora-controls-appbar.html" translate="no">AppBar</a> background is enabled. When this property is <code translate="no">true</code> the <a href="aurora-controls-appbar.html" translate="no">AppBar</a> background becomes visible. The default value is <code translate="no">false</code>.</p>
+<p><b>See also </b><a href="aurora-controls-appbar.html#monochrome-prop" translate="no">AppBar::monochrome</a>.</p>
+</div></div><!-- @@@background -->
+<br/>
+<!-- $$$content -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="content-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">content</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-list.html" translate="no">list</a></span>&lt;<span class="type"><a href="https://doc.qt.io/qt/qml-qtquick-item.html" translate="no">Item</a></span>&gt;</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This property contains the list of <a href="aurora-controls-appbar.html" translate="no">AppBar</a> controls.</p>
+</div></div><!-- @@@content -->
+<br/>
+<!-- $$$divider -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="divider-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">divider</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-bool.html" translate="no">bool</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This property holds visibility of the <a href="aurora-controls-appbar.html" translate="no">AppBar</a> bottom line.</p>
+<p>The default value is <code translate="no">true</code>.</p>
+</div></div><!-- @@@divider -->
+<br/>
+<!-- $$$headerClickable -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="headerClickable-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">headerClickable</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-bool.html" translate="no">bool</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This property holds whether header block is clickable. When this property is <code translate="no">true</code> the color of header and subheader text become Theme.primary. Default value is c false.</p>
+<p><b>See also </b><a href="aurora-controls-appbar.html#headerClicked-signal" translate="no">AppBar::headerClicked</a>().</p>
+</div></div><!-- @@@headerClickable -->
+<br/>
+<!-- $$$headerText -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="headerText-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">headerText</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-string.html" translate="no">string</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This property holds header text.</p>
+</div></div><!-- @@@headerText -->
+<br/>
+<!-- $$$iconContainer -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="even" id="iconContainer-prop"><th class="centerAlign"><p><b>iconContainer group</b></p></th></tr>
+<tr valign="top" class="odd" id="iconContainer.backgroundColor-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">iconContainer.backgroundColor</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-color.html" translate="no">color</a></span></p></td></tr>
+<tr valign="top" class="odd" id="iconContainer.imageItem-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">iconContainer.imageItem</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-qtquick-image.html" translate="no">Image</a></span></p></td></tr>
+<tr valign="top" class="odd" id="iconContainer.radius-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">iconContainer.radius</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+<tr valign="top" class="odd" id="iconContainer.textItem-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">iconContainer.textItem</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-qtquick-text.html" translate="no">Text</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>The iconContainer group has several properties to configure special container before header text. Size of the container is Theme.iconSizeMedium.</p>
+<p>AppBar::iconContainer.backgroundColor holds background color of iconContainer block. The default value is &quot;transparent&quot;.</p>
+<p>AppBar::iconContainer.radius holds radius of the container background. The default value is Theme.iconSizeMedium / 2.</p>
+<p>AppBar::iconContainer.imageItem readonly property holds image item centered on the container.</p>
+<p>AppBar::iconContainer.textItem readonly property holds text item with predefined style centered on the container.</p>
+</div></div><!-- @@@iconContainer -->
+<br/>
+<!-- $$$maximumHeaderWidth -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="maximumHeaderWidth-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">maximumHeaderWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This property holds maximum width of the <a href="aurora-controls-appbar.html#header-block" translate="no">Header block</a>. The content of the <a href="aurora-controls-appbar.html#header-block" translate="no">Header block</a> exceeded the limit will be clipped.</p>
+<p><b>See also </b><a href="aurora-controls-appbar.html#minimumHeaderWidth-prop" translate="no">AppBar::minimumHeaderWidth</a>.</p>
+</div></div><!-- @@@maximumHeaderWidth -->
+<br/>
+<!-- $$$minimumHeaderWidth -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="minimumHeaderWidth-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">minimumHeaderWidth</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-real.html" translate="no">real</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This property holds minimum width of the <a href="aurora-controls-appbar.html#header-block" translate="no">Header block</a>. If this property more than zero and the <a href="aurora-controls-appbar.html#header-block" translate="no">Header block</a> has visible content, the block will not be narrower than this value.</p>
+<div class="admonition note">
+<p><b>Note: </b>If <a href="aurora-controls-appbar.html#headerClickable-prop" translate="no">AppBar::headerClickable</a> is true then AppBar::minimumHeaderWidth could not be less than Theme.iconSizeMedium.</p>
+</div>
+<p><b>See also </b><a href="aurora-controls-appbar.html#maximumHeaderWidth-prop" translate="no">AppBar::maximumHeaderWidth</a>.</p>
+</div></div><!-- @@@minimumHeaderWidth -->
+<br/>
+<!-- $$$monochrome -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="monochrome-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">monochrome</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-bool.html" translate="no">bool</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This property holds whether the <a href="aurora-controls-appbar.html" translate="no">AppBar</a> background color is monochrome. If this property is <code translate="no">true</code> the <a href="aurora-controls-appbar.html" translate="no">AppBar</a> background color becomes monochrome and colored otherwise.</p>
+<div class="admonition note">
+<p><b>Note: </b>This property only takes effect if <a href="aurora-controls-appbar.html#background-prop" translate="no">AppBar::background</a> is true. The default value is <code translate="no">false</code>.</p>
+</div>
+<p><b>See also </b><a href="aurora-controls-appbar.html#background-prop" translate="no">AppBar::background</a>.</p>
+</div></div><!-- @@@monochrome -->
+<br/>
+<!-- $$$opened -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="opened-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">opened</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-bool.html" translate="no">bool</a></span> <code class="details extra" translate="no">[read-only]</code></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This property holds whether the <a href="aurora-controls-appbar.html" translate="no">AppBar</a> is open.</p>
+<p><b>See also </b><a href="aurora-controls-appbar.html#open-method" translate="no">AppBar::open</a> and <a href="aurora-controls-appbar.html#close-method" translate="no">AppBar::close</a>.</p>
+</div></div><!-- @@@opened -->
+<br/>
+<!-- $$$subHeaderText -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="subHeaderText-prop">
+<td class="tblQmlPropNode"><p>
+<span class="name">subHeaderText</span> : <span class="type"><a href="https://doc.qt.io/qt/qml-string.html" translate="no">string</a></span></p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This property holds subheader text.</p>
+</div></div><!-- @@@subHeaderText -->
+<br/>
+<h2>Signal Documentation</h2>
+<!-- $$$headerClicked[overload1]$$$headerClicked -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="headerClicked-signal">
+<td class="tblQmlFuncNode"><p>
+<span class="name">headerClicked</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>This signal emitted when header block has been clicked. This signal is emitted only when <a href="aurora-controls-appbar.html#headerClickable-prop" translate="no">AppBar::headerClickable</a> is true.</p>
+<div class="admonition note"><p><b>Note: </b>The corresponding handler is <code translate="no">onHeaderClicked</code>.</p>
+</div><p><b>See also </b><a href="aurora-controls-appbar.html#headerClickable-prop" translate="no">AppBar::headerClickable</a> and <a href="https://doc.qt.io/qt/qml-qtquick-mousearea.html#clicked-signal" translate="no">MouseArea::clicked</a>().</p>
+</div></div><!-- @@@headerClicked -->
+<br/>
+<h2>Method Documentation</h2>
+<!-- $$$close[overload1]$$$close -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="close-method">
+<td class="tblQmlFuncNode"><p>
+<span class="name">close</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Hides the <a href="aurora-controls-appbar.html" translate="no">AppBar</a>.</p>
+<div class="admonition note">
+<p><b>Note: </b>This function has no effect if the <a href="aurora-controls-appbar.html" translate="no">AppBar</a> is placed into <a href="aurora-controls-splitview.html" translate="no">SplitView</a> with multiple visible pages. In this case, the Appbar is always open.</p>
+</div>
+</div></div><!-- @@@close -->
+<br/>
+<!-- $$$open[overload1]$$$open -->
+<div class="qmlitem"><div class="qmlproto" translate="no">
+<div class="table"><table class="qmlname">
+<tr valign="top" class="odd" id="open-method">
+<td class="tblQmlFuncNode"><p>
+<span class="name">open</span>()</p></td></tr>
+</table></div></div>
+<div class="qmldoc"><p>Shows the <a href="aurora-controls-appbar.html" translate="no">AppBar</a> to the user.</p>
+<div class="admonition note">
+<p><b>Note: </b>This function has no effect if the <a href="aurora-controls-appbar.html" translate="no">AppBar</a> is placed into <a href="aurora-controls-splitview.html" translate="no">SplitView</a> with multiple visible pages. In this case, the Appbar is always open.</p>
+</div>
+</div></div><!-- @@@open -->
+<br/>
+  <div class="ft">
+    <span></span>
+  </div>
+</main> 
+<footer class="footer">
+  <p><abbr title="Copyright">&copy; </abbr>2022–2024 Open Mobile Platform LLC.</p>
+  <p> All other trademarks are property of their respective owners.</p>
+</footer>
+</body>
+</html>

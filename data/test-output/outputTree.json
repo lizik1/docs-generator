@@ -1,0 +1,1240 @@
+{
+  "type": "root",
+  "value": "root",
+  "children": [
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "AppBar",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "SilicaItem",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "Aurora.Controls",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "aurora-controls-containers",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "Styled container for organizing navigation in applications.\n\n    AppBar is a styled component for organizing navigation in applications. AppBar consists of the \\l {Header block},\n    the controls block and the \\l {Context Hint}. The header block is optional, to see more: \\l {Header block}.\n    The controls block is used to layout AppBar controls (AppBarButton, AppBarSpacer, AppBarSearchField) which can be\n    added into it. Note that adding other types of controls results in undefined behavior. The \\l {Context Hint} is used\n    to display hint when the corresponding controls are focused by Pulley gesture.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "appbar_scheme.png \"AppBar scheme\"",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "Context Hint\n\n    Some description can be specified for the AppBar element, which will be displayed when the element is focused by\n    Pulley gesture. To do this, set the property \\c context of the element with the desired description.\n\n    The example below demonstrates AppBar containing AppBarButton with a \\l {Context Hint}:",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "import Sailfish.Silica 1.0\n    import Aurora.Controls 1.0\n\n    Page {\n        AppBar {\n            AppBarSpacer {}\n\n            AppBarButton {\n                context: \"Print document\"\n\n                icon.source: \"image://theme/icon-m-print\"\n            }\n        }\n    }",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "When the button is focused by the gesture, a floating rectangle with \"Print document\" label will be displayed below\n    the AppBar.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "Controls Positioning\n\n    Controls positioning in the AppBar is achieved by using a combination of AppBarSpacer and others interactive controls.\n    The whole available space inside the AppBar is divided equally between all AppBarSpacer instances. All AppBarSpacers\n    dynamically change their width, to fill the available space execept AppBarSpacers with defined AppBarSpacer::fixedWidth.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "appbar_spacers.png \"AppBar spacers examlple\"",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "Header block\n\n    The header block consists of the AppBar::iconContainer, the title and the subtitle. For example, the header block can be\n    useful for showing title of a page or showing a contact with an avatar. The header block could be clickable and width of\n    the block could be limited by AppBar::maximumHeaderWidth and AppBar::minimumHeaderWidth.\n\n    The example below demonstrates AppBar containing icon, icon background and header text:",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "import Sailfish.Silica 1.0\n    import Aurora.Controls 1.0\n\n    Page {\n        AppBar {\n            headerText: \"Header text\"\n            iconContainer.background: Theme.rgba(Theme.highlightColor, Theme.opacityHigh)\n            iconContainer.imageItem.source: \"image://theme/icon-splus-contact\"\n        }\n    }",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "appbar_header_block_scheme.png \"Header block schematic view\"",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "SeeAlso",
+          "value": null,
+          "children": [
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBarButton",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBarSpacer",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlProperty",
+          "value": null,
+          "children": [
+            {
+              "type": "Type",
+              "value": "list<Item>",
+              "children": []
+            },
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "AppBar",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "content",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "This property contains the list of AppBar controls.",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlProperty",
+          "value": null,
+          "children": [
+            {
+              "type": "Type",
+              "value": "bool",
+              "children": []
+            },
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "AppBar",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "opened",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "This property holds whether the AppBar is open.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "SeeAlso",
+          "value": null,
+          "children": [
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBar",
+                      "children": []
+                    },
+                    {
+                      "type": "NameNode",
+                      "value": "open",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBar",
+                      "children": []
+                    },
+                    {
+                      "type": "NameNode",
+                      "value": "close",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "groupNode",
+          "value": "iconContainer",
+          "children": [
+            {
+              "type": "QmlProperty",
+              "value": null,
+              "children": [
+                {
+                  "type": "Type",
+                  "value": "color",
+                  "children": []
+                },
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBar",
+                      "children": []
+                    },
+                    {
+                      "type": "NameNode",
+                      "value": "iconContainer.backgroundColor",
+                      "children": []
+                    },
+                    {
+                      "type": "groupNode",
+                      "value": "iconContainer",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "QmlProperty",
+              "value": null,
+              "children": [
+                {
+                  "type": "Type",
+                  "value": "real",
+                  "children": []
+                },
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBar",
+                      "children": []
+                    },
+                    {
+                      "type": "NameNode",
+                      "value": "iconContainer.radius",
+                      "children": []
+                    },
+                    {
+                      "type": "groupNode",
+                      "value": "iconContainer",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "QmlProperty",
+              "value": null,
+              "children": [
+                {
+                  "type": "Type",
+                  "value": "Image",
+                  "children": []
+                },
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBar",
+                      "children": []
+                    },
+                    {
+                      "type": "NameNode",
+                      "value": "iconContainer.imageItem",
+                      "children": []
+                    },
+                    {
+                      "type": "groupNode",
+                      "value": "iconContainer",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "QmlProperty",
+              "value": null,
+              "children": [
+                {
+                  "type": "Type",
+                  "value": "Text",
+                  "children": []
+                },
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBar",
+                      "children": []
+                    },
+                    {
+                      "type": "NameNode",
+                      "value": "iconContainer.textItem",
+                      "children": []
+                    },
+                    {
+                      "type": "groupNode",
+                      "value": "iconContainer",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "The iconContainer group has several properties to configure special container before header text.\n    Size of the container is Theme.iconSizeMedium.\n\n    AppBar::iconContainer.backgroundColor holds background color of iconContainer block. The default value is \"transparent\".\n\n    AppBar::iconContainer.radius holds radius of the container background. The default value is Theme.iconSizeMedium / 2.\n\n    AppBar::iconContainer.imageItem readonly property holds image item centered on the container.\n\n    AppBar::iconContainer.textItem readonly property holds text item with predefined style centered on the container.",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlProperty",
+          "value": null,
+          "children": [
+            {
+              "type": "Type",
+              "value": "real",
+              "children": []
+            },
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "AppBar",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "maximumHeaderWidth",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "This property holds maximum width of the \\l {Header block}. The content  of the  \\l {Header block} exceeded the\n    limit  will be clipped.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "SeeAlso",
+          "value": null,
+          "children": [
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBar",
+                      "children": []
+                    },
+                    {
+                      "type": "NameNode",
+                      "value": "minimumHeaderWidth",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlProperty",
+          "value": null,
+          "children": [
+            {
+              "type": "Type",
+              "value": "real",
+              "children": []
+            },
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "AppBar",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "minimumHeaderWidth",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "This property holds minimum width of the \\l {Header block}. If this property more than zero and the \\l {Header block}\n    has visible content, the block will not be narrower than this value.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Note",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "If AppBar::headerClickable is true then AppBar::minimumHeaderWidth could not be less than Theme.iconSizeMedium.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "SeeAlso",
+          "value": null,
+          "children": [
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBar",
+                      "children": []
+                    },
+                    {
+                      "type": "NameNode",
+                      "value": "maximumHeaderWidth",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlProperty",
+          "value": null,
+          "children": [
+            {
+              "type": "Type",
+              "value": "bool",
+              "children": []
+            },
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "AppBar",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "background",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "This property holds whether the AppBar background is enabled. When this property is \\c true\n    the AppBar background becomes visible.\n    The default value is \\c false.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "SeeAlso",
+          "value": null,
+          "children": [
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBar",
+                      "children": []
+                    },
+                    {
+                      "type": "NameNode",
+                      "value": "monochrome",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlProperty",
+          "value": null,
+          "children": [
+            {
+              "type": "Type",
+              "value": "bool",
+              "children": []
+            },
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "AppBar",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "monochrome",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "This property holds whether the AppBar background color is monochrome. If this property is \\c\n    true the AppBar background color becomes monochrome and colored otherwise.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Note",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "This property only takes effect if AppBar::background is true.\n    The default value is \\c false.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "SeeAlso",
+          "value": null,
+          "children": [
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBar",
+                      "children": []
+                    },
+                    {
+                      "type": "NameNode",
+                      "value": "background",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlProperty",
+          "value": null,
+          "children": [
+            {
+              "type": "Type",
+              "value": "bool",
+              "children": []
+            },
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "AppBar",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "divider",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "This property holds visibility of the AppBar bottom line.\n\n    The default value is \\c true.",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlProperty",
+          "value": null,
+          "children": [
+            {
+              "type": "Type",
+              "value": "string",
+              "children": []
+            },
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "AppBar",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "headerText",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "This property holds header text.",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlProperty",
+          "value": null,
+          "children": [
+            {
+              "type": "Type",
+              "value": "string",
+              "children": []
+            },
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "AppBar",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "subHeaderText",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "This property holds subheader text.",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlProperty",
+          "value": null,
+          "children": [
+            {
+              "type": "Type",
+              "value": "bool",
+              "children": []
+            },
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "AppBar",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "headerClickable",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "This property holds whether header block is clickable. When this property is \\c true the color of\n    header and subheader text become Theme.primary. Default value is \\c false.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "SeeAlso",
+          "value": null,
+          "children": [
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBar",
+                      "children": []
+                    },
+                    {
+                      "type": "NameNode",
+                      "value": "headerClicked",
+                      "children": [
+                        {
+                          "type": "LeftBracketNode",
+                          "value": "(",
+                          "children": []
+                        },
+                        {
+                          "type": "RightBracketNode",
+                          "value": ")",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlSignal",
+          "value": null,
+          "children": [
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "AppBar",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "headerClicked",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": ")\n\n    This signal emitted when header block has been clicked. This signal is emitted only when\n    AppBar::headerClickable is true.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "SeeAlso",
+          "value": null,
+          "children": [
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBar",
+                      "children": []
+                    },
+                    {
+                      "type": "NameNode",
+                      "value": "headerClickable",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "MouseArea",
+                      "children": []
+                    },
+                    {
+                      "type": "NameNode",
+                      "value": "clicked",
+                      "children": [
+                        {
+                          "type": "LeftBracketNode",
+                          "value": "(",
+                          "children": []
+                        },
+                        {
+                          "type": "RightBracketNode",
+                          "value": ")",
+                          "children": []
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlMethod",
+          "value": null,
+          "children": [
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "AppBar",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "open",
+                  "children": []
+                },
+                {
+                  "type": "LeftBracketNode",
+                  "value": "(",
+                  "children": []
+                },
+                {
+                  "type": "RightBracketNode",
+                  "value": ")",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "Shows the AppBar to the user.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Note",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "This function has no effect if the AppBar is placed into SplitView with multiple visible pages.\n    In this case, the Appbar is always open.",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlMethod",
+          "value": null,
+          "children": [
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "AppBar",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "close",
+                  "children": []
+                },
+                {
+                  "type": "LeftBracketNode",
+                  "value": "(",
+                  "children": []
+                },
+                {
+                  "type": "RightBracketNode",
+                  "value": ")",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "Hides the AppBar.",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Note",
+          "value": null,
+          "children": [
+            {
+              "type": "Text",
+              "value": "This function has no effect if the AppBar is placed into SplitView with multiple visible pages.\n    In this case, the Appbar is always open.",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
