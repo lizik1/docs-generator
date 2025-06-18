@@ -9,9 +9,9 @@ export function extractProperties(tree: Node): ObjectType[] | undefined {
         let type: string | null = null;
         let scope: string | null = null;
         let group: string | null = null;
-        let desc: string  | null = null;
-        let sa: string | null = null;
-        let note: string | null = null;
+        let desc: Node | null = null;
+        let sa: Node | null = null;
+        let note: Node | null = null;
 
         if (node.type === nodeNames.block) {
             const groupNode = node.children?.find(c => c.type === nodeNames.groupNode)
@@ -27,7 +27,9 @@ export function extractProperties(tree: Node): ObjectType[] | undefined {
                         scope = (fullNameNode.children?.find(c => c.type === nodeNames.scopeNameNode))?.value ?? null;
                     }
 
-                    desc = node.children?.find(c => c.type === nodeNames.description)?.children.find(c => c.type === nodeNames.text)?.value  ?? null;
+                    desc = node.children?.find(c => c.type === nodeNames.description) ?? null;
+                    note = node.children?.find(c => c.type === nodeNames.note) ?? null;
+                    sa = node.children?.find(c => c.type === nodeNames.seeAlso) ?? null;
 
                     const currentGroup = properties.find(property => property.group === group);
                     if (group && currentGroup) {
@@ -53,7 +55,9 @@ export function extractProperties(tree: Node): ObjectType[] | undefined {
                         scope = (fullNameNode.children?.find(c => c.type === nodeNames.scopeNameNode))?.value ?? null
                     }
                 }
-                desc = node.children?.find(c => c.type === nodeNames.description)?.children.find(c => c.type === nodeNames.text)?.value ?? null;
+                desc = node.children?.find(c => c.type === nodeNames.description) ?? null;
+                note = node.children?.find(c => c.type === nodeNames.note) ?? null;
+                sa = node.children?.find(c => c.type === nodeNames.seeAlso) ?? null;
 
                 if (name && type && scope) {
                     properties.push({ objects: [{ name: name, type: type, scope: scope }], group: group, description: desc, sa: sa, note: note });
@@ -72,5 +76,5 @@ export function extractProperties(tree: Node): ObjectType[] | undefined {
     recurse(tree);
 
     return properties.length > 0 ? properties : undefined;
-;
+    ;
 }

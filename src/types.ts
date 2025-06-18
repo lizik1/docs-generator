@@ -1,9 +1,10 @@
+import { Node } from "./AST/node"
 
 export type ObjectType = {
     objects: Object[]
-    description?: string | null,
-    sa?: SaType[] | null,
-    note?: string | null,
+    description?: Node | null,
+    sa?: Node | null,
+    note?: Node | null,
     group?: string | null
 }
 

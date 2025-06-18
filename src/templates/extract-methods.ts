@@ -1,5 +1,5 @@
 import { ObjectType } from "../types";
-import { Node, nodeNames } from "../AST/node"
+import { Node, nodeNames, TextNode } from "../AST/node"
 
 export function extractMethods(tree: Node): ObjectType[] | undefined {
     const methods: ObjectType[] = [];
@@ -10,9 +10,9 @@ export function extractMethods(tree: Node): ObjectType[] | undefined {
         let lb: string | null = null;
         let rb: string | null = null;
         let group: string | null = null;
-        let desc: string | null = null;
-        let sa: string | null = null;
-        let note: string | null = null;
+        let desc: Node | null = null;
+        let sa: Node | null = null;
+        let note: Node | null = null;
 
         if (node.type === nodeNames.block) {
             const groupNode = node.children?.find(c => c.type === nodeNames.groupNode)
@@ -29,7 +29,10 @@ export function extractMethods(tree: Node): ObjectType[] | undefined {
                         rb = (fullNameNode.children?.find(c => c.type === nodeNames.rightBracketNode))?.value ?? null;
                     }
 
-                    desc = node.children?.find(c => c.type === nodeNames.description)?.children.find(c => c.type === nodeNames.text)?.value ?? null;
+                    desc = node.children?.find(c => c.type === nodeNames.description) ?? null;
+                    note = node.children?.find(c => c.type === nodeNames.note) ?? null;
+                    sa = node.children?.find(c => c.type === nodeNames.seeAlso) ?? null;
+
 
                     const currentGroup = methods.find(method => method.group === group);
                     if (group && currentGroup) {
@@ -50,14 +53,18 @@ export function extractMethods(tree: Node): ObjectType[] | undefined {
                 if (qmlMethod) {
                     const fullNameNode = qmlMethod.children?.find(c => c.type === nodeNames.fullObjectName);
                     if (fullNameNode && fullNameNode.children) {
-                        name = (fullNameNode.children?.find(c => c.type === nodeNames.nameNode))?.value ?? null
-                        scope = (fullNameNode.children?.find(c => c.type === nodeNames.scopeNameNode))?.value ?? null
+                        name = (fullNameNode.children?.find(c => c.type === nodeNames.nameNode))?.value ?? null;
+                        scope = (fullNameNode.children?.find(c => c.type === nodeNames.scopeNameNode))?.value ?? null;
+                        lb = (fullNameNode.children?.find(c => c.type === nodeNames.leftBracketNode))?.value ?? null;
+                        rb = (fullNameNode.children?.find(c => c.type === nodeNames.rightBracketNode))?.value ?? null;
                     }
                 }
-                desc = node.children?.find(c => c.type === nodeNames.description)?.children.find(c => c.type === nodeNames.text)?.value ?? null;
+                desc = node.children?.find(c => c.type === nodeNames.description) ?? null;
+                note = node.children?.find(c => c.type === nodeNames.note) ?? null;
+                sa = node.children?.find(c => c.type === nodeNames.seeAlso) ?? null;
 
                 if (name && scope) {
-                    methods.push({ objects: [{ name: name, scope: scope }], group: group, description: desc, sa: sa, note: note });
+                    methods.push({ objects: [{ name: name, scope: scope, lb: lb, rb: rb }], group: group, description: desc, sa: sa, note: note });
                 }
             }
         }

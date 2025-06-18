@@ -13,7 +13,7 @@ export function readFile(filePath: string): string {
 }
 
 export function downloadFile(content: string, fileName: string, filePath = "") {
-const dir = path.dirname(filePath);
+  const dir = path.dirname(filePath);
   if (!fs.existsSync(dir)) {
     fs.mkdirSync(dir, { recursive: true });
   }
@@ -25,7 +25,13 @@ const dir = path.dirname(filePath);
   });
 }
 
-export const changeFileExtension = (filename: string, newExtension: string) => {
+export function changeFileExtension(filename: string, newExtension: string) {
   const basename = path.basename(filename, path.extname(filename));
   return `${basename}.${newExtension}`;
+}
+
+export function dedent(str: string) {
+  const lines = str.split('\n');
+  const dedentedLines = lines.map((line: string) => line.trimStart())
+  return dedentedLines.join('\n');
 }

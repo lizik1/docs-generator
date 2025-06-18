@@ -1,5 +1,6 @@
 import { ObjectType } from "../types";
 import { Node, nodeNames } from "../AST/node"
+import { linksMap } from "../parser";
 
 export function extractSignals(tree: Node): ObjectType[] | undefined {
     const signals: ObjectType[] = [];
@@ -7,10 +8,12 @@ export function extractSignals(tree: Node): ObjectType[] | undefined {
     function recurse(node: Node) {
         let name: string | null = null;
         let scope: string | null = null;
+        let lb: string | null = null;
+        let rb: string | null = null;
         let group: string | null = null;
-        let desc: string | null = null;
-        let sa: string | null = null;
-        let note: string | null = null;
+        let desc: Node | null = null;
+        let sa: Node | null = null;
+        let note: Node | null = null;
 
         if (node.type === nodeNames.block) {
             const groupNode = node.children?.find(c => c.type === nodeNames.groupNode)
@@ -18,14 +21,18 @@ export function extractSignals(tree: Node): ObjectType[] | undefined {
             if (groupNode) {
                 const qmlSignals = groupNode.children?.filter(c => c.type === nodeNames.qmlSignal)
                 qmlSignals.map((qmlSignal) => {
-
                     const fullNameNode = qmlSignal.children?.find(c => c.type === nodeNames.fullObjectName);
                     if (fullNameNode && fullNameNode.children) {
                         name = (fullNameNode.children?.find(c => c.type === nodeNames.nameNode))?.value ?? null;
                         scope = (fullNameNode.children?.find(c => c.type === nodeNames.scopeNameNode))?.value ?? null;
+                        lb = (fullNameNode.children?.find(c => c.type === nodeNames.leftBracketNode))?.value ?? null;
+                        rb = (fullNameNode.children?.find(c => c.type === nodeNames.rightBracketNode))?.value ?? null;
                     }
 
-                    desc = node.children?.find(c => c.type === nodeNames.description)?.children.find(c => c.type === nodeNames.text)?.value ?? null;
+                    desc = node.children?.find(c => c.type === nodeNames.description) ?? null;
+                    note = node.children?.find(c => c.type === nodeNames.note) ?? null;
+                    sa = node.children?.find(c => c.type === nodeNames.seeAlso) ?? null;
+
 
                     const currentGroup = signals.find(signal => signal.group === group);
                     if (group && currentGroup) {
@@ -33,7 +40,7 @@ export function extractSignals(tree: Node): ObjectType[] | undefined {
                     }
                     else {
                         if (name && scope) {
-                            signals.push({ objects: [{ name: name, scope: scope }], group: group, description: desc, sa: sa, note: note });
+                            signals.push({ objects: [{ name: name, scope: scope, lb: lb, rb: rb }], group: group, description: desc, sa: sa, note: note });
                         }
                     }
 
@@ -48,16 +55,19 @@ export function extractSignals(tree: Node): ObjectType[] | undefined {
                     if (fullNameNode && fullNameNode.children) {
                         name = (fullNameNode.children?.find(c => c.type === nodeNames.nameNode))?.value ?? null
                         scope = (fullNameNode.children?.find(c => c.type === nodeNames.scopeNameNode))?.value ?? null
+                        lb = (fullNameNode.children?.find(c => c.type === nodeNames.leftBracketNode))?.value ?? null;
+                        rb = (fullNameNode.children?.find(c => c.type === nodeNames.rightBracketNode))?.value ?? null;
                     }
                 }
-                desc = node.children?.find(c => c.type === nodeNames.description)?.children.find(c => c.type === nodeNames.text)?.value ?? null;
+                desc = node.children?.find(c => c.type === nodeNames.description) ?? null;
+                note = node.children?.find(c => c.type === nodeNames.note) ?? null;
+                sa = node.children?.find(c => c.type === nodeNames.seeAlso) ?? null;
 
                 if (name && scope) {
-                    signals.push({ objects: [{ name: name, scope: scope }], group: group, description: desc, sa: sa, note: note });
+                    signals.push({ objects: [{ name: name, scope: scope, lb: lb, rb: rb }], group: group, description: desc, sa: sa, note: note });
                 }
             }
         }
-
 
         if (node.children) {
             for (const child of node.children) {

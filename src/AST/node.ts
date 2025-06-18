@@ -102,8 +102,8 @@ export class NoteNode extends Node {
 }
 
 export class TextNode extends Node {
-    constructor(text: string) {
-        super(nodeNames.text, text);
+    constructor(type: string, text: string) {
+        super(type, text);
     }
 }
 
