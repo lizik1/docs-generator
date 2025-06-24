@@ -12,7 +12,6 @@ export const tokenTypesList = {
     "blockStart": new TokenType("blockStart", new RegExp(`^\\/\\*!`)),
     "blockEnd": new TokenType("blockEnd", new RegExp(`^\\*\\/`)),
     "space": new TokenType("space", new RegExp(`^\\s+`)),
-    // "lineBreak": new TokenType("lineBreak", "[\\n]"),
     // "tab": new TokenType("tab", "[\\t]"),
     // "carriageReturn": new TokenType("carriageReturn", "[\\r]"),
     "qmlProperty": new TokenType("qmlProperty", new RegExp(`^\\\\qmlproperty`)),

@@ -1,6 +1,6 @@
 import Token from "./token";
 import TokenType, { tokenTypesList, tokenNames } from "./token-type";
-import { Node, BlockNode, DescriptionNode, ScopeNameNode, QmlPropertyNode, ReferenceNode, SeeAlsoNode, TextNode, LeftBracketNode, RightBracketNode, QmlSignalNode, FullObjectNameNode, TypeNode, NameNode, NoteNode, GroupNode, QmlMethodNode } from "./AST/node";
+import { Node, BlockNode, DescriptionNode, ScopeNameNode, QmlPropertyNode, ReferenceNode, SeeAlsoNode, TextNode, LeftBracketNode, RightBracketNode, QmlSignalNode, FullObjectNameNode, TypeNode, NameNode, NoteNode, GroupNode, QmlMethodNode, QmlTypeNode, Sections2Node, Section2Node, BriefNode, Sections1Node, InheritsfNode, InQmlModuleNode, InGroupNode } from "./AST/node";
 
 
 export const linksMap: { [key: string]: { name: string, scope?: string, type: string, lb: string | null, rb: string | null } } = {};
@@ -16,10 +16,9 @@ export default class Parser {
     scope: any = {};
     root: Node;
 
-
-    constructor(tokens: Token[]) {
+    constructor(tokens: Token[], libName: string) {
         this.tokens = tokens;
-        this.root = new Node('root', 'root');
+        this.root = new Node('root', libName);
     }
 
     skipSpace(): void {
@@ -51,6 +50,16 @@ export default class Parser {
         return token;
     }
 
+    isTokenAllowed(token: Token): boolean {
+        return (
+            token.type.name === tokenNames.c ||
+            token.type.name === tokenNames.l ||
+            token.type.name === tokenNames.image ||
+            token.type.name === tokenNames.qml ||
+            token.type.name === tokenNames.endqml
+        );
+    }
+
     parse(): Node {
         while (this.pos < this.tokens.length) {
             const token = this.tokens[this.pos];
@@ -68,6 +77,8 @@ export default class Parser {
         this.require(tokenTypesList.blockStart);
         const blockNode = new BlockNode();
         let groupNode = null;
+        let sections1Node = new Sections1Node();
+        let sections2Node = new Sections2Node();
         while (this.pos < this.tokens.length) {
             const token = this.tokens[this.pos];
 
@@ -130,13 +141,45 @@ export default class Parser {
             }
 
 
-            else if (!token.text.startsWith('\\') || token.type.name === tokenNames.c || token.type.name === tokenNames.l) {
+            else if (!token.text.startsWith('\\') || this.isTokenAllowed(token)) {
                 const descriptionNode = this.parseDescription();
                 blockNode.addChild(descriptionNode);
             }
             else if (token.type.name === tokenNames.note) {
                 const noteNode = this.parseNote();
                 blockNode.addChild(noteNode);
+            }
+
+            else if (token.type.name === tokenNames.qmlType) {
+                const qmlTypeNode = this.parseQmlType();
+                blockNode.addChild(qmlTypeNode);
+            }
+
+            else if (token.type.name === tokenNames.inherits) {
+                const inheritsfNode = this.parseInherits();
+                blockNode.addChild(inheritsfNode);
+            }
+
+            else if (token.type.name === tokenNames.inQmlModule) {
+                const inQmlModuleNode = this.parseInQmlModule();
+                blockNode.addChild(inQmlModuleNode);
+            }
+
+            else if (token.type.name === tokenNames.inGroup) {
+                const inGroupNode = this.parseInGroup();
+                blockNode.addChild(inGroupNode);
+            }
+
+            else if (token.type.name === tokenNames.brief) {
+                const briefNode = this.parseBrief();
+                blockNode.addChild(briefNode);
+            }
+
+            else if (token.type.name === tokenNames.section2) {
+                const section2Node = this.parseSection2();
+                sections2Node.addChild(section2Node);
+                blockNode.addChild(sections2Node);
+
             }
 
             // пока пропускаем то, что не знаем
@@ -146,6 +189,98 @@ export default class Parser {
         }
 
         return blockNode;
+    }
+
+    parseInherits() {
+        this.require(tokenTypesList.inherits);
+        const inheritsNode = new InheritsfNode();
+        const fullObjectNameNode = new FullObjectNameNode();
+        const objectName = this.require(tokenTypesList.word);
+
+        fullObjectNameNode.addChild(new NameNode(objectName.text));
+        inheritsNode.addChild(fullObjectNameNode);
+        return inheritsNode;
+    }
+
+    parseInQmlModule() {
+        this.require(tokenTypesList.inQmlModule);
+        const inQmlModuleNode = new InQmlModuleNode();
+        const fullObjectNameNode = new FullObjectNameNode();
+        const objectName = this.require(tokenTypesList.word);
+
+        fullObjectNameNode.addChild(new NameNode(objectName.text));
+        inQmlModuleNode.addChild(fullObjectNameNode);
+        return inQmlModuleNode;
+    }
+
+    parseInGroup() {
+        this.require(tokenTypesList.inGroup);
+        const inGroupNode = new InGroupNode();
+        const fullObjectNameNode = new FullObjectNameNode();
+        const objectName = this.require(tokenTypesList.word);
+
+        fullObjectNameNode.addChild(new NameNode(objectName.text));
+        inGroupNode.addChild(fullObjectNameNode);
+        return inGroupNode;
+    }
+
+    parseQmlType(): QmlTypeNode {
+        this.require(tokenTypesList.qmlType);
+        const qmlTypeNode = new QmlTypeNode();
+
+        const fullObjectNameNode = new FullObjectNameNode();
+        const objectName = this.require(tokenTypesList.word);
+
+        fullObjectNameNode.addChild(new NameNode(objectName.text));
+        qmlTypeNode.addChild(fullObjectNameNode);
+
+        return qmlTypeNode;
+    }
+
+    parseBrief(): BriefNode {
+        this.require(tokenTypesList.brief);
+        const briefNode = new BriefNode();
+        while (this.pos < this.tokens.length) {
+            const token = this.tokens[this.pos];
+            if (this.isTokenAllowed(token)) {
+                this.pos++;
+                briefNode.addChild(new TextNode(token.type.name, token.text));
+                continue;
+            }
+            else if ((token.text.startsWith('\\')) || token.type.name === tokenNames.blockEnd || token.text.startsWith('\n')) {
+                break;
+            }
+            briefNode.addChild(new TextNode(token.type.name, token.text));
+            this.pos++;
+        }
+        return briefNode;
+    }
+
+    parseSection2(): Sections2Node {
+        this.require(tokenTypesList.section2);
+        const section2Node = new Section2Node();
+        const nameParts = [];
+        let token = this.tokens[this.pos]
+        while (true) {
+            token = this.tokens[this.pos]
+
+            if (token.text.startsWith('\n')) {
+                break
+            }
+            nameParts.push(token.text);
+            this.pos++;
+        }
+
+        const fullObjectNameNode = new FullObjectNameNode();
+        const objectName = nameParts.join('').trim();
+        fullObjectNameNode.addChild(new NameNode(objectName));
+        section2Node.addChild(fullObjectNameNode);
+
+        if (!token.text.startsWith('\\') || this.isTokenAllowed(token)) {
+            const descriptionNode = this.parseDescription();
+            section2Node.addChild(descriptionNode);
+        }
+        return section2Node;
     }
 
 
@@ -292,7 +427,7 @@ export default class Parser {
 
         while (this.pos < this.tokens.length) {
             const token = this.tokens[this.pos];
-            if (token.type.name === tokenNames.c || token.type.name === tokenNames.l) {
+            if (this.isTokenAllowed(token)) {
                 this.pos++;
                 noteNode.addChild(new TextNode(token.type.name, token.text));
 
@@ -346,20 +481,18 @@ export default class Parser {
         const descriptionNode = new DescriptionNode();
         while (this.pos < this.tokens.length) {
             const token = this.tokens[this.pos];
-            if (token.type.name === tokenNames.c || token.type.name === tokenNames.l) {
+            if (this.isTokenAllowed(token)) {
                 this.pos++;
                 descriptionNode.addChild(new TextNode(token.type.name, token.text));
-
-                // descriptionText += token.text;
                 continue;
             }
             else if ((token.text.startsWith('\\')) || token.type.name === tokenNames.blockEnd) {
                 break;
             }
-            else if (descriptionNode.children.length === 0 && token.type.name === tokenNames.space) {
-                this.pos++;
-                continue;
-            }
+            // else if (descriptionNode.children.length === 0 && token.type.name === tokenNames.space) {
+            //     this.pos++;
+            //     continue;
+            // }
             descriptionNode.addChild(new TextNode(token.type.name, token.text));
             this.pos++;
         }

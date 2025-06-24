@@ -4,17 +4,25 @@ export const nodeNames = {
     qmlSignal: "QmlSignal",
     qmlMethod: "QmlMethod",
     type: "Type",
+    inherits: 'Inherits',
+    inqmlmodule: 'Inqmlmodule',
+    ingroup: 'Ingroup',
     fullObjectName: "FullObjectName",
     scopeNameNode: "ScopeNameNode",
     nameNode: "NameNode",
     description: "Description",
+    brief: 'Brief',
     note: "Note",
     text: "Text",
     seeAlso: "SeeAlso",
     reference: "Reference",
     leftBracketNode: "LeftBracketNode",
     rightBracketNode: "RightBracketNode",
-    groupNode: 'groupNode'
+    groupNode: 'groupNode',
+    qmlType: 'qmlType',
+    sections2: 'Sections2',
+    section2: 'Section2'
+
 }
 
 export class Node {
@@ -38,6 +46,48 @@ export class BlockNode extends Node {
         super(nodeNames.block);
     }
 }
+
+export class Sections2Node extends Node {
+    constructor() {
+        super(nodeNames.sections2);
+    }
+}
+
+export class Section2Node extends Node {
+    constructor() {
+        super(nodeNames.section2);
+    }
+}
+
+
+export class InheritsfNode extends Node {
+    constructor() {
+        super(nodeNames.inherits);
+    }
+}
+
+export class InQmlModuleNode extends Node {
+    constructor() {
+        super(nodeNames.inqmlmodule);
+    }
+}
+export class InGroupNode extends Node {
+    constructor() {
+        super(nodeNames.ingroup);
+    }
+}
+export class Sections1Node extends Node {
+    constructor() {
+        super(nodeNames.sections2);
+    }
+}
+
+export class Section1Node extends Node {
+    constructor() {
+        super(nodeNames.section2);
+    }
+}
+
 
 export class GroupNode extends Node {
     constructor(name: string) {
@@ -64,6 +114,14 @@ export class QmlMethodNode extends Node {
     }
 }
 
+
+export class QmlTypeNode extends Node {
+    constructor() {
+        super(nodeNames.qmlType);
+    }
+}
+
+
 export class TypeNode extends Node {
     constructor(typeName: string) {
         super(nodeNames.type, typeName);
@@ -88,6 +146,11 @@ export class NameNode extends Node {
     }
 }
 
+export class BriefNode extends Node {
+    constructor() {
+        super(nodeNames.brief);
+    }
+}
 
 export class DescriptionNode extends Node {
     constructor() {

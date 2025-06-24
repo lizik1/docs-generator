@@ -54,13 +54,14 @@ export function extractProperties(tree: Node): ObjectType[] | undefined {
                         name = (fullNameNode.children?.find(c => c.type === nodeNames.nameNode))?.value ?? null
                         scope = (fullNameNode.children?.find(c => c.type === nodeNames.scopeNameNode))?.value ?? null
                     }
-                }
-                desc = node.children?.find(c => c.type === nodeNames.description) ?? null;
-                note = node.children?.find(c => c.type === nodeNames.note) ?? null;
-                sa = node.children?.find(c => c.type === nodeNames.seeAlso) ?? null;
 
-                if (name && type && scope) {
-                    properties.push({ objects: [{ name: name, type: type, scope: scope }], group: group, description: desc, sa: sa, note: note });
+                    desc = node.children?.find(c => c.type === nodeNames.description) ?? null;
+                    note = node.children?.find(c => c.type === nodeNames.note) ?? null;
+                    sa = node.children?.find(c => c.type === nodeNames.seeAlso) ?? null;
+
+                    if (name && type && scope) {
+                        properties.push({ objects: [{ name: name, type: type, scope: scope }], group: group, description: desc, sa: sa, note: note });
+                    }
                 }
             }
         }
@@ -76,5 +77,4 @@ export function extractProperties(tree: Node): ObjectType[] | undefined {
     recurse(tree);
 
     return properties.length > 0 ? properties : undefined;
-    ;
 }

@@ -58,13 +58,14 @@ export function extractMethods(tree: Node): ObjectType[] | undefined {
                         lb = (fullNameNode.children?.find(c => c.type === nodeNames.leftBracketNode))?.value ?? null;
                         rb = (fullNameNode.children?.find(c => c.type === nodeNames.rightBracketNode))?.value ?? null;
                     }
-                }
-                desc = node.children?.find(c => c.type === nodeNames.description) ?? null;
-                note = node.children?.find(c => c.type === nodeNames.note) ?? null;
-                sa = node.children?.find(c => c.type === nodeNames.seeAlso) ?? null;
 
-                if (name && scope) {
-                    methods.push({ objects: [{ name: name, scope: scope, lb: lb, rb: rb }], group: group, description: desc, sa: sa, note: note });
+                    desc = node.children?.find(c => c.type === nodeNames.description) ?? null;
+                    note = node.children?.find(c => c.type === nodeNames.note) ?? null;
+                    sa = node.children?.find(c => c.type === nodeNames.seeAlso) ?? null;
+
+                    if (name && scope) {
+                        methods.push({ objects: [{ name: name, scope: scope, lb: lb, rb: rb }], group: group, description: desc, sa: sa, note: note });
+                    }
                 }
             }
         }

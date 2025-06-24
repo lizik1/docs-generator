@@ -32,6 +32,14 @@ export function changeFileExtension(filename: string, newExtension: string) {
 
 export function dedent(str: string) {
   const lines = str.split('\n');
-  const dedentedLines = lines.map((line: string) => line.trimStart())
-  return dedentedLines.join('\n');
+  let inCodeBlock = false;
+  return lines
+    .map(line => {
+      if (line.trim().startsWith('```')) {
+        inCodeBlock = !inCodeBlock;
+        return line.trimStart();
+      }
+      return inCodeBlock ? line : line.trimStart();
+    })
+    .join('\n');
 }

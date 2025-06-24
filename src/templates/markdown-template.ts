@@ -6,20 +6,28 @@ import { extractProperties } from "./extract-properties";
 import { extractSignals } from "./extract-signals";
 import { linksMap } from "../parser";
 import { tokenNames } from "../token-type";
+import { extractQmlType } from "./extract-qmltype";
+import path from "node:path";
 
 const propsKeys = {
     qmlProperties: "qmlProperties",
     qmlSignals: "qmlSignals",
-    qmlMethods: "qmlMethods"
-
+    qmlMethods: "qmlMethods",
+    qmlTypes: "qmlTypes"
 };
+
+const codeTypes = {
+    qml: "qml"
+}
 
 // класс для записи данных в md
 export default class MarkdownTemplate {
     tree: Node;
+    libName: string;
 
-    constructor(tree: Node) {
+    constructor(tree: Node, libName: string) {
         this.tree = tree;
+        this.libName = libName;
     }
 
     createMarkdown() {
@@ -27,10 +35,13 @@ export default class MarkdownTemplate {
         const propertiesLst = extractProperties(this.tree);
         const signalsLst = extractSignals(this.tree);
         const methodsLst = extractMethods(this.tree);
+        const qmlTypesLst = extractQmlType(this.tree);
+
 
         propertiesLst ? props[propsKeys.qmlProperties] = propertiesLst : {};
         signalsLst ? props[propsKeys.qmlSignals] = signalsLst : {};
         methodsLst ? props[propsKeys.qmlMethods] = methodsLst : {};
+        qmlTypesLst ? props[propsKeys.qmlTypes] = qmlTypesLst : {};
 
         return this.insertIntoTemplate(props)
     }
@@ -41,6 +52,10 @@ export default class MarkdownTemplate {
                 props.qmlProperties && this.renderQmlPropertyContents(props.qmlProperties).trim() ? this.renderQmlPropertyContents(props.qmlProperties).trim() : null,
                 props.qmlSignals && this.renderSignalsContents(props.qmlSignals).trim() ? this.renderSignalsContents(props.qmlSignals).trim() : null,
                 props.qmlMethods && this.renderMethodsContents(props.qmlMethods).trim() ? this.renderMethodsContents(props.qmlMethods).trim() : null,
+
+                props.qmlTypes ? this.renderQmlTypes(props.qmlTypes).trim() : null,
+
+
                 props.qmlProperties && this.renderQmlPropertyDescription(props.qmlProperties) ? this.renderQmlPropertyDescription(props.qmlProperties).trim() : null,
                 props.qmlSignals && this.renderSignalsDescription(props.qmlSignals) ? this.renderSignalsDescription(props.qmlSignals).trim() : null,
                 props.qmlMethods && this.renderMethodsDescription(props.qmlMethods) ? this.renderMethodsDescription(props.qmlMethods).trim() : null
@@ -48,6 +63,25 @@ export default class MarkdownTemplate {
                 .filter(Boolean)
                 .join('\n\n')
         );
+    }
+
+    renderQmlTypes(qmlTypesLst: ObjectType[]): String {
+        let qmlTypeDesc = `## Подробное описание { #details }`.trim() + '\n'
+        qmlTypesLst.map((qmlType) => {
+            qmlType.sections2?.children.map((section2) => {
+                qmlTypeDesc += this.renderSection2(section2);
+            })
+        })
+        return qmlTypeDesc;
+    }
+
+    renderSection2(section: Node): String {
+        const name = section.children?.find(c => c.type === nodeNames.fullObjectName)?.children?.find(c => c.type === nodeNames.nameNode)?.value ?? null;
+        const desc = section.children?.find(c => c.type === nodeNames.description) ?? null;
+        return (
+            `## ${name} { ${name && this.renderAnchor(name.split(' ').join('-').toLowerCase())} }` +
+            `${desc && this.renderText(desc)}`
+        )
     }
 
     renderSignalsContents(signalsLst: ObjectType[]): String {
@@ -77,7 +111,7 @@ export default class MarkdownTemplate {
     }
 
     renderSignalsDescription(signalsLst: ObjectType[]): String {
-        let signalsDescription = `## Описание сигналов { #описание-сигналов } \n`
+        let signalsDescription = `## Описание сигналов { ${this.renderAnchor('описание-сигналов')} } \n`
         signalsDescription += signalsLst.map((signal) => {
             const objName = signal.objects[0].name;
             const lb = signal.objects[0].lb || '';
@@ -86,9 +120,9 @@ export default class MarkdownTemplate {
             return `\`\`\`qml { ${this.renderAnchor(link.name, link.type)} }\n` +
                 `${objName}${lb}${rb}\n` +
                 `\`\`\`` + '\n' +
-                `${signal.description ? this.renderText(signal.description).trimEnd() + '\n' : ''}` +
-                `${signal.note ? '**Примечание.** ' + this.renderText(signal.note).trimEnd() + '\n' : ''}` +
-                `${signal.sa ? '**См.также** ' + this.renderSeeAlso(signal.sa).trimEnd() + '\n' : ''}`
+                `${signal.description ? this.renderText(signal.description) : ''}` +
+                `${signal.note ? '**Примечание.** ' + this.renderText(signal.note) : ''}` +
+                `${signal.sa ? '**См.также** ' + this.renderSeeAlso(signal.sa) : ''}`
         }).join("\n")
         return signalsDescription;
     }
@@ -119,7 +153,7 @@ export default class MarkdownTemplate {
     }
 
     renderMethodsDescription(methodsLst: ObjectType[]): String {
-        let methodsDescription = `## Описание методов { #описание-методов } \n`
+        let methodsDescription = `## Описание методов {${this.renderAnchor('описание-методов')}} \n`
         methodsDescription += methodsLst.map((method) => {
             const objName = method.objects[0].name;
             const lb = method.objects[0].lb || '';
@@ -128,16 +162,16 @@ export default class MarkdownTemplate {
             return `\`\`\`qml { ${this.renderAnchor(link.name, link.type)} }\n` +
                 `${objName}${lb}${rb}\n` +
                 `\`\`\`\n` +
-                `${method.description ? this.renderText(method.description).trimEnd() + '\n' : ''}` +
-                `${method.note ? '**Примечание.** ' + this.renderText(method.note).trimEnd() + '\n' : ''}` +
-                `${method.sa ? '**См.также** ' + this.renderSeeAlso(method.sa).trimEnd() + '\n' : ''}`
+                `${method.description ? this.renderText(method.description): ''}` +
+                `${method.note ? '**Примечание.** ' + this.renderText(method.note) : ''}` +
+                `${method.sa ? '**См.также** ' + this.renderSeeAlso(method.sa) : ''}`
         }).join("\n");
         return methodsDescription;
     }
 
 
     renderQmlPropertyContents(propertiesLst: ObjectType[]): String {
-        let propertiesAnnotation = `## Свойства { #properties } `.trim() + '\n'
+        let propertiesAnnotation = `## Свойства { ${this.renderAnchor('properties')} } `.trim() + '\n'
         propertiesAnnotation += propertiesLst.map((property) => {
             if (property.group) {
                 const groupLink = linksMap[`${property.group}`]
@@ -161,18 +195,18 @@ export default class MarkdownTemplate {
         return propertiesAnnotation;
     }
 
-    renderQmlPropertyDescription(properties_list: ObjectType[]): String {
-        let propertiesDescription = `## Описание свойств { #описание-свойств } \n`
-        propertiesDescription += properties_list.map((prop) => {
+    renderQmlPropertyDescription(propertiesList: ObjectType[]): String {
+        let propertiesDescription = `## Описание свойств {${this.renderAnchor('описание-свойств')}} \n`
+        propertiesDescription += propertiesList.map((prop) => {
             const objName = prop.objects[0].name;
             const objType = prop.objects[0].type;
             const link = linksMap[`${prop.objects[0].scope}::${prop.objects[0].name}`]
             return `\`\`\`qml { ${this.renderAnchor(link.name, link.type)} }\n` +
                 `${objName} : ${objType}\n` +
                 `\`\`\``.trim() + '\n' +
-                `${prop.description ? this.renderText(prop.description).trimEnd() + '\n' : ''}` +
-                `${prop.note ? '**Примечание.** ' + this.renderText(prop.note).trimEnd() + '\n' : ''}` +
-                `${prop.sa ? '**См.также** ' + this.renderSeeAlso(prop.sa).trimEnd() + '\n' : ''}`
+                `${prop.description ? this.renderText(prop.description) : ''}` +
+                `${prop.note ? '**Примечание.** ' + this.renderText(prop.note) : ''}` +
+                `${prop.sa ? '**См.также** ' + this.renderSeeAlso(prop.sa) : ''}`
         }).join("\n")
         return propertiesDescription;
     }
@@ -190,16 +224,48 @@ export default class MarkdownTemplate {
         return linksArray.join(', ');;
     }
 
-    renderLinks(linkName: string, scope: string | null, type: string, ...params: string[]) {
+    renderLinks(linkName: string, scope: string | null, type: string, ...params: string[]): string {
         return `[${scope ? scope + '::' : ''}${linkName}${params.join('')}](#${linkName}-${type})`
     }
 
-    renderAnchor(linkName: string, type: string, ...params: string[]) {
-        return `#${linkName}-${type}`
+    renderAnchor(linkName: string, type?: string, ...params: string[]): string {
+        return type ? `#${linkName}-${type}` : `#${linkName}`
+    }
+
+    renderImage(imgName: string, imgDesc: string, addPath = "files"): string {
+        return `![${imgDesc}](${path.join(addPath, this.libName.split("-").join('_') + '_' + imgName)})`;
+    }
+
+    renderCode(text: Node, pos: number, textLength: number, codeType: string): { codeStr: string, pos: number } {
+        let codeStr = `\`\`\`${codeType}\n`;
+        while (pos < textLength) {
+            const currentWord = text.children[pos];
+
+            if (currentWord.type === tokenNames.endqml) {
+                pos++;
+                break;
+            }
+
+            codeStr += currentWord.value;
+            pos++;
+
+        }
+        codeStr += `\n\`\`\`\n`;
+        return { codeStr, pos };
 
     }
 
-    renderText(text: Node) {
+    skipSpace(text: Node, pos: number, textLength: number): number {
+        let currentWord = text.children[pos]
+        // пропускам пробелы
+        while (pos < textLength && currentWord.type == tokenNames.space) {
+            pos++;
+            currentWord = text.children[pos]
+        }
+        return pos;
+    }
+
+    renderText(text: Node): string {
         let procText = '';
         let pos = 0;
         const textLength = text.children.length ?? 0
@@ -207,12 +273,8 @@ export default class MarkdownTemplate {
             let currentWord = text.children[pos]
             if (currentWord.type == tokenNames.c) {
                 pos++;
+                pos = this.skipSpace(text, pos, textLength);
                 currentWord = text.children[pos]
-                // пропускам пробелы
-                while (pos < textLength && currentWord.type == tokenNames.space) {
-                    pos++;
-                    currentWord = text.children[pos]
-                }
                 procText += "`" + currentWord.value + "`";
             }
             else if (currentWord.type == tokenNames.scopeResolution) {
@@ -228,6 +290,25 @@ export default class MarkdownTemplate {
                     procText = procText.split(' ').slice(0, -1).join(' ') + ' ';
                     procText += this.renderLinks(name, linkScope ?? null, type);
                 }
+            }
+            else if (currentWord.type == tokenNames.qml) {
+                const codeType = codeTypes.qml;
+                pos++;
+
+                const { codeStr: code, pos: curPos } = this.renderCode(text, pos, textLength, codeType);
+                procText += code;
+                pos = curPos;
+            }
+
+            else if (currentWord.type == tokenNames.image) {
+                // необходимо решить с сохранением картинок
+                pos++;
+                pos = this.skipSpace(text, pos, textLength);
+                const imgName = text.children[pos].value;
+                pos++;
+                pos = this.skipSpace(text, pos, textLength);
+                const imgDesc = text.children[pos].value;
+                procText += this.renderImage(imgName ? imgName : '', imgDesc ? imgDesc : '');
             }
             else {
                 procText += currentWord.value;
