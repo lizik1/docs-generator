@@ -49,12 +49,13 @@ export default class MarkdownTemplate {
     insertIntoTemplate(props: { [key: string]: any }): string {
         return (
             [
+                props.qmlTypes ? this.renderQmlType(props.qmlTypes).trim() : null,
+
                 props.qmlProperties && this.renderQmlPropertyContents(props.qmlProperties).trim() ? this.renderQmlPropertyContents(props.qmlProperties).trim() : null,
                 props.qmlSignals && this.renderSignalsContents(props.qmlSignals).trim() ? this.renderSignalsContents(props.qmlSignals).trim() : null,
                 props.qmlMethods && this.renderMethodsContents(props.qmlMethods).trim() ? this.renderMethodsContents(props.qmlMethods).trim() : null,
 
                 props.qmlTypes ? this.renderQmlTypes(props.qmlTypes).trim() : null,
-
 
                 props.qmlProperties && this.renderQmlPropertyDescription(props.qmlProperties) ? this.renderQmlPropertyDescription(props.qmlProperties).trim() : null,
                 props.qmlSignals && this.renderSignalsDescription(props.qmlSignals) ? this.renderSignalsDescription(props.qmlSignals).trim() : null,
@@ -65,9 +66,21 @@ export default class MarkdownTemplate {
         );
     }
 
-    renderQmlTypes(qmlTypesLst: ObjectType[]): String {
-        let qmlTypeDesc = `## Подробное описание { #details }`.trim() + '\n'
+    renderQmlType(qmlTypesLst: ObjectType[]): String {
+        let qmlTypeDesc = ``;
         qmlTypesLst.map((qmlType) => {
+            qmlType.objects.map((object: Object) => {
+                qmlTypeDesc += `# QML-тип ${object.name}`.trim() + '\n'
+            })
+            qmlTypeDesc += qmlType.brief ? this.renderText(qmlType.brief) + ' ' + `${this.renderLinks('details', null, null)}` : '';
+        })
+        return qmlTypeDesc;
+    }
+
+    renderQmlTypes(qmlTypesLst: ObjectType[]): String {
+        let qmlTypeDesc = `## Подробное описание { #details }`.trim() + '\n';
+        qmlTypesLst.map((qmlType) => {
+            qmlTypeDesc += qmlType.description ? this.renderText(qmlType.description) : '';
             qmlType.sections2?.children.map((section2) => {
                 qmlTypeDesc += this.renderSection2(section2);
             })
@@ -162,7 +175,7 @@ export default class MarkdownTemplate {
             return `\`\`\`qml { ${this.renderAnchor(link.name, link.type)} }\n` +
                 `${objName}${lb}${rb}\n` +
                 `\`\`\`\n` +
-                `${method.description ? this.renderText(method.description): ''}` +
+                `${method.description ? this.renderText(method.description) : ''}` +
                 `${method.note ? '**Примечание.** ' + this.renderText(method.note) : ''}` +
                 `${method.sa ? '**См.также** ' + this.renderSeeAlso(method.sa) : ''}`
         }).join("\n");
@@ -224,15 +237,15 @@ export default class MarkdownTemplate {
         return linksArray.join(', ');;
     }
 
-    renderLinks(linkName: string, scope: string | null, type: string, ...params: string[]): string {
-        return `[${scope ? scope + '::' : ''}${linkName}${params.join('')}](#${linkName}-${type})`
+    renderLinks(linkName: string, scope: string | null, type: string | null, ...params: string[]): string {
+        return `[${scope ? scope + '::' : ''}${linkName}${params.join('')}](#${linkName}${type ? '-' + type : ''})`
     }
 
     renderAnchor(linkName: string, type?: string, ...params: string[]): string {
         return type ? `#${linkName}-${type}` : `#${linkName}`
     }
 
-    renderImage(imgName: string, imgDesc: string, addPath = "files"): string {
+    renderImage(imgName: string, imgDesc: string, addPath = "/files"): string {
         return `![${imgDesc}](${path.join(addPath, this.libName.split("-").join('_') + '_' + imgName)})`;
     }
 

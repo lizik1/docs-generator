@@ -1,3 +1,6 @@
+# QML-тип AppBar
+Styled container for organizing navigation in applications. [details](#details)
+
 ## Свойства { #properties }
 * [content](#content-prop) : list<Item> 
 * [opened](#opened-prop) : bool 
@@ -23,6 +26,14 @@
 * [close()](#close-method)
 
 ## Подробное описание { #details }
+AppBar is a styled component for organizing navigation in applications. AppBar consists of the \l {Header block},
+the controls block and the \l {Context Hint}. The header block is optional, to see more: \l {Header block}.
+The controls block is used to layout AppBar controls (AppBarButton, AppBarSpacer, AppBarSearchField) which can be
+added into it. Note that adding other types of controls results in undefined behavior. The \l {Context Hint} is used
+to display hint when the corresponding controls are focused by Pulley gesture.
+
+!["AppBar scheme"](/files/aurora_controls_appbar_scheme.png)
+
 ## Context Hint { #context-hint }
 
 Some description can be specified for the AppBar element, which will be displayed when the element is focused by
@@ -57,7 +68,7 @@ Controls positioning in the AppBar is achieved by using a combination of AppBarS
 The whole available space inside the AppBar is divided equally between all AppBarSpacer instances. All AppBarSpacers
 dynamically change their width, to fill the available space execept AppBarSpacers with defined AppBarSpacer.
 
-!["AppBar spacers examlple"](files/aurora_controls_appbar_spacers.png)
+!["AppBar spacers examlple"](/files/aurora_controls_appbar_spacers.png)
 
 ## Header block { #header-block }
 
@@ -81,7 +92,7 @@ The example below demonstrates AppBar containing icon, icon background and heade
     }
     
 ```
-!["Header block schematic view"](files/aurora_controls_appbar_header_block_scheme.png)
+!["Header block schematic view"](/files/aurora_controls_appbar_header_block_scheme.png)
 
 ## Описание свойств {#описание-свойств} 
 ```qml { #content-prop }
