@@ -1,6 +1,12 @@
 import { ObjectType } from "../types";
 import { Node, nodeNames } from "../AST/node"
 
+
+/**
+ * Метод для извлечения свойств
+ *
+ * @param tree - дерево
+ */
 export function extractProperties(tree: Node): ObjectType[] | undefined {
     const properties: ObjectType[] = [];
 

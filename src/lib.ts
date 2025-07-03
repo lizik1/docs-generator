@@ -2,6 +2,10 @@ import * as fs from 'fs';
 import path from "node:path";
 
 
+/**
+ * Метод для чтения содержимого файла
+ * @param filePath - путь к файлу
+ */
 export function readFile(filePath: string): string {
   try {
     const data = fs.readFileSync(filePath, 'utf8');
@@ -12,7 +16,14 @@ export function readFile(filePath: string): string {
   };
 }
 
-export function downloadFile(content: string, fileName: string, filePath = "") {
+
+/**
+ * Метод для сохранения в файл
+ * @param content - контент для сохранения 
+ * @param fileName - имя файла для сохранения
+ * @param filePath - путь к файлу
+ */
+export function saveToFile(content: string, fileName: string, filePath = "") {
   const dir = path.dirname(filePath);
   if (!fs.existsSync(dir)) {
     fs.mkdirSync(dir, { recursive: true });
@@ -25,13 +36,23 @@ export function downloadFile(content: string, fileName: string, filePath = "") {
   });
 }
 
-export function changeFileExtension(filename: string, newExtension: string) {
-  const basename = path.basename(filename, path.extname(filename));
+/**
+ * Метод для изменения расширения файла 
+ * @param fileName - имя файла
+ * @param newExtension - нужное расширение
+ */
+export function changeFileExtension(fileName: string, newExtension: string) {
+  const basename = path.basename(fileName, path.extname(fileName));
   return `${basename}.${newExtension}`;
 }
 
-export function dedent(str: string) {
-  const lines = str.split('\n');
+
+/**
+ * Метод для удаления лишних пробелов в тексте
+ * @param text - текст
+ */
+export function dedent(text: string) {
+  const lines = text.split('\n');
   let inCodeBlock = false;
   return lines
     .map(line => {

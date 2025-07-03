@@ -1,5 +1,5 @@
 # QML-тип AppBar
-Styled container for organizing navigation in applications. [details](#details)
+Styled container for organizing navigation in applications. [Подробнее...](#details)
 
 ## Свойства { #properties }
 * [content](#content-prop) : list<Item> 
@@ -26,10 +26,10 @@ Styled container for organizing navigation in applications. [details](#details)
 * [close()](#close-method)
 
 ## Подробное описание { #details }
-AppBar is a styled component for organizing navigation in applications. AppBar consists of the \l {Header block},
-the controls block and the \l {Context Hint}. The header block is optional, to see more: \l {Header block}.
+AppBar is a styled component for organizing navigation in applications. AppBar consists of the [Header block](#header-block)
+the controls block and the [Context Hint](#context-hint) The header block is optional, to see more: [Header block](#header-block)
 The controls block is used to layout AppBar controls (AppBarButton, AppBarSpacer, AppBarSearchField) which can be
-added into it. Note that adding other types of controls results in undefined behavior. The \l {Context Hint} is used
+added into it. Note that adding other types of controls results in undefined behavior. The [Context Hint](#context-hint)is used
 to display hint when the corresponding controls are focused by Pulley gesture.
 
 !["AppBar scheme"](/files/aurora_controls_appbar_scheme.png)
@@ -39,7 +39,7 @@ to display hint when the corresponding controls are focused by Pulley gesture.
 Some description can be specified for the AppBar element, which will be displayed when the element is focused by
 Pulley gesture. To do this, set the property `context` of the element with the desired description.
 
-The example below demonstrates AppBar containing AppBarButton with a \l {Context Hint}:
+The example below demonstrates AppBar containing AppBarButton with a [Context Hint](#context-hint)
 
 ```qml
 
@@ -124,15 +124,14 @@ Size of the container is Theme.iconSizeMedium.
 ```qml { #maximumHeaderWidth-prop }
 maximumHeaderWidth : real
 ```
-This property holds maximum width of the \l {Header block}. The content  of the  \l {Header block} exceeded the
+This property holds maximum width of the [Header block](#header-block) The content  of the  [Header block](#header-block)exceeded the
 limit  will be clipped.
 
 **См.также** [AppBar::minimumHeaderWidth](#minimumHeaderWidth-prop)
 ```qml { #minimumHeaderWidth-prop }
 minimumHeaderWidth : real
 ```
-This property holds minimum width of the \l {Header block}. If this property more than zero and the \l {Header block}
-has visible content, the block will not be narrower than this value.
+This property holds minimum width of the [Header block](#header-block) If this property more than zero and the [Header block](#header-block)has visible content, the block will not be narrower than this value.
 
 **Примечание.** If [AppBar::headerClickable](#headerClickable-prop) is true then [AppBar::minimumHeaderWidth](#minimumHeaderWidth-prop) could not be less than Theme.iconSizeMedium.
 

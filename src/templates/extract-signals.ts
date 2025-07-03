@@ -1,6 +1,12 @@
 import { ObjectType } from "../types";
 import { Node, nodeNames } from "../AST/node"
 
+
+/**
+ * Метод для извлечения сигналов из дерева
+ *
+ * @param tree - дерево
+ */
 export function extractSignals(tree: Node): ObjectType[] | undefined {
     const signals: ObjectType[] = [];
 

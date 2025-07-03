@@ -1,6 +1,12 @@
 import { ObjectType } from "../types";
-import { Node, nodeNames, TextNode } from "../AST/node"
+import { Node, nodeNames } from "../AST/node"
 
+
+/**
+ * Метод для извлечения методов
+ *
+ * @param tree - дерево
+ */
 export function extractMethods(tree: Node): ObjectType[] | undefined {
     const methods: ObjectType[] = [];
 

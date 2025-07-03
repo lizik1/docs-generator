@@ -1,13 +1,14 @@
 import TokenType from "./token-type";
 
-export default class Token {
-    type: TokenType;
-    text: string;
-    pos: number;
 
-    constructor(type: TokenType, text: string, pos: number) {
-        this.type = type;
-        this.text = text;
-        this.pos = pos;
-    }
+/**
+ * класс токена
+ *
+ * @param type - тип токена
+ * @param text - содержимое токена
+ * @param pos - позиция токена
+ * 
+ */
+export default class Token {
+    constructor(public type: TokenType, public text: string, public pos: number) { }
 }

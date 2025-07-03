@@ -1,4 +1,4 @@
-import { DescriptionNode, Node, nodeNames, TextNode } from "../AST/node";
+import { Node, nodeNames } from "../AST/node";
 import { dedent } from "../lib";
 import { ObjectType, Object } from "../types";
 import { extractMethods } from "./extract-methods";
@@ -9,6 +9,9 @@ import { tokenNames } from "../token-type";
 import { extractQmlType } from "./extract-qmltype";
 import path from "node:path";
 
+/**
+ * виды контента
+ */
 const propsKeys = {
     qmlProperties: "qmlProperties",
     qmlSignals: "qmlSignals",
@@ -16,21 +19,30 @@ const propsKeys = {
     qmlTypes: "qmlTypes"
 };
 
+
+/**
+ * типы кода
+ */
 const codeTypes = {
     qml: "qml"
 }
 
-// класс для записи данных в md
+
+/**
+ * Класс для записи данных в markdown
+ *
+ * @param tree - дерево токенов
+ * @param libName - название библиотеки
+ */
 export default class MarkdownTemplate {
-    tree: Node;
-    libName: string;
 
-    constructor(tree: Node, libName: string) {
-        this.tree = tree;
-        this.libName = libName;
-    }
+    constructor(private tree: Node, private libName: string) { }
 
-    createMarkdown() {
+
+    /**
+     * Метод создания markdown файла
+     */
+    public createMarkdown() {
         const props: { [key: string]: any } = {};
         const propertiesLst = extractProperties(this.tree);
         const signalsLst = extractSignals(this.tree);
@@ -46,7 +58,13 @@ export default class MarkdownTemplate {
         return this.insertIntoTemplate(props)
     }
 
-    insertIntoTemplate(props: { [key: string]: any }): string {
+
+    /**
+     * Метод для вставки в темплейт
+     *
+     * @param props - контент
+     */
+    private insertIntoTemplate(props: { [key: string]: any }): string {
         return (
             [
                 props.qmlTypes ? this.renderQmlType(props.qmlTypes).trim() : null,
@@ -66,18 +84,30 @@ export default class MarkdownTemplate {
         );
     }
 
-    renderQmlType(qmlTypesLst: ObjectType[]): String {
+
+    /**
+     * Метод отрисовки qmlType
+     *
+     * @param QmlTypeLst - список объектов qmlType
+     */
+    private renderQmlType(qmlTypesLst: ObjectType[]): String {
         let qmlTypeDesc = ``;
         qmlTypesLst.map((qmlType) => {
             qmlType.objects.map((object: Object) => {
                 qmlTypeDesc += `# QML-тип ${object.name}`.trim() + '\n'
             })
-            qmlTypeDesc += qmlType.brief ? this.renderText(qmlType.brief) + ' ' + `${this.renderLinks('details', null, null)}` : '';
+            qmlTypeDesc += qmlType.brief ? this.renderText(qmlType.brief) + ' ' + `${this.renderLinks('Подробнее...', 'details', null, null)}` : '';
         })
         return qmlTypeDesc;
     }
 
-    renderQmlTypes(qmlTypesLst: ObjectType[]): String {
+
+    /**
+     * Метод для отрисовки qmlTypes
+     *
+     * @param qmlTypesLst - список qmlTypes
+     */
+    private renderQmlTypes(qmlTypesLst: ObjectType[]): String {
         let qmlTypeDesc = `## Подробное описание { #details }`.trim() + '\n';
         qmlTypesLst.map((qmlType) => {
             qmlTypeDesc += qmlType.description ? this.renderText(qmlType.description) : '';
@@ -88,7 +118,13 @@ export default class MarkdownTemplate {
         return qmlTypeDesc;
     }
 
-    renderSection2(section: Node): String {
+
+    /**
+     * Метод для отрисовки section2
+     *
+     * @param section - нода section2
+     */
+    private renderSection2(section: Node): String {
         const name = section.children?.find(c => c.type === nodeNames.fullObjectName)?.children?.find(c => c.type === nodeNames.nameNode)?.value ?? null;
         const desc = section.children?.find(c => c.type === nodeNames.description) ?? null;
         return (
@@ -97,16 +133,22 @@ export default class MarkdownTemplate {
         )
     }
 
-    renderSignalsContents(signalsLst: ObjectType[]): String {
+
+    /**
+     * Метод для отрисовки оглавления сигналов
+     *
+     * @param signalsLst - список сигналов
+     */
+    private renderSignalsContents(signalsLst: ObjectType[]): String {
         let signalsContents = `## Сигналы { #signals } `.trim() + '\n'
         signalsContents += signalsLst.map((signal) => {
             if (signal.group) {
                 const groupLink = linksMap[`${signal.group}`]
                 return (
-                    `* ${this.renderLinks(groupLink.name, null, groupLink.type)}` + `\n` +
+                    `* ${this.renderLinks(groupLink.name, groupLink.name, null, groupLink.type ?? '')}` + `\n` +
                     `${signal.objects.map((object: Object) => {
                         const link = linksMap[`${object.scope}::${object.name}`]
-                        return (`\t* ${this.renderLinks(link.name, null, link.type, link.lb ? link.lb : '', link.rb ? link.rb : '')} : ${object.type}`)
+                        return (`\t* ${this.renderLinks(link.name, link.name, null, link.type ?? '', link.lb ?? '', link.rb ?? '')} : ${object.type}`)
                     }).join("\n")
                     } `
                 )
@@ -114,7 +156,7 @@ export default class MarkdownTemplate {
             else {
                 const link = linksMap[`${signal.objects[0].scope}::${signal.objects[0].name}`]
                 return (
-                    `* ${this.renderLinks(link.name, null, link.type, link.lb ? link.lb : '', link.rb ? link.rb : '')}`
+                    `* ${this.renderLinks(link.name, link.name, null, link.type ?? '', link.lb ?? '', link.rb ?? '')}`
                 );
             }
         }
@@ -123,14 +165,20 @@ export default class MarkdownTemplate {
         return signalsContents;
     }
 
-    renderSignalsDescription(signalsLst: ObjectType[]): String {
+
+    /**
+     * Метод для отрисовки описания сигналов
+     *
+     * @param signalsLst - список сигналов
+     */
+    private renderSignalsDescription(signalsLst: ObjectType[]): String {
         let signalsDescription = `## Описание сигналов { ${this.renderAnchor('описание-сигналов')} } \n`
         signalsDescription += signalsLst.map((signal) => {
             const objName = signal.objects[0].name;
             const lb = signal.objects[0].lb || '';
             const rb = signal.objects[0].rb || '';
             const link = linksMap[`${signal.objects[0].scope}::${signal.objects[0].name}`]
-            return `\`\`\`qml { ${this.renderAnchor(link.name, link.type)} }\n` +
+            return `\`\`\`qml { ${this.renderAnchor(link.name, link.type ?? '')} }\n` +
                 `${objName}${lb}${rb}\n` +
                 `\`\`\`` + '\n' +
                 `${signal.description ? this.renderText(signal.description) : ''}` +
@@ -140,16 +188,22 @@ export default class MarkdownTemplate {
         return signalsDescription;
     }
 
-    renderMethodsContents(methodsLst: ObjectType[]): String {
+
+    /**
+     * Метод для отрисовки оглавления методов
+     *
+     * @param methodsLst - список методов
+     */
+    private renderMethodsContents(methodsLst: ObjectType[]): String {
         let methodContents = `## Методы { #methods } `.trim() + '\n'
         methodContents += methodsLst.map((method) => {
             if (method.group) {
                 const groupLink = linksMap[`${method.group}`]
                 return (
-                    `* ${this.renderLinks(groupLink.name, null, groupLink.type)}` + `\n` +
+                    `* ${this.renderLinks(groupLink.name, groupLink.name, null, groupLink.type ?? '')}` + `\n` +
                     `${method.objects.map((object: Object) => {
                         const link = linksMap[`${object.scope}::${object.name}`]
-                        return (`\t* ${this.renderLinks(link.name, null, link.type, link.lb ? link.lb : '', link.rb ? link.rb : '')} : ${object.type}`)
+                        return (`\t* ${this.renderLinks(link.name, link.name, null, link.type ?? '', link.lb ?? '', link.rb ?? '')} : ${object.type}`)
                     }).join("\n")
                     } `
                 )
@@ -157,7 +211,7 @@ export default class MarkdownTemplate {
             else {
                 const link = linksMap[`${method.objects[0].scope}::${method.objects[0].name}`]
                 return (
-                    `* ${this.renderLinks(link.name, null, link.type, link.lb ? link.lb : '', link.rb ? link.rb : '')}`
+                    `* ${this.renderLinks(link.name, link.name, null, link.type ?? '', link.lb ?? '', link.rb ?? '')}`
                 );
             }
         }
@@ -165,14 +219,20 @@ export default class MarkdownTemplate {
         return methodContents;
     }
 
-    renderMethodsDescription(methodsLst: ObjectType[]): String {
+
+    /**
+     * Метод для отрисовки описания методов
+     *
+     * @param methodsLst - список методов
+     */
+    private renderMethodsDescription(methodsLst: ObjectType[]): String {
         let methodsDescription = `## Описание методов {${this.renderAnchor('описание-методов')}} \n`
         methodsDescription += methodsLst.map((method) => {
             const objName = method.objects[0].name;
             const lb = method.objects[0].lb || '';
             const rb = method.objects[0].rb || '';
             const link = linksMap[`${method.objects[0].scope}::${method.objects[0].name}`]
-            return `\`\`\`qml { ${this.renderAnchor(link.name, link.type)} }\n` +
+            return `\`\`\`qml { ${this.renderAnchor(link.name, link.type ?? '')} }\n` +
                 `${objName}${lb}${rb}\n` +
                 `\`\`\`\n` +
                 `${method.description ? this.renderText(method.description) : ''}` +
@@ -183,16 +243,21 @@ export default class MarkdownTemplate {
     }
 
 
-    renderQmlPropertyContents(propertiesLst: ObjectType[]): String {
+    /**
+     * Метод для отрисовки оглавления свойств
+     *
+     * @param propertiesLst -список свойств
+     */
+    private renderQmlPropertyContents(propertiesLst: ObjectType[]): String {
         let propertiesAnnotation = `## Свойства { ${this.renderAnchor('properties')} } `.trim() + '\n'
         propertiesAnnotation += propertiesLst.map((property) => {
             if (property.group) {
                 const groupLink = linksMap[`${property.group}`]
                 return (
-                    `* ${this.renderLinks(groupLink.name, null, groupLink.type)}` + `\n` +
+                    `* ${this.renderLinks(groupLink.name, groupLink.name, null, groupLink.type ?? '')}` + `\n` +
                     `${property.objects.map((object: Object) => {
                         const link = linksMap[`${object.scope}::${object.name}`]
-                        return (`\t* ${this.renderLinks(link.name, null, link.type)} : ${object.type}`)
+                        return (`\t* ${this.renderLinks(link.name, link.name, null, link.type ?? '')} : ${object.type}`)
                     }).join("\n")
                     } `
                 )
@@ -200,7 +265,7 @@ export default class MarkdownTemplate {
             else {
                 const link = linksMap[`${property.objects[0].scope}::${property.objects[0].name}`]
                 return (
-                    `* ${this.renderLinks(link.name, null, link.type)} : ${property.objects[0].type} `
+                    `* ${this.renderLinks(link.name, link.name, null, link.type ?? '')} : ${property.objects[0].type} `
                 );
             }
         }
@@ -208,13 +273,19 @@ export default class MarkdownTemplate {
         return propertiesAnnotation;
     }
 
-    renderQmlPropertyDescription(propertiesList: ObjectType[]): String {
+
+    /**
+     * Метод для отрисовки описания свойств
+     *
+     * @param propertiesList - список свойств
+     */
+    private renderQmlPropertyDescription(propertiesList: ObjectType[]): String {
         let propertiesDescription = `## Описание свойств {${this.renderAnchor('описание-свойств')}} \n`
         propertiesDescription += propertiesList.map((prop) => {
             const objName = prop.objects[0].name;
             const objType = prop.objects[0].type;
             const link = linksMap[`${prop.objects[0].scope}::${prop.objects[0].name}`]
-            return `\`\`\`qml { ${this.renderAnchor(link.name, link.type)} }\n` +
+            return `\`\`\`qml { ${this.renderAnchor(link.name, link.type ?? '')} }\n` +
                 `${objName} : ${objType}\n` +
                 `\`\`\``.trim() + '\n' +
                 `${prop.description ? this.renderText(prop.description) : ''}` +
@@ -224,32 +295,74 @@ export default class MarkdownTemplate {
         return propertiesDescription;
     }
 
-    renderSeeAlso(saNode: Node) {
+
+    /**
+     * Метод для отрисовки seeAlso
+     *
+     * @param saNode - узел sa
+     */
+    private renderSeeAlso(saNode: Node) {
         const linksArray: string[] = [];
         saNode.children.forEach((ref) => {
             const name = ref.children?.find(c => c.type === nodeNames.fullObjectName)?.children?.find(c => c.type === nodeNames.nameNode)?.value ?? null;
             const scope = ref.children?.find(c => c.type === nodeNames.fullObjectName)?.children?.find(c => c.type === nodeNames.scopeNameNode)?.value ?? null;
             const link = linksMap[`${scope}::${name}`]
             if (link) {
-                linksArray.push(this.renderLinks(link.name, link.scope ?? null, link.type))
+                linksArray.push(this.renderLinks(link.name, link.name, link.scope ?? null, link.type ?? ''))
             }
         })
         return linksArray.join(', ');;
     }
 
-    renderLinks(linkName: string, scope: string | null, type: string | null, ...params: string[]): string {
-        return `[${scope ? scope + '::' : ''}${linkName}${params.join('')}](#${linkName}${type ? '-' + type : ''})`
+
+    /**
+     * Метод для отрисовки ссылок
+     *
+     * @param linkTitle - название ссылки (внутри ссылки)
+     * @param linkName - заголовок ссылки (видимая часть)
+     * @param scope - область видимости
+     * @param type - тип ссылки
+     * @param params - остальные параметры
+     */
+    private renderLinks(linkTitle: string, linkName: string, scope: string | null, type: string | null, ...params: string[]): string {
+        return `[${scope ? scope + '::' : ''}${linkTitle}${params.join('')}](#${linkName}${type ? '-' + type : ''})`
     }
 
-    renderAnchor(linkName: string, type?: string, ...params: string[]): string {
+
+    /**
+     * Метод для отрисовки якорей
+     *
+     * @param linkName - заголовок ссылки (видимая часть)
+     * @param type - тип ссылки
+     * @param params - остальные параметры
+     */
+    private renderAnchor(linkName: string, type?: string, ...params: string[]): string {
         return type ? `#${linkName}-${type}` : `#${linkName}`
     }
 
-    renderImage(imgName: string, imgDesc: string, addPath = "/files"): string {
+
+    /**
+     * Метод для отрисовки картинок
+     *
+     * @param imgName - название картинки
+     * @param imgDesc - описания картинки
+     * @param addPath - добавочный путь
+     */
+    private renderImage(imgName: string, imgDesc: string, addPath = "/files"): string {
         return `![${imgDesc}](${path.join(addPath, this.libName.split("-").join('_') + '_' + imgName)})`;
     }
 
-    renderCode(text: Node, pos: number, textLength: number, codeType: string): { codeStr: string, pos: number } {
+
+    // необходимо сделать обработки для различных типов кода, сейчас qml
+    /**
+     * Метод для отрисовки блоков кода
+     * 
+     * @param text - текст для обработки
+     * @param pos - позиция рендеринга 
+     * @param textLength - длина текста
+     * @param codeType - тип кода
+     */
+    private renderCode(text: Node, pos: number, textLength: number, codeType: string): { codeStr: string, pos: number } {
         let codeStr = `\`\`\`${codeType}\n`;
         while (pos < textLength) {
             const currentWord = text.children[pos];
@@ -268,7 +381,15 @@ export default class MarkdownTemplate {
 
     }
 
-    skipSpace(text: Node, pos: number, textLength: number): number {
+
+    /**
+     * Метод для пропуска пробелов
+     *
+     * @param text - текст
+     * @param pos - позиция
+     * @param textLength - длина текста
+     */
+    private skipSpace(text: Node, pos: number, textLength: number): number {
         let currentWord = text.children[pos]
         // пропускам пробелы
         while (pos < textLength && currentWord.type == tokenNames.space) {
@@ -278,7 +399,40 @@ export default class MarkdownTemplate {
         return pos;
     }
 
-    renderText(text: Node): string {
+    private renderL(text: Node, pos: number, textLength: number): { lStr: string, pos: number } {
+        let lStr = ''
+        if (text.children[pos].type !== tokenNames.lcb){
+            console.error(`Ошибка синтаксиса на позиции ${pos}`)
+        }
+        pos++;
+        while (pos < textLength) {
+            const currentWord = text.children[pos];
+
+            if (currentWord.type === tokenNames.rcb) {
+                pos++;
+                break;
+            }
+
+            lStr += currentWord.value;
+            pos++;
+
+        }
+
+        const link = linksMap[`${lStr.split(' ').join('-').toLowerCase()}`] ?? null
+                if (link) {
+                    const { name, desc } = link;
+                    lStr = this.renderLinks(name, desc, null, null);
+                }
+        return { lStr, pos };
+    }
+
+
+    /**
+     * Метод для отрисовки текста
+     *
+     * @param text - текст
+     */
+    private renderText(text: Node): string {
         let procText = '';
         let pos = 0;
         const textLength = text.children.length ?? 0
@@ -301,7 +455,7 @@ export default class MarkdownTemplate {
                 if (link) {
                     const { name, scope: linkScope, type } = link;
                     procText = procText.split(' ').slice(0, -1).join(' ') + ' ';
-                    procText += this.renderLinks(name, linkScope ?? null, type);
+                    procText += this.renderLinks(name, name, linkScope ?? null, type ?? '');
                 }
             }
             else if (currentWord.type == tokenNames.qml) {
@@ -322,6 +476,13 @@ export default class MarkdownTemplate {
                 pos = this.skipSpace(text, pos, textLength);
                 const imgDesc = text.children[pos].value;
                 procText += this.renderImage(imgName ? imgName : '', imgDesc ? imgDesc : '');
+            }
+            else if (currentWord.type == tokenNames.l) {
+                pos++;
+                pos = this.skipSpace(text, pos, textLength);
+                const { lStr: lStr, pos: curPos } = this.renderL(text, pos, textLength);
+                procText += lStr;
+                pos = curPos;
             }
             else {
                 procText += currentWord.value;

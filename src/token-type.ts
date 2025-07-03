@@ -1,19 +1,22 @@
-export default class TokenType {
-    name: string;
-    regex: RegExp;
 
-    constructor(name: string, regex: RegExp) {
-        this.name = name;
-        this.regex = regex;
-    }
+/**
+ * класс типа токена
+ *
+ * @param name - наименование типа
+ * @param regex - регулярное выражение для типа
+ */
+export default class TokenType {
+    constructor(public name: string, public regex: RegExp) { }
 }
 
+
+/**
+ * Список всех типов токенов и регулярных выражений для них
+ */
 export const tokenTypesList = {
     "blockStart": new TokenType("blockStart", new RegExp(`^\\/\\*!`)),
     "blockEnd": new TokenType("blockEnd", new RegExp(`^\\*\\/`)),
     "space": new TokenType("space", new RegExp(`^\\s+`)),
-    // "tab": new TokenType("tab", "[\\t]"),
-    // "carriageReturn": new TokenType("carriageReturn", "[\\r]"),
     "qmlProperty": new TokenType("qmlProperty", new RegExp(`^\\\\qmlproperty`)),
     "sa": new TokenType("sa", new RegExp(`^\\\\sa`)),
     "note": new TokenType("note", new RegExp(`^\\\\note`)),
@@ -43,6 +46,10 @@ export const tokenTypesList = {
     "slash": new TokenType("slash", new RegExp(`^\\/`)),
 }
 
+
+/**
+ * список имен токенов
+ */
 export const tokenNames = {
     blockStart: "blockStart",
     blockEnd: "blockEnd",

@@ -1,26 +1,50 @@
 import Token from "./token";
 import { tokenTypesList, tokenNames } from "./token-type";
+import { readFile } from "./lib";
 
+
+
+/**
+ * Класс для лексичекого анализа текста. Формирует список токенов tokenList.
+ * @param filePath - дочерняя нода
+ * @field pos - позиция обрабатываемого токена
+ * @field tokenList - список полученных токенов
+ * @field reading - маркер чтения токенов. Устанавливается false вне блоков документации
+ * @field code - содержимое файла
+ */
 export default class Lexer {
-    code: string;
-    pos: number = 0;
-    tokenList: Token[] = [];
-    reading: boolean = false;
+    private pos: number = 0;
+    private tokenList: Token[] = [];
+    private reading: boolean = false;
+    private code: string;
 
-    constructor(code: string) {
-        this.code = code;
+    constructor(public filePath: string) {
+        this.code = readFile(filePath);
     }
 
-    lexAnalysis(): Token[] {
+
+  /**
+   * Метод для получения списка токенов
+   */
+    public getTokenList(): Token[] {
+        return this.tokenList;
+    }
+
+
+    /**
+     * Метод для лексического анализа
+     */
+    public lexAnalysis() {
         while (this.nextToken()) {
             continue
         }
-        return this.tokenList
-
-
     }
 
-    nextToken(): boolean {
+
+    /**
+     * Метод для получения следующего токена
+     */
+    private nextToken(): boolean {
         if (this.pos >= this.code.length) {
             return false;
         }
@@ -48,7 +72,8 @@ export default class Lexer {
             }
 
         }
-        // return false;
-        throw new Error(`На позиции ${this.pos} обнаружена ошибка`);
+        console.error(`На позиции ${this.pos} обнаружена ошибка ${this.code.substring(this.pos).split(' ')[0]}`)
+        this.pos += this.code.substring(this.pos).split(' ')[0].length;
+        return true;
     }
 }

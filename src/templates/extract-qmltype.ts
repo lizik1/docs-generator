@@ -1,6 +1,12 @@
 import { ObjectType } from "../types";
 import { Node, nodeNames } from "../AST/node"
 
+
+/**
+ * Метод для извлечения qmlType из дерева
+ *
+ * @param tree - дерево
+ */
 export function extractQmlType(tree: Node): ObjectType[] | undefined {
     const qmlTypes: ObjectType[] = [];
 

@@ -1,5 +1,9 @@
 import { Node } from "./AST/node"
 
+
+/**
+ * Тип блоков
+ * */
 export type ObjectType = {
     objects: Object[]
     brief?: Node | null,
@@ -13,7 +17,7 @@ export type ObjectType = {
 
 export type Object = {
     name: string | null,
-    type?: string  | null,
+    type?: string | null,
     scope?: string | null,
     lb?: string | null,
     rb?: string | null
@@ -22,4 +26,12 @@ export type Object = {
 export type SaType = {
     class: string,
     prop: string
+}
+
+
+/**
+ * Тип ссылок
+ */
+export type LinksMapType = {
+    [key: string]: { name: string, desc: string,  scope?: string | null, type?: string | null, lb: string | null, rb: string | null }
 }
