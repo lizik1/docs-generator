@@ -2,32 +2,32 @@
  типы узлов
  */
 export const nodeNames = {
-    block: "Block",
-    qmlProperty: "QmlProperty",
-    qmlSignal: "QmlSignal",
-    qmlMethod: "QmlMethod",
-    type: "Type",
-    inherits: 'Inherits',
-    inqmlmodule: 'Inqmlmodule',
-    ingroup: 'Ingroup',
-    fullObjectName: "FullObjectName",
-    scopeNameNode: "ScopeNameNode",
-    nameNode: "NameNode",
-    description: "Description",
-    brief: 'Brief',
-    note: "Note",
-    text: "Text",
-    seeAlso: "SeeAlso",
-    reference: "Reference",
-    leftBracketNode: "LeftBracketNode",
-    rightBracketNode: "RightBracketNode",
-    groupNode: 'groupNode',
-    qmlType: 'qmlType',
-    sections2: 'Sections2',
-    section2: 'Section2',
-    sections1: 'Sections1',
-    section1: 'Section1',
-}
+  block: "Block",
+  qmlProperty: "QmlProperty",
+  qmlSignal: "QmlSignal",
+  qmlMethod: "QmlMethod",
+  type: "Type",
+  inherits: "Inherits",
+  inqmlmodule: "Inqmlmodule",
+  ingroup: "Ingroup",
+  fullObjectName: "FullObjectName",
+  scopeNameNode: "ScopeNameNode",
+  nameNode: "NameNode",
+  description: "Description",
+  brief: "Brief",
+  note: "Note",
+  text: "Text",
+  seeAlso: "SeeAlso",
+  reference: "Reference",
+  leftBracketNode: "LeftBracketNode",
+  rightBracketNode: "RightBracketNode",
+  groupNode: "groupNode",
+  qmlType: "qmlType",
+  sections2: "Sections2",
+  section2: "Section2",
+  sections1: "Sections1",
+  section1: "Section1",
+};
 
 /**
  * Класс Node предназначен для создания узлов в дереве
@@ -37,19 +37,21 @@ export const nodeNames = {
  * @param value - значение ущла
  */
 export class Node {
-    children: Node[];
+  children: Node[];
 
-    constructor(public type: string, public value: string | null = null) {
-        this.children = [];
-    }
+  constructor(
+    public type: string,
+    public value: string | null = null,
+  ) {
+    this.children = [];
+  }
 
-    /**
-     * Метод для добавления дочерней ноды
-     *
-     * @param child - дочерняя нода
-     */
-    addChild(child: Node) {
-        this.children.push(child);
-    }
+  /**
+   * Метод для добавления дочерней ноды
+   *
+   * @param child - дочерняя нода
+   */
+  addChild(child: Node) {
+    this.children.push(child);
+  }
 }
-
