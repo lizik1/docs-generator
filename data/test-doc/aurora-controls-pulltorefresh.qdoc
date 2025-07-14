@@ -1,0 +1,236 @@
+/*!
+    \qmltype PullToRefresh
+    \inherits QObject
+    \inqmlmodule Aurora.Controls
+    \ingroup aurora-controls-gestures
+
+    \brief Provides Pull-to-refresh gesture for Items.
+
+    Pull-to-refresh is a user interface interaction in which the user touches the screen in an area of a
+    visual item whose content needs to be refreshed, pulls the touch point down beyond the refresh trigger
+    boundary and releases it to refresh the content of that item.
+
+    The item on which gesture is enabled is called \e RefreshContainer.
+
+    The refresh trigger boundary is determined by a distance of \c 30 millimeters down from the point at which
+    the gesture started. Releasing the touch point at or below this boundary initiates the refresh process,
+    which is indicated by a special refresh indicator item. Once the refresh process is complete, the user can
+    optionally be shown the resulting status of the refresh, such as whether refresh was successful or failed.
+
+    \section1 Gesture user interface
+    \image aurora-controls-pulltorefresh-user-interface.png
+    The user interface consists of an information block, which can display text, an icon or a refresh indicator
+    depending on the state of the gesture, and, a handle block which is displayed while performing the
+    gesture.
+
+    \section1 Gesture states
+    The gesture has 6 states that it switches between based on input:
+    \list
+    \li \b {Idle} - the gesture's default state. The user is not interacting with the \e RefreshContainer
+        through touch, and gesture is not in \e Refreshing or \e {Displaying refresh status} state.
+        Visually, the gesture user interface is not displayed.
+    \li \b {Interacting} - when the user activated gesture by pulling touch point down, and before the trigger
+        boundary is reached.
+        \list
+        \li If the user releases the touch point while in this state, the gesture returns to \e Idle state.
+        \li After the trigger boundary has reached, the user is notified by vibration response, and the
+            gesture switches to the \e Pending state.
+        \li If \e RefreshContainer is \l Flickable or inherit from it, and \l Flickable drag gesture is
+            active, and the user dragged \l Flickable content up into its boundaries, the gesture switches to
+            the \e Peeking state.
+        \endlist
+        \image aurora-controls-pulltorefresh-interacting.png
+        Visually, the information block and the handle block are displayed. The information block displays
+        the description text. Both blocks are shifted vertically following the shift of the touch point.
+    \li \b {Pending} - when the user has moved the touch point down to the trigger boundary or further.
+        \list
+        \li If the user moves the touch point back above the trigger boundary without releasing it, gesture
+            returns to the \e Interacting state.
+        \li If the user releases the touch point, the refresh process is initiated and gesture switches to the
+            \e Refreshing state.
+        \endlist
+        Visually, this state is identical to the \e Interacting state. However, when the touch point is
+        further shifted down, the information block and the handle block do not shift.
+    \li \b {Refreshing} - when the user releases the touch point at or below the trigger boundary.
+        When this state is entered, the \l refreshHandler callback function is called. The \l refreshHandler
+        function should start the content refresh process. When refresh process is complete,
+        \l refreshCompleted or \l refreshCompletedCustom should be called to finish the visualization of the
+        refresh process, and optionally display the resulting refresh status to the user.
+        \list
+        \li If \l refreshCompleted or \l refreshCompletedCustom with provided non-empty icon source or status
+            message is called, gesture switches to the \e {Displaying refresh status} state.
+        \li If \l refreshCompletedCustom with empty icon source and status message is called, gesture switches
+            to the \e Idle state.
+        \endlist
+        \image aurora-controls-pulltorefresh-refreshing.png
+        Visually, only the information block is displayed. This block displays a refresh indicator.
+    \li \b {Displaying refresh status} - when refresh has completed, and the resulting refresh status is
+        provided.
+        The gesture automatically switches from this state to the \e Idle state after 2 seconds.
+        \image aurora-controls-pulltorefresh-displaying-refresh-status.png
+        Visually, only the information block is displayed. This block can display an icon, text, or an icon
+        and text, informing the user about the resulting refresh status.
+    \li \b Peeking - when \e RefreshContainer is \l Flickable or inherit from it, and \l Flickable drag
+        gesture is active, and content is not dragged down beyond the boundary of the \l Flickable.
+        \list
+        \li If the user releases the touch point while in this state, the gesture switches to \e Idle state.
+        \li If the user drags \l Flickable content down beyond the boundary, the gesture switches to
+            \e Interacting state.
+        \endlist
+    \endlist
+    \note For \l Flickable and items inherit from it, if the {Flickable::}{boundsBehavior} is set to
+    \e Flickable.DragOverBounds or \e Flickable.DragAndOvershootBounds, the Pull-to-refresh gesture is
+    activated when the content is moved down beyond the border of the given item and deactivated when the
+    content is moved up into the border of the given item.
+
+    \section1 User interface customization
+    The following user interface elements can be changed:
+    \list
+    \li \b {Description text} - text displayed in the information block during the \e Interacting and
+        \e Pending states. The default description text is "Pull to refresh". It can be changed through
+        \l description attached property.
+    \li \b {Refresh indicator} - indicator displayed during the \e Refresh state. It can be changed by
+        providing Component of custom refresh indicator to the \l view.refreshIndicator property. The height
+        and width of the custom refresh indicator is limited by \e Theme.iconSizeSmall.
+    \li \b {Refresh status} - refresh status displayed during the \e {Displaying refresh status} state. Can be
+        displayed:
+        \list
+        \li Default "Refreshed" status by calling \l refreshCompleted without specifying the \e success
+            parameter, or by passing \c true value for \e success parameter.
+        \li Default "Refresh failed" status by calling \l refreshCompleted with \c false value for \e success
+            parameter.
+        \li Status icon by calling \l refreshCompletedCustom and providing path to icon and empty message
+            text.
+        \li Status text by calling \l refreshCompletedCustom and providing empty path to icon and message
+            text.
+        \li Status icon and text by calling \l refreshCompletedCustom with providing path to icon and message
+            text.
+        \li Refresh status display can be skipped by calling \l refreshCompletedCustom and providing empty
+            path to icon and empty message.
+        \endlist
+        The height and width of custom icon is limited by \e Theme.iconSizeSmall.
+    \endlist
+
+    \section1 Gesture integration
+
+    Basic positioners (\l Column, \l Row, \l Flow and \l Grid) and all other visual items support
+    pull-to-refresh gesture via the PullToRefresh attached property. To add the gesture support to an item,
+    \l refreshHandler callback function must be specified. To hide the refresh indicator when the refresh is
+    complete and optionally to display the resulting refresh status, \l refreshCompleted or
+    \l refreshCompletedCustom must be called.
+
+    The following code example demonstrates Pull-to-refresh integration to \l ListView:
+
+    \qml
+    import QtQuick 2.0
+    import Sailfish.Silica 1.0
+    import Aurora.Controls 1.0
+
+    ApplicationWindow {
+        initialPage: Component {
+            Page {
+                allowedOrientations: Orientation.All
+
+                Timer {
+                    id: refreshDelayTimer
+
+                    onTriggered: listView.PullToRefresh.refreshCompleted()
+                    interval: 2000
+                }
+
+                ListView {
+                    id: listView
+
+                    anchors.fill: parent
+                    model: 100
+                    delegate: Text { width: parent.width; text: index; horizontalAlignment: Text.AlignHCenter}
+                    PullToRefresh.refreshHandler: refreshDelayTimer.start
+                }
+            }
+        }
+    }
+    \endqml
+
+    \note Since the gesture user interface item is added to the \e RefreshContainer as a child item, non-basic
+    positioners are not guaranteed to work correctly.
+
+    \note If \l refreshHandler is invoked it is important to call \l refreshCompleted or
+    \l refreshCompletedCustom when refresh is done. Otherwise the gesture will stay in the \e Refreshing
+    state.
+*/
+
+/*!
+    \qmlattachedproperty bool PullToRefresh::enabled
+
+    This attached property holds whether Pull-to-refresh gesture is enabled. The default value is \c true.
+*/
+
+/*!
+    \qmlattachedproperty string PullToRefresh::description
+
+    This attached property can be used to set custom description text instead of the default gesture
+    description text. See \l {User interface customization} for more information.
+
+    If \l description is empty (the default value), the gesture default description text is displayed when the
+    user performs the gesture.
+*/
+
+/*!
+    \qmlattachedproperty var PullToRefresh::refreshHandler
+
+    This attached property holds the function that is called to start refresh. Setting \l refreshHandler to
+    \c null has the same effect as disabling gesture by setting \l enabled to false.
+
+    \note \l refreshCompleted or \l refreshCompletedCustom must be called when refresh is completed. See
+    \l {Gesture states} for more information.
+*/
+
+/*!
+    \qmlattachedproperty Component PullToRefresh::view.refreshIndicator
+
+    This attached property can be used to set custom refresh indicator instead of the default gesture refresh
+    indicator. See \l {User interface customization} for more information.
+
+    If \l view::refreshIndicator is \c null (the default value), the gesture default refresh indicator is
+    used to inform the user when refresh is in progress.
+*/
+
+/*!
+    \qmlattachedmethod void PullToRefresh::fireRefresh()
+
+    Calls \l refreshHandler function and switches PullToRefresh to \e Refreshing state. See
+    \l {Gesture states} for more information.
+
+    If refresh is already in progress, or the gesture is disabled via \l enabled property, or
+    \l refreshHandler is set to null, does nothing.
+*/
+
+/*!
+    \qmlattachedmethod void PullToRefresh::refreshCompleted(bool success)
+
+    Through this method, the PullToRefresh component is notified that the refresh is complete. If refresh is
+    not in progress, does nothing.
+
+    If \a success is \c true, or not supplied, the gesture default refresh status "Refreshed" is displayed to
+    the user. Otherwise, if success is \c false, the gesture default refresh status "Refresh failed" is
+    displayed to the user.
+*/
+
+/*!
+    \qmlattachedmethod void PullToRefresh::refreshCompletedCustom(string iconSource, string message)
+
+    This method behaves similarly to \l refreshCompleted, but allows to display to the user custom refresh
+    result status.
+
+    The \a iconSource and \a message parameters are optional. The following combinations are possible:
+    \list
+    \li \a iconSource and \a message are specified and are not empty - the corresponding message with the
+        icon will be displayed.
+    \li \a iconSource is specified and \a message is not specified or is empty - the corresponding icon
+        without text will be displayed.
+    \li \a iconSource and \a message is specified and \a iconSource is empty - the corresponding message
+        without icon will be displayed.
+    \li both, \a iconSource and \a message are not specified or are empty - the refresh indicator will be
+        hidden without displaying the resulting refresh status.
+    \endlist
+*/

@@ -1,0 +1,110 @@
+/*!
+    \qmltype PopupMenuCheckableItem
+    \inherits Item
+    \inqmlmodule Aurora.Controls
+    \ingroup aurora-controls-popupmenucomponents
+
+    \brief Элемент меню с переключателем.
+
+    Состояние переключателя определяется свойством \l checked.
+
+    Его можно использовать для набора переключаемых опций внутри меню.
+
+    \qml
+    import Sailfish.Silica 1.0
+    import Aurora.Controls 1.0
+
+    Page {
+        Rectangle {
+            id: rectangle
+
+            anchors {
+                bottom: button.top
+                horizontalCenter: button.horizontalCenter
+                bottomMargin: Theme.paddingMedium
+            }
+
+            width: Theme.iconSizeLauncher
+            height: Theme.iconSizeLauncher
+
+            color: colorCheckable.checked ? "red" : "green"
+            opacity: opacityCheckable.checked ? Theme.opacityLow : 1
+            radius: radiusCheckable.checked ? Theme.paddingMedium : 0
+        }
+
+        Button {
+            id: button
+
+            onClicked: popup.open()
+
+            anchors.centerIn: parent
+            text: "Setup"
+
+            PopupMenu {
+                id: popup
+
+                headerText: "Choose Rectangle color"
+
+                PopupMenuCheckableItem {
+                    id: colorCheckable
+                    text: "Red color"
+                    hint: "Use red color for Rectangle"
+                }
+
+                PopupMenuCheckableItem {
+                    id: opacityCheckable
+                    text: "Low opacity"
+                    hint: "Use low opacity for Rectangle"
+                }
+
+                PopupMenuCheckableItem {
+                    id: radiusCheckable
+                    text: "Rounded"
+                    hint: "Use rounded corners for Rectangle"
+                }
+            }
+        }
+    }
+    \endqml
+
+    \sa PopupMenuItem, PopupSubMenuItem, PopupMenuDividierItem, PopupMenu
+*/
+
+
+/*! \qmlproperty string PopupMenuCheckableItem::text
+    Основной текст
+*/
+
+/*! \qmlproperty string PopupMenuCheckableItem::hint
+    Дополнительный текст. Отображается под основным текстом.
+*/
+
+/*! \qmlproperty HighlightImage PopupMenuCheckableItem::icon
+    \readonly
+
+    Компонент для размещения произвольной иконки слева от текста. Иконка должна
+    быть размером Theme.iconSizeMedium.
+*/
+
+/*! \qmlproperty bool PopupMenuCheckableItem::checked
+
+    Данное свойство отражает состояние переключателя.
+
+    \note При нажатии на элемент, сначала испускается сигнал \l clicked(), а затем меняется
+    состояние \l checked.
+
+    \sa PopupMenuCheckableItem::clicked()
+*/
+
+/*! \qmlproperty bool PopupMenuCheckableItem::closeOnClick
+
+    Если true, то PopupMenu будет закрыто при активации элемента.
+    Значение по умолчанию: true
+*/
+
+/*! \qmlsignal PopupMenuCheckableItem::clicked()
+
+    Данный сигнал испускается при выборе пункта меню пользователем.
+
+    \sa PopupMenuCheckableItem::checked
+*/

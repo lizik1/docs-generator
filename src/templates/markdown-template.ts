@@ -37,6 +37,7 @@ export default class MarkdownTemplate {
   constructor(
     private tree: Node,
     private libName: string,
+    private fullPath: string,
   ) {}
 
   /**
@@ -431,7 +432,7 @@ export default class MarkdownTemplate {
     let pos = curPos;
     let lStr = "";
     if (text.children[pos].type !== tokenNames.lcb) {
-      console.error(`Ошибка синтаксиса на позиции ${pos}`);
+      console.error(`Ошибка синтаксиса на позиции ${pos} ${text.children[pos].value} [${this.fullPath}]`);
     }
     pos++;
     while (pos < textLength) {

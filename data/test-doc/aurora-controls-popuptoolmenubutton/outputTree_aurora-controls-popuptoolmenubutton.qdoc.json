@@ -1,0 +1,1513 @@
+{
+  "type": "root",
+  "value": "aurora-controls",
+  "children": [
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "qmlType",
+          "value": null,
+          "children": [
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "NameNode",
+                  "value": "PopupToolMenuButton",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Inherits",
+          "value": null,
+          "children": [
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "NameNode",
+                  "value": "Item",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Inqmlmodule",
+          "value": null,
+          "children": [
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "NameNode",
+                  "value": "Aurora.Controls",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Ingroup",
+          "value": null,
+          "children": [
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "NameNode",
+                  "value": "aurora-controls-popupmenucomponents",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Brief",
+          "value": null,
+          "children": [
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Кнопка",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "для",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "панели",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "инструментов",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "l",
+              "value": "\\l",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "PopupToolMenu",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "word",
+              "value": "Данный",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "компонент",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "служит",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "для",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "создания",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "кнопок",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "на",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "панели",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "инструментов",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "PopupToolMenu",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    \n    ",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "SeeAlso",
+          "value": null,
+          "children": [
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "PopupToolMenu",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "qml",
+              "value": "\\qml",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "import",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Sailfish.Silica",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "1.0",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "import",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Aurora.Controls",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "1.0",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n    ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Page",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n        ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Button",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n            ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "onClicked",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "popup.open",
+              "children": []
+            },
+            {
+              "type": "lb",
+              "value": "(",
+              "children": []
+            },
+            {
+              "type": "rb",
+              "value": ")",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n            ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "anchors.centerIn",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "parent",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n            ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "text",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "wordInQuotes",
+              "value": "\"popup\"",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n            ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "PopupToolMenu",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "id",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "popup",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n                ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "toolbar.buttons",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lsb",
+              "value": "[",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                    ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "PopupToolMenuButton",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                        ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "onClicked",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "console.log",
+              "children": []
+            },
+            {
+              "type": "lb",
+              "value": "(",
+              "children": []
+            },
+            {
+              "type": "wordInQuotes",
+              "value": "\"Refresh clicked\"",
+              "children": []
+            },
+            {
+              "type": "rb",
+              "value": ")",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                        ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "icon.source",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "wordInQuotes",
+              "value": "\"image://theme/icon-m-refresh\"",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                    ",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                    ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "PopupToolMenuButton",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                        ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "onClicked",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "console.log",
+              "children": []
+            },
+            {
+              "type": "lb",
+              "value": "(",
+              "children": []
+            },
+            {
+              "type": "wordInQuotes",
+              "value": "\"Mute clicked\"",
+              "children": []
+            },
+            {
+              "type": "rb",
+              "value": ")",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                        ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "icon.source",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "wordInQuotes",
+              "value": "\"image://theme/icon-m-mic-mute\"",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                    ",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                    ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "PopupToolMenuButton",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                        ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "onClicked",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "console.log",
+              "children": []
+            },
+            {
+              "type": "lb",
+              "value": "(",
+              "children": []
+            },
+            {
+              "type": "wordInQuotes",
+              "value": "\"Like clicked\"",
+              "children": []
+            },
+            {
+              "type": "rb",
+              "value": ")",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                        ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "icon.source",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "wordInQuotes",
+              "value": "\"image://theme/icon-m-like\"",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                    ",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                ",
+              "children": []
+            },
+            {
+              "type": "lsb",
+              "value": "]",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n                ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "PopupMenuItem",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "text",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "wordInQuotes",
+              "value": "\"Item 1\"",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "PopupMenuItem",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "text",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "wordInQuotes",
+              "value": "\"Item 2\"",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "PopupMenuItem",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "text",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "wordInQuotes",
+              "value": "\"Item 3\"",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n            ",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n        ",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "endqml",
+              "value": "\\endqml",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlProperty",
+          "value": null,
+          "children": [
+            {
+              "type": "Type",
+              "value": "HighlightImage",
+              "children": []
+            },
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "PopupToolMenuButton",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "icon",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "word",
+              "value": "Данное",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "свойство",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "содержит",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "иконку",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ".",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Размер",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "иконки",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "должен",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "быть",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Theme.iconSizeSmallPlus",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlProperty",
+          "value": null,
+          "children": [
+            {
+              "type": "Type",
+              "value": "bool",
+              "children": []
+            },
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "PopupToolMenuButton",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "closeOnClick",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "word",
+              "value": "Если",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "true",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ",",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "то",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "PopupToolMenu",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "будет",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "закрыто",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "при",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "активации",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "элемента",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ".",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Значение",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "по",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "умолчанию",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "true",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlSignal",
+          "value": null,
+          "children": [
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "PopupToolMenuButton",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "clicked",
+                  "children": []
+                },
+                {
+                  "type": "LeftBracketNode",
+                  "value": "(",
+                  "children": []
+                },
+                {
+                  "type": "RightBracketNode",
+                  "value": ")",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "word",
+              "value": "Данный",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "сигнал",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "испускается",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "если",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "нажать",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "на",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "кнопку",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "на",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "панели",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "инструментов",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ".",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

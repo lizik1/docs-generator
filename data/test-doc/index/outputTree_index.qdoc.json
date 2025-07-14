@@ -1,0 +1,604 @@
+{
+  "type": "root",
+  "value": "aurora-controls",
+  "children": [
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "word",
+              "value": "e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "aurora-controls.html",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "word",
+              "value": "Aurora",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Controls",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "QML",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Module",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "word",
+              "value": "Aurora",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Controls",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "QML",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Module",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Sections2",
+          "value": null,
+          "children": [
+            {
+              "type": "Section2",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "NameNode",
+                      "value": "Reference documentation",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "Description",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "space",
+                      "value": "\n",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "word",
+              "value": "st",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "l",
+              "value": "\\l",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Aurora",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Controls",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Reference",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "SeeAlso",
+          "value": null,
+          "children": [
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "https",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "slash",
+              "value": "/",
+              "children": []
+            },
+            {
+              "type": "slash",
+              "value": "/",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "doc.qt.io",
+              "children": []
+            },
+            {
+              "type": "slash",
+              "value": "/",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "qt-5",
+              "children": []
+            },
+            {
+              "type": "slash",
+              "value": "/",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "qtqml-index.html",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "QML",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "overview",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "documentation",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ",",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "https",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "slash",
+              "value": "/",
+              "children": []
+            },
+            {
+              "type": "slash",
+              "value": "/",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "doc.qt.io",
+              "children": []
+            },
+            {
+              "type": "slash",
+              "value": "/",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "qt-5",
+              "children": []
+            },
+            {
+              "type": "slash",
+              "value": "/",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "qtquick-index.html",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Qt",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Quick",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "overview",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "documentation",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ",",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "https",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "slash",
+              "value": "/",
+              "children": []
+            },
+            {
+              "type": "slash",
+              "value": "/",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "doc.qt.io",
+              "children": []
+            },
+            {
+              "type": "slash",
+              "value": "/",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "qt-5",
+              "children": []
+            },
+            {
+              "type": "slash",
+              "value": "/",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "qtquick-qmlmodule.html",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Full",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "list",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "of",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Qt",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Quick",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "2.0",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "types",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

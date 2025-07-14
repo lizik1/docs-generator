@@ -1,0 +1,87 @@
+/*!
+    \qmltype PopupMenuItem
+    \inherits Item
+    \inqmlmodule Aurora.Controls
+    \ingroup aurora-controls-popupmenucomponents
+
+    \brief Стандартный элемент для PopupMenu
+
+    Стандартный элемент для PopupMenu. Служит для создания пунктов меню,
+    имеет два поля для текстового описания и две иконки, которые отображаются
+    слева и справа внутри компонента.
+
+    \qml
+    import Sailfish.Silica 1.0
+    import Aurora.Controls 1.0
+
+    Page {
+        Button {
+            onClicked: popup.open()
+
+            anchors.centerIn: parent
+            text: "Show popup"
+
+            PopupMenu {
+                id: popup
+
+                PopupMenuItem {
+                    text: "Menu Item 1"
+                    hint: "First menu item"
+                }
+
+                PopupMenuItem {
+                    text: "Menu Item 2"
+                    hint: "Second menu item"
+                }
+
+                PopupMenuItem {
+                    text: "Menu Item 3"
+                    hint: "Third menu item"
+                }
+            }
+        }
+    }
+    \endqml
+
+    \sa PopupMenuCheckableItem, PopupSubMenuItem, PopupMenuDividerItem, PopupMenu
+*/
+
+
+/*! \qmlproperty string PopupMenuItem::text
+    Основной текст
+    \sa PopupMenuItem::hint
+*/
+
+/*! \qmlproperty string PopupMenuItem::hint
+    Дополнительный текст. Отображается под основным текстом.
+    \sa PopupMenuItem::text
+*/
+
+/*! \qmlproperty HighlightImage PopupMenuItem::icon
+    \readonly
+
+    Компонент для размещения иконки слева от текста. Иконка должна
+    быть размером Theme.iconSizeSmallPlus.
+
+    \sa PopupMenuItem::secondaryIcon
+*/
+
+/*! \qmlproperty HighlightImage PopupMenuItem::secondaryIcon
+    \readonly
+
+    Компонент для размещения иконки справа от текста. Иконка должна
+    быть размером Theme.iconSizeSmallPlus.
+
+    \sa PopupMenuItem::icon
+*/
+
+/*! \qmlproperty bool PopupMenuItem::closeOnClick
+
+    Если true, то PopupMenu будет закрыт при активации элемента.
+    Значение по умолчанию: true
+*/
+
+/*! \qmlsignal PopupMenuItem::clicked()
+
+    Данный сигнал испускается при выборе пункта меню пользователем.
+*/

@@ -21,10 +21,6 @@ Styled container for organizing navigation in applications. [Подробнее.
 ## Сигналы { #signals }
 * [headerClicked()](#headerClicked-method)
 
-## Методы { #methods }
-* [open()](#open-method)
-* [close()](#close-method)
-
 ## Подробное описание { #details }
 AppBar is a styled component for organizing navigation in applications. AppBar consists of the [Header block](#header-block)
 the controls block and the [Context Hint](#context-hint) The header block is optional, to see more: [Header block](#header-block)
@@ -105,7 +101,7 @@ opened : bool
 ```
 This property holds whether the AppBar is open.
 
-**См.также** [AppBar::open](#open-method), [AppBar::close](#close-method)
+**См.также** 
 ```qml { #iconContainer.backgroundColor-prop }
 iconContainer.backgroundColor : color
 ```
@@ -185,18 +181,3 @@ This signal emitted when header block has been clicked. This signal is emitted o
 [AppBar::headerClickable](#headerClickable-prop) is true.
 
 **См.также** [AppBar::headerClickable](#headerClickable-prop)
-
-## Описание методов {#описание-методов} 
-```qml { #open-method }
-open()
-```
-Shows the AppBar to the user.
-**Примечание.** This function has no effect if the AppBar is placed into SplitView with multiple visible pages.
-In this case, the Appbar is always open.
-
-```qml { #close-method }
-close()
-```
-Hides the AppBar.
-**Примечание.** This function has no effect if the AppBar is placed into SplitView with multiple visible pages.
-In this case, the Appbar is always open.

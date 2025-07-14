@@ -1,0 +1,57 @@
+/*!
+    \qmltype AppBarSearchField
+    \inherits SilicaMouseArea
+    \inqmlmodule Aurora.Controls
+    \ingroup aurora-controls-appbarcomponents
+
+    \brief A text field for entering a text search query.
+
+    The SearchField type displays a single line of editable plain text along with a search icon
+    and a button that clears the entered text when clicked.
+
+    \sa AppBar, AppBarSpacer, AppBarButton
+*/
+
+/*!
+    \qmlproperty string AppBarSearchField::placeholderText
+
+    The text to be displayed when AppBarSearchField::text is empty.
+
+    \sa TextField::placeholderText
+*/
+
+/*!
+    \qmlproperty string AppBarSearchField::context
+
+    This property holds the text that will be displayed in the AppBar context hint block when the component is focused.
+*/
+
+/*!
+    \qmlproperty string AppBarSearchField::text
+
+    The displayed text.
+
+    \sa TextField::text
+*/
+
+/*!
+    \qmlproperty bool AppBarSearchField::backgroundEnabled
+
+    This property enables rounded background under the search field component.
+*/
+
+/*!
+    \qmlproperty real AppBarSearchField::minimalWidth
+    \readonly
+
+    This property holds the minimal width of the search field component. The component width can't be lower
+    than this value.
+*/
+
+/*!
+    \qmlproperty real AppBarSearchField::preferredWidth
+
+    This property controls the preferred size of the search field. The search field width will be set to
+    minimal between AppBarSearchField::preferredWidth and AppBarSearchField::minimalWidth if
+    AppBarSearchField::preferredWidth not equal to zero, otherwise it would fit whole available space in AppBar.
+*/

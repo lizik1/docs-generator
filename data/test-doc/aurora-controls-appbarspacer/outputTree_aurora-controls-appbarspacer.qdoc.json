@@ -1,0 +1,1478 @@
+{
+  "type": "root",
+  "value": "aurora-controls",
+  "children": [
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "qmlType",
+          "value": null,
+          "children": [
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "NameNode",
+                  "value": "AppBarSpacer",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Inherits",
+          "value": null,
+          "children": [
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "NameNode",
+                  "value": "Item",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Inqmlmodule",
+          "value": null,
+          "children": [
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "NameNode",
+                  "value": "Aurora.Controls",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Ingroup",
+          "value": null,
+          "children": [
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "NameNode",
+                  "value": "aurora-controls-appbarcomponents",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Brief",
+          "value": null,
+          "children": [
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Fills",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "space",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "word",
+              "value": "This",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "element",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "is",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "used",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "to",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "control",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "the",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "layout",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "of",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "components",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "in",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "the",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "AppBar",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ".",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "When",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "added",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "to",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "the",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "AppBar",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ",",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "it",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "takes",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "up",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "the",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "entire",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "available",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "width",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "pushing",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "the",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "components",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "to",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "the",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "sides",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ".",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "If",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "the",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "AppBar",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "has",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "more",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "than",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "one",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "spacer",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ",",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "all",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "available",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "space",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "will",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "be",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "divided",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "equally",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "between",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "them",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ".",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "However",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "width",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "of",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "component",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "will",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "be",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "fixed",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "to",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "AppBarSpacer",
+              "children": []
+            },
+            {
+              "type": "scopeResolution",
+              "value": "::",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "fixedWidth",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "when",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "it",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "is",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "not",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "equal",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "to",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "zero",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ".",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n    ",
+              "children": []
+            },
+            {
+              "type": "qml",
+              "value": "\\qml",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "import",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Sailfish.Silica",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "1.0",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "import",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Aurora.Controls",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "1.0",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n    ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "Page",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n        ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "AppBar",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n            ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "AppBarSpacer",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n            ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "AppBarButton",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "lcb",
+              "value": "{",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n                ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "text",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ":",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "wordInQuotes",
+              "value": "\"Button\"",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n            ",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n        ",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "rcb",
+              "value": "}",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "endqml",
+              "value": "\\endqml",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n    ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "In",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "the",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "example",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "above",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ",",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "the",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "AppBarSpacer",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "shifts",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "the",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "AppBarButton",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "to",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "the",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "right",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "edge",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "of",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "the",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "AppBar",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ".",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n    ",
+              "children": []
+            }
+          ]
+        },
+        {
+          "type": "SeeAlso",
+          "value": null,
+          "children": [
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBarButton",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBar",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "Reference",
+              "value": null,
+              "children": [
+                {
+                  "type": "FullObjectName",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "ScopeNameNode",
+                      "value": "AppBarSearchField",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "Block",
+      "value": null,
+      "children": [
+        {
+          "type": "QmlProperty",
+          "value": null,
+          "children": [
+            {
+              "type": "Type",
+              "value": "real",
+              "children": []
+            },
+            {
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "ScopeNameNode",
+                  "value": "AppBarSpacer",
+                  "children": []
+                },
+                {
+                  "type": "NameNode",
+                  "value": "fixedWidth",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "Description",
+          "value": null,
+          "children": [
+            {
+              "type": "word",
+              "value": "This",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "property",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "holds",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "fixed",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "width",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "of",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "spacer",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ".",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "When",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "it",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "is",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "equal",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "to",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "zero",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "-",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "AppBarSpacer",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "will",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "fit",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "available",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "space",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": ".",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

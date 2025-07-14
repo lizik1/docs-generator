@@ -1,0 +1,38 @@
+/*!
+\qmlmodule Aurora.Controls 1.0
+\title Aurora Controls QML Types
+
+This is the alphabetical listing of all QML types from the Aurora controls module.
+*/
+
+/*!
+\page aurora-controls-reference.html
+
+\title Aurora Controls Reference
+
+\section1 Views and containers
+
+These are used to display or serve as a container for other items.
+
+\annotatedlist aurora-controls-containers
+
+\section1 AppBar Controls
+
+Control components which could be used inside AppBar component.
+
+\annotatedlist aurora-controls-appbarcomponents
+
+\section1 PopupMenu Controls
+
+Control components which could be used inside PopupMenu component.
+
+\annotatedlist aurora-controls-popupmenucomponents
+
+\section1 Gestures
+
+Components that implement gestures.
+
+\annotatedlist aurora-controls-gestures
+
+*/
+

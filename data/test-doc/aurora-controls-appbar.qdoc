@@ -99,7 +99,7 @@
 
     The iconContainer group has several properties to configure special container before header text.
     Size of the container is Theme.iconSizeMedium.
-    
+
     AppBar::iconContainer.backgroundColor holds background color of iconContainer block. The default value is "transparent".
 
     AppBar::iconContainer.radius holds radius of the container background. The default value is Theme.iconSizeMedium / 2.

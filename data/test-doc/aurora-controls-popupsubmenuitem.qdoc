@@ -1,0 +1,87 @@
+/*!
+    \qmltype PopupSubMenuItem
+    \inherits Item
+    \inqmlmodule Aurora.Controls
+    \ingroup aurora-controls-popupmenucomponents
+
+    \brief Вложенное меню для PopupMenu
+
+    Данный компонент позволяет добавить вложенные меню в PopupMenu. При активации
+    элемента осуществляется анимированный переход на вложенную страницу меню.
+    Кол-во вложенных меню ограниченно лишь аппаратными возможностями устройств.
+
+    \qml
+    import Sailfish.Silica 1.0
+    import Aurora.Controls 1.0
+
+    Page {
+        Button {
+            onClicked: popup.open()
+
+            anchors.centerIn: parent
+            text: "popup"
+
+            PopupMenu {
+                id: popup
+
+                PopupSubMenuItem {
+                    text: "Sub menu: First level"
+
+                    PopupSubMenuItem {
+                        text: "Sub menu: Second level"
+
+                        PopupMenuItem { text: "Item 1" }
+                        PopupMenuItem { text: "Item 2" }
+                        PopupMenuItem { text: "Item 3" }
+                    }
+
+                    PopupMenuItem { text: "Item 1" }
+                    PopupMenuItem { text: "Item 2" }
+                    PopupMenuItem { text: "Item 3" }
+                }
+
+                PopupMenuItem { text: "Item 1" }
+                PopupMenuItem { text: "Item 2" }
+                PopupMenuItem { text: "Item 3" }
+            }
+        }
+    }
+    \endqml
+
+    \sa PopupMenuCheckableItem, PopupSubMenu
+*/
+
+
+/*!
+    \qmlproperty string PopupSubMenuItem::text
+
+    Основной текст. Значение данного свойства будет использоваться как заголовок
+    на странице вложенного меню.
+*/
+
+/*!
+    \qmlproperty string PopupSubMenuItem::hint
+
+    Дополнительный текст. Отображается под основным текстом.
+*/
+
+/*!
+    \qmlproperty HighlightImage PopupSubMenuItem::icon
+
+    Компонент для размещения произвольной иконки слева от текста. Иконка должна
+    быть размером Theme.iconSizeMedium.
+*/
+
+/*!
+    \qmlproperty enumeration PopupSubMenuItem::headerBackground
+
+    Тип заднего фона заголовка на странице вложенного меню.
+
+    \list
+    \li PopupMenuHeader.NoBackground (default) - без заднего фона
+    \li PopupMenuHeader.SolidBackground - заливка заднего фона цветом,
+    сгенерированным из системной темы.
+    \endlist
+
+    \sa PopupSubMenu::headerText, PopupMenu::headerBackground
+*/

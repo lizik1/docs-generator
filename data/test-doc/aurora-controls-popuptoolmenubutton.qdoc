@@ -1,0 +1,67 @@
+/*!
+    \qmltype PopupToolMenuButton
+    \inherits Item
+    \inqmlmodule Aurora.Controls
+    \ingroup aurora-controls-popupmenucomponents
+
+    \brief Кнопка для панели инструментов \l PopupToolMenu
+
+    Данный компонент служит для создания кнопок на панели инструментов PopupToolMenu
+    
+    \sa PopupToolMenu
+
+    \qml
+    import Sailfish.Silica 1.0
+    import Aurora.Controls 1.0
+
+    Page {
+        Button {
+            onClicked: popup.open()
+
+            anchors.centerIn: parent
+            text: "popup"
+
+            PopupToolMenu {
+                id: popup
+
+                toolbar.buttons: [
+                    PopupToolMenuButton {
+                        onClicked: console.log("Refresh clicked")
+                        icon.source: "image://theme/icon-m-refresh"
+                    }
+                    PopupToolMenuButton {
+                        onClicked: console.log("Mute clicked")
+                        icon.source: "image://theme/icon-m-mic-mute"
+                    }
+                    PopupToolMenuButton {
+                        onClicked: console.log("Like clicked")
+                        icon.source: "image://theme/icon-m-like"
+                    }
+                ]
+
+                PopupMenuItem { text: "Item 1" }
+                PopupMenuItem { text: "Item 2" }
+                PopupMenuItem { text: "Item 3" }
+            }
+        }
+    }
+    \endqml
+*/
+
+/*!
+    \qmlproperty HighlightImage PopupToolMenuButton::icon
+    \readonly
+
+    Данное свойство содержит иконку. Размер иконки должен быть Theme.iconSizeSmallPlus
+*/
+
+/*! \qmlproperty bool PopupToolMenuButton::closeOnClick
+
+    Если true, то PopupToolMenu будет закрыто при активации элемента.
+    Значение по умолчанию: true
+*/
+
+/*! \qmlsignal PopupToolMenuButton::clicked()
+
+    Данный сигнал испускается если нажать на кнопку на панели инструментов.
+*/

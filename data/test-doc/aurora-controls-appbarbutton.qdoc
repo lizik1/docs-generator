@@ -1,0 +1,77 @@
+/*!
+    \qmltype AppBarButton
+    \inherits SilicaMouseArea
+    \inqmlmodule Aurora.Controls
+    \ingroup aurora-controls-appbarcomponents
+
+    \brief Button component for using in AppBar.
+
+    Button component does not have a background, and can have a label or/and an icon.
+    It has all MouseArea properties and methods and supports Silica.Pallete.
+
+    \sa AppBar, AppBarSpacer, AppBarSearchField
+*/
+
+/*!
+    \qmlproperty bool AppBarButton::down
+
+    This property is true while the button is pressed, and the touch position remains within the
+    button area.
+
+    \sa MouseArea::pressed
+*/
+
+/*!
+    \qmlproperty string AppBarButton::context
+
+    This property holds the text that will be displayed in the AppBar context hint block when the component is focused.
+*/
+
+/*!
+    \qmlproperty string AppBarButton::text
+
+    The text of the label shown on the button.
+*/
+
+/*!
+    \qmlproperty color AppBarButton::color
+
+    This property controls the color of the related text and icon.
+*/
+
+/*!
+    \qmlproperty color AppBarButton::highlightColor
+
+    This property controls the color of the related text and icon when button is pressed or selected by
+    the Pulley gesture.
+*/
+
+/*!
+    \qmlproperty Icon AppBarButton::icon
+    \readonly
+
+    The icon shown within button. Typically used to set the path to the icon.
+*/
+
+/*!
+    \qmlproperty real AppBarButton::preferredWidth
+
+    This property controls the preferred size of the button. Default size is Theme.iconSizeMedium
+
+    If a text or a text with an icon does not fit into the requested button size, the button width
+    will be increased to contain the text.
+*/
+
+/*!
+    \qmlproperty enumeration AppBarButton::layoutDirection
+
+    This property controls the position of the text and
+    the icon into the button relative to each other.
+
+    \list
+    \li Qt.LeftToRight (default) - The icon goes first.
+        The text is located to the right of the icon.
+    \li Qt.RightToLeft - Mirroring items relative to the default.
+        The icon is located to the right of the text.
+    \endlist
+*/

@@ -1,0 +1,3202 @@
+[
+  {
+    "type": {
+      "name": "blockStart",
+      "regex": {}
+    },
+    "text": "/*!",
+    "pos": 0
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 3
+  },
+  {
+    "type": {
+      "name": "qmlType",
+      "regex": {}
+    },
+    "text": "\\qmltype",
+    "pos": 8
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 16
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBarSearchField",
+    "pos": 17
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 34
+  },
+  {
+    "type": {
+      "name": "inherits",
+      "regex": {}
+    },
+    "text": "\\inherits",
+    "pos": 39
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 48
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "SilicaMouseArea",
+    "pos": 49
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 64
+  },
+  {
+    "type": {
+      "name": "inQmlModule",
+      "regex": {}
+    },
+    "text": "\\inqmlmodule",
+    "pos": 69
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 81
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Aurora.Controls",
+    "pos": 82
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 97
+  },
+  {
+    "type": {
+      "name": "inGroup",
+      "regex": {}
+    },
+    "text": "\\ingroup",
+    "pos": 102
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 110
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "aurora-controls-appbarcomponents",
+    "pos": 111
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 143
+  },
+  {
+    "type": {
+      "name": "brief",
+      "regex": {}
+    },
+    "text": "\\brief",
+    "pos": 149
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 155
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "A",
+    "pos": 156
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 157
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "text",
+    "pos": 158
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 162
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "field",
+    "pos": 163
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 168
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "for",
+    "pos": 169
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 172
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "entering",
+    "pos": 173
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 181
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "a",
+    "pos": 182
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 183
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "text",
+    "pos": 184
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 188
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "search",
+    "pos": 189
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 195
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "query",
+    "pos": 196
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 201
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 202
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "The",
+    "pos": 208
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 211
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "SearchField",
+    "pos": 212
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 223
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "type",
+    "pos": 224
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 228
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "displays",
+    "pos": 229
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 237
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "a",
+    "pos": 238
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 239
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "single",
+    "pos": 240
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 246
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "line",
+    "pos": 247
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 251
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "of",
+    "pos": 252
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 254
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "editable",
+    "pos": 255
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 263
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "plain",
+    "pos": 264
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 269
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "text",
+    "pos": 270
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 274
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "along",
+    "pos": 275
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 280
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "with",
+    "pos": 281
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 285
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "a",
+    "pos": 286
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 287
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "search",
+    "pos": 288
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 294
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "icon",
+    "pos": 295
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 299
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "and",
+    "pos": 304
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 307
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "a",
+    "pos": 308
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 309
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "button",
+    "pos": 310
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 316
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "that",
+    "pos": 317
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 321
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "clears",
+    "pos": 322
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 328
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 329
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 332
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "entered",
+    "pos": 333
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 340
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "text",
+    "pos": 341
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 345
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "when",
+    "pos": 346
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 350
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "clicked",
+    "pos": 351
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 358
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 359
+  },
+  {
+    "type": {
+      "name": "sa",
+      "regex": {}
+    },
+    "text": "\\sa",
+    "pos": 365
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 368
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBar",
+    "pos": 369
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ",",
+    "pos": 375
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 376
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBarSpacer",
+    "pos": 377
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ",",
+    "pos": 389
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 390
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBarButton",
+    "pos": 391
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 403
+  },
+  {
+    "type": {
+      "name": "blockEnd",
+      "regex": {}
+    },
+    "text": "*/",
+    "pos": 404
+  },
+  {
+    "type": {
+      "name": "blockStart",
+      "regex": {}
+    },
+    "text": "/*!",
+    "pos": 408
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 411
+  },
+  {
+    "type": {
+      "name": "qmlProperty",
+      "regex": {}
+    },
+    "text": "\\qmlproperty",
+    "pos": 416
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 428
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "string",
+    "pos": 429
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 435
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBarSearchField",
+    "pos": 436
+  },
+  {
+    "type": {
+      "name": "scopeResolution",
+      "regex": {}
+    },
+    "text": "::",
+    "pos": 453
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "placeholderText",
+    "pos": 455
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 470
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "The",
+    "pos": 476
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 479
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "text",
+    "pos": 480
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 484
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "to",
+    "pos": 485
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 487
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "be",
+    "pos": 488
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 490
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "displayed",
+    "pos": 491
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 500
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "when",
+    "pos": 501
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 505
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBarSearchField",
+    "pos": 506
+  },
+  {
+    "type": {
+      "name": "scopeResolution",
+      "regex": {}
+    },
+    "text": "::",
+    "pos": 523
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "text",
+    "pos": 525
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 529
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "is",
+    "pos": 530
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 532
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "empty",
+    "pos": 533
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 538
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 539
+  },
+  {
+    "type": {
+      "name": "sa",
+      "regex": {}
+    },
+    "text": "\\sa",
+    "pos": 545
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 548
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "TextField",
+    "pos": 549
+  },
+  {
+    "type": {
+      "name": "scopeResolution",
+      "regex": {}
+    },
+    "text": "::",
+    "pos": 558
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "placeholderText",
+    "pos": 560
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 575
+  },
+  {
+    "type": {
+      "name": "blockEnd",
+      "regex": {}
+    },
+    "text": "*/",
+    "pos": 576
+  },
+  {
+    "type": {
+      "name": "blockStart",
+      "regex": {}
+    },
+    "text": "/*!",
+    "pos": 580
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 583
+  },
+  {
+    "type": {
+      "name": "qmlProperty",
+      "regex": {}
+    },
+    "text": "\\qmlproperty",
+    "pos": 588
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 600
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "string",
+    "pos": 601
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 607
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBarSearchField",
+    "pos": 608
+  },
+  {
+    "type": {
+      "name": "scopeResolution",
+      "regex": {}
+    },
+    "text": "::",
+    "pos": 625
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "context",
+    "pos": 627
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 634
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "This",
+    "pos": 640
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 644
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "property",
+    "pos": 645
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 653
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "holds",
+    "pos": 654
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 659
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 660
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 663
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "text",
+    "pos": 664
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 668
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "that",
+    "pos": 669
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 673
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "will",
+    "pos": 674
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 678
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "be",
+    "pos": 679
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 681
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "displayed",
+    "pos": 682
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 691
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "in",
+    "pos": 692
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 694
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 695
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 698
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBar",
+    "pos": 699
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 705
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "context",
+    "pos": 706
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 713
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "hint",
+    "pos": 714
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 718
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "block",
+    "pos": 719
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 724
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "when",
+    "pos": 725
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 729
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 730
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 733
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "component",
+    "pos": 734
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 743
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "is",
+    "pos": 744
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 746
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "focused",
+    "pos": 747
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 754
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 755
+  },
+  {
+    "type": {
+      "name": "blockEnd",
+      "regex": {}
+    },
+    "text": "*/",
+    "pos": 756
+  },
+  {
+    "type": {
+      "name": "blockStart",
+      "regex": {}
+    },
+    "text": "/*!",
+    "pos": 760
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 763
+  },
+  {
+    "type": {
+      "name": "qmlProperty",
+      "regex": {}
+    },
+    "text": "\\qmlproperty",
+    "pos": 768
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 780
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "string",
+    "pos": 781
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 787
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBarSearchField",
+    "pos": 788
+  },
+  {
+    "type": {
+      "name": "scopeResolution",
+      "regex": {}
+    },
+    "text": "::",
+    "pos": 805
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "text",
+    "pos": 807
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 811
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "The",
+    "pos": 817
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 820
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "displayed",
+    "pos": 821
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 830
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "text",
+    "pos": 831
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 835
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 836
+  },
+  {
+    "type": {
+      "name": "sa",
+      "regex": {}
+    },
+    "text": "\\sa",
+    "pos": 842
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 845
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "TextField",
+    "pos": 846
+  },
+  {
+    "type": {
+      "name": "scopeResolution",
+      "regex": {}
+    },
+    "text": "::",
+    "pos": 855
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "text",
+    "pos": 857
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 861
+  },
+  {
+    "type": {
+      "name": "blockEnd",
+      "regex": {}
+    },
+    "text": "*/",
+    "pos": 862
+  },
+  {
+    "type": {
+      "name": "blockStart",
+      "regex": {}
+    },
+    "text": "/*!",
+    "pos": 866
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 869
+  },
+  {
+    "type": {
+      "name": "qmlProperty",
+      "regex": {}
+    },
+    "text": "\\qmlproperty",
+    "pos": 874
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 886
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "bool",
+    "pos": 887
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 891
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBarSearchField",
+    "pos": 892
+  },
+  {
+    "type": {
+      "name": "scopeResolution",
+      "regex": {}
+    },
+    "text": "::",
+    "pos": 909
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "backgroundEnabled",
+    "pos": 911
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 928
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "This",
+    "pos": 934
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 938
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "property",
+    "pos": 939
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 947
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "enables",
+    "pos": 948
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 955
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "rounded",
+    "pos": 956
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 963
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "background",
+    "pos": 964
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 974
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "under",
+    "pos": 975
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 980
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 981
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 984
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "search",
+    "pos": 985
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 991
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "field",
+    "pos": 992
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 997
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "component",
+    "pos": 998
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 1007
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 1008
+  },
+  {
+    "type": {
+      "name": "blockEnd",
+      "regex": {}
+    },
+    "text": "*/",
+    "pos": 1009
+  },
+  {
+    "type": {
+      "name": "blockStart",
+      "regex": {}
+    },
+    "text": "/*!",
+    "pos": 1013
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 1016
+  },
+  {
+    "type": {
+      "name": "qmlProperty",
+      "regex": {}
+    },
+    "text": "\\qmlproperty",
+    "pos": 1021
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1033
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "real",
+    "pos": 1034
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1038
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBarSearchField",
+    "pos": 1039
+  },
+  {
+    "type": {
+      "name": "scopeResolution",
+      "regex": {}
+    },
+    "text": "::",
+    "pos": 1056
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "minimalWidth",
+    "pos": 1058
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 1070
+  },
+  {
+    "type": {
+      "name": "readonly",
+      "regex": {}
+    },
+    "text": "\\readonly",
+    "pos": 1075
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 1084
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "This",
+    "pos": 1090
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1094
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "property",
+    "pos": 1095
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1103
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "holds",
+    "pos": 1104
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1109
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 1110
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1113
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "minimal",
+    "pos": 1114
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1121
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "width",
+    "pos": 1122
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1127
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "of",
+    "pos": 1128
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1130
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 1131
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1134
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "search",
+    "pos": 1135
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1141
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "field",
+    "pos": 1142
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1147
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "component",
+    "pos": 1148
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 1157
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1158
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "The",
+    "pos": 1159
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1162
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "component",
+    "pos": 1163
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1172
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "width",
+    "pos": 1173
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1178
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "can't",
+    "pos": 1179
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1184
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "be",
+    "pos": 1185
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1187
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "lower",
+    "pos": 1188
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 1193
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "than",
+    "pos": 1198
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1202
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "this",
+    "pos": 1203
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1207
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "value",
+    "pos": 1208
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 1213
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 1214
+  },
+  {
+    "type": {
+      "name": "blockEnd",
+      "regex": {}
+    },
+    "text": "*/",
+    "pos": 1215
+  },
+  {
+    "type": {
+      "name": "blockStart",
+      "regex": {}
+    },
+    "text": "/*!",
+    "pos": 1219
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 1222
+  },
+  {
+    "type": {
+      "name": "qmlProperty",
+      "regex": {}
+    },
+    "text": "\\qmlproperty",
+    "pos": 1227
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1239
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "real",
+    "pos": 1240
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1244
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBarSearchField",
+    "pos": 1245
+  },
+  {
+    "type": {
+      "name": "scopeResolution",
+      "regex": {}
+    },
+    "text": "::",
+    "pos": 1262
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "preferredWidth",
+    "pos": 1264
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 1278
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "This",
+    "pos": 1284
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1288
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "property",
+    "pos": 1289
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1297
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "controls",
+    "pos": 1298
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1306
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 1307
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1310
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "preferred",
+    "pos": 1311
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1320
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "size",
+    "pos": 1321
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1325
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "of",
+    "pos": 1326
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1328
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 1329
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1332
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "search",
+    "pos": 1333
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1339
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "field",
+    "pos": 1340
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 1345
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1346
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "The",
+    "pos": 1347
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1350
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "search",
+    "pos": 1351
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1357
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "field",
+    "pos": 1358
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1363
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "width",
+    "pos": 1364
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1369
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "will",
+    "pos": 1370
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1374
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "be",
+    "pos": 1375
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1377
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "set",
+    "pos": 1378
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1381
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "to",
+    "pos": 1382
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 1384
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "minimal",
+    "pos": 1389
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1396
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "between",
+    "pos": 1397
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1404
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBarSearchField",
+    "pos": 1405
+  },
+  {
+    "type": {
+      "name": "scopeResolution",
+      "regex": {}
+    },
+    "text": "::",
+    "pos": 1422
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "preferredWidth",
+    "pos": 1424
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1438
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "and",
+    "pos": 1439
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1442
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBarSearchField",
+    "pos": 1443
+  },
+  {
+    "type": {
+      "name": "scopeResolution",
+      "regex": {}
+    },
+    "text": "::",
+    "pos": 1460
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "minimalWidth",
+    "pos": 1462
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1474
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "if",
+    "pos": 1475
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 1477
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBarSearchField",
+    "pos": 1482
+  },
+  {
+    "type": {
+      "name": "scopeResolution",
+      "regex": {}
+    },
+    "text": "::",
+    "pos": 1499
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "preferredWidth",
+    "pos": 1501
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1515
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "not",
+    "pos": 1516
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1519
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "equal",
+    "pos": 1520
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1525
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "to",
+    "pos": 1526
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1528
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "zero",
+    "pos": 1529
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ",",
+    "pos": 1533
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1534
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "otherwise",
+    "pos": 1535
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1544
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "it",
+    "pos": 1545
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1547
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "would",
+    "pos": 1548
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1553
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "fit",
+    "pos": 1554
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1557
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "whole",
+    "pos": 1558
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1563
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "available",
+    "pos": 1564
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1573
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "space",
+    "pos": 1574
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1579
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "in",
+    "pos": 1580
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 1582
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBar",
+    "pos": 1583
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 1589
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 1590
+  },
+  {
+    "type": {
+      "name": "blockEnd",
+      "regex": {}
+    },
+    "text": "*/",
+    "pos": 1591
+  }
+]

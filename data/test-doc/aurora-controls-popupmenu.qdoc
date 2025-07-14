@@ -1,0 +1,353 @@
+/*!
+    \qmltype PopupMenu
+    \inherits Item
+    \inqmlmodule Aurora.Controls
+    \ingroup aurora-controls-containers
+
+    \brief Контейнер для создания всплывающих меню в приложении.
+
+    PopupMenu служит для создания всплывающего меню. PopupMenu имеет постраничную верстку,
+    каждая страница может содержать список PopupMenuItem и производных от PopupMenuItem компонентов
+    (\l PopupMenuCheckableItem, \l PopupSubMenuItem), а так же \l PopupMenuDividerItem.
+
+    \note PopupMenu в качестве дочерних элементов может принимать только визуальные компоненты,
+    унаследованные от Item.
+
+    \sa PopupMenuItem, PopupMenuCheckableItem, PopupSubMenuItem, PopupMenuDividerItem, PopupToolMenu, PopupToolMenuButton
+
+    Пример ниже демонстрирует простое использование PopupMenu с использованием кнопки \l Button в
+    качестве родительского компонента.
+
+    \qml
+    import Sailfish.Silica 1.0
+    import Aurora.Controls 1.0
+
+    Page {
+        Button {
+            onClicked: popup.open()
+
+            anchors.centerIn: parent
+            text: "popup"
+
+            PopupMenu {
+                id: popup
+
+                PopupSubMenuItem {
+                    text: "Edit"
+                    icon.source: "image://theme/icon-m-edit"
+
+                    PopupMenuItem { text: "Copy" }
+                    PopupMenuItem { text: "Cut" }
+                    PopupMenuDividerItem {}
+                    PopupMenuItem { text: "Paste" }
+                }
+
+                PopupMenuDividerItem {}
+
+                PopupMenuItem {
+                    text: "Print document"
+                    hint: "Choose printer and print document"
+                    icon.source: "image://theme/icon-m-print"
+                }
+
+                PopupMenuDividerItem {}
+
+                PopupMenuItem {
+                    text: "Delete document"
+                    hint: "Delete current document"
+                    icon.source: "image://theme/icon-m-delete"
+                }
+            }
+        }
+    }
+    \endqml
+
+    \section1 Позиционирование на экране
+    Позиционирование PopupMenu полностью автоматизировано. Для показа PopupMenu,
+    необходимо передать в метод \l open(\e baseItem) базовый элемент \e baseItem, от которого
+    будет рассчитываться позиционирование PopupMenu на экране. Если метод \l open(baseItem)
+    вызвать без аргументов, то расчет позиции будет происходить от родительского
+    элемента. PopupMenu автоматически рисуется поверх всего контента на странице, и
+    автоматически закрывается, если происходит касание или клик вне области
+    PopupMenu.
+
+    \section1 Позиционирование относительно базового элемента
+    При показе PopupMenu на экране, всегда выбирается большая свободная часть
+    экрана относительно элемента для которого вызван метод \l open(baseItem).
+    При этом, если \l preferredHeight меньше высоты нижней части экрана, то
+    предпочитается разворачивание PopupMenu под элементом \e baseItem.
+
+    \image aurora-controls-popup-postiton-screen.svg
+
+    Если базовым элементом \e baseItem является \l AppBarButton, то при использовании
+    жеста y, PopupMenu будет показан в нижней части экрана. На смартфонах PopupMenu
+    будет развернут по центру нижней грани экрана, занимая всю ширину экрана, не зависимо
+    от того, с какой стороны экрана был выполнен жест.
+
+    \image aurora-controls-popup-postiton-pulley-screen-small.svg
+
+    На планшетах PopupMenu будет развернут от нижнего угла экрана, с той стороны где был
+    выполнен жест Pulley.
+
+    \image aurora-controls-popup-postiton-pulley-screen-large.svg
+*/
+
+/*!
+    \qmlproperty qreal PopupMenu::preferredWidth
+
+    Данное свойство содержит предпочитаемую ширину PopupMenu.
+
+    \sa PopupMenu::implicitWidth, PopupMenu::width, PopupMenu::contentWidth
+*/
+
+/*!
+    \qmlproperty qreal PopupMenu::preferredHeight
+
+    Данное свойство содержит предпочитаемую высоту PopupMenu.
+
+    \sa PopupMenu::implicitHeight, PopupMenu::height, PopupMenu::contentHeight
+*/
+
+/*!
+    \qmlproperty qreal PopupMenu::implicitWidth
+
+    Данное свойство содержит ширину компонента, вычисляемую с учетом местоположения
+    PopupMenu на экране.
+
+    \sa PopupMenu::preferredWidth, PopupMenu::width, PopupMenu::contentWidth
+*/
+
+/*!
+    \qmlproperty qreal PopupMenu::implicitHeight
+
+    Данное свойство содержит высоту компонента, вычисляемую с учетом местоположения
+    PopupMenu на экране.
+
+    \sa PopupMenu::preferredHeight, PopupMenu::height, PopupMenu::contentHeight
+*/
+
+/*!
+    \qmlproperty qreal PopupMenu::contentWidth
+
+    Данное свойство содержит ширину контента на текущей странице в PopupMenu.
+
+    \note Не рекомендуется менять данное значение, оно расчитывается автоматически.
+
+    \sa PopupMenu::preferredWidth, PopupMenu::width, PopupMenu::implicitWidth
+*/
+
+/*!
+    \qmlproperty qreal PopupMenu::contentHeight
+
+    Данное свойство содержит высоту контента на текущей странице в PopupMenu
+
+    \note Не рекомендуется менять данное значение, оно расчитывается автоматически.
+
+    \sa PopupMenu::preferredHeight, PopupMenu::height, PopupMenu::implicitHeight
+*/
+
+/*!
+    \qmlmethod PopupMenu::open(baseItem)
+
+    Показывает PopupMenu. Расположение на экране рассчитывается относительно \e baseIten.
+
+    \sa PopupMenu::close()
+
+    \qml
+    import Sailfish.Silica 1.0
+    import Aurora.Controls 1.0
+
+    Page {
+        Button {
+            id: button
+            onClicked: popup.open(button)
+            anchors.centerIn: parent
+        }
+
+        PopupMenu {
+            id: popup
+
+            PopupMenuItem { text: "Item 1" }
+            PopupMenuItem { text: "Item 2" }
+            PopupMenuItem { text: "Item 3" }
+        }
+    }
+    \endqml
+
+    Если вызвать метод без аргументов, то расположение на экране будет рассчитываться
+    относительно родительского компонента.
+
+    \qml
+    import Sailfish.Silica 1.0
+    import Aurora.Controls 1.0
+
+    Page {
+        Button {
+            onClicked: popup.open()
+            anchors.centerIn: parent
+
+            PopupMenu {
+                id: popup
+
+                PopupMenuItem { text: "Item 1" }
+                PopupMenuItem { text: "Item 2" }
+                PopupMenuItem { text: "Item 3" }
+            }
+        }
+    }
+    \endqml
+*/
+
+/*!
+    \qmlmethod PopupMenu::close()
+
+    Закрывает PopupMenu.
+
+    \sa PopupMenu::open(baseItem)
+*/
+
+/*!
+    \qmlsignal PopupMenu::aboutToHide()
+
+    Данный сигнал испускается вначале анимации закрытия PopupMenu при вызове
+    метода \l close().
+
+    \sa PopupMenu::close()
+*/
+
+/*!
+    \qmlsignal PopupMenu::closed()
+
+    Данный сигнал испускается после завершения анимации закрытия PopupMenu при
+    вызове метода \l close().
+
+    \sa PopupMenu::close()
+*/
+
+/*!
+    \qmlsignal PopupMenu::aboutToShow()
+
+    Данный сигнал испускается вначале анимации открытия PopupMenu при вызове
+    метода \l open(baseItem).
+
+    \sa PopupMenu::open(baseItem)
+*/
+
+/*!
+    \qmlsignal PopupMenu::opened()
+
+    Данный сигнал испускается после завершения анимации открытия PopupMenu при
+    вызове метода \l open(baseItem).
+
+    \sa PopupMenu::open(baseItem)
+*/
+
+/*!
+    \qmlproperty qreal PopupMenu::progress
+    \readonly
+
+    Данное свойство отражает текущий прогресс анимации открытия или закрытия PopupMenu.
+    Значение свойства изменяется в пределах от 0 до 1.
+    Если \l progress равен 0, значит меню полностью закрыто, если \l progress равен 1, значит меню
+    полностью открыто.
+    Данное свойство можно использовать для привязки внешних анимаций к анимации открытия
+    и скрытия PopupMenu, например для произвольного эффекта скрытия контента приложения
+    и акцентирования внимания на PopupMenu.
+
+    \qml
+    import Sailfish.Silica 1.0
+    import Aurora.Controls 1.0
+
+    Page {
+        Label {
+            anchors {
+                bottom: button.top
+                bottomMargin: Theme.paddingLarge
+                horizontalCenter: button.horizontalCenter
+            }
+
+            text: "Some Application content"
+            // change opacity from 1.0 to Theme.opacityLow with popup.progress
+            opacity: 1.0 - (1.0 - Theme.opacityLow) * popup.progress
+        }
+
+        Button {
+            id: button
+            onClicked: popup.open(button)
+            anchors.centerIn: parent
+        }
+
+        PopupMenu {
+            id: popup
+
+            PopupMenuItem { text: "Item 1" }
+            PopupMenuItem { text: "Item 2" }
+            PopupMenuItem { text: "Item 3" }
+        }
+    }
+    \endqml
+*/
+
+/*!
+    \qmlproperty bool PopupMenu::opened
+
+    Данное свойство отражает состояние PopupMenu: true когда PopupMenu полностью завершило анимацию
+    открытия и отображено на экране (\l progress равен 1) и false в противном случае (\l progress
+    меньше 1).
+
+    \sa PopupMenu::progress
+*/
+
+/*!
+    \qmlproperty Item PopupMenu::contentItem
+
+    Данное свойство содержит компонент где находится весь контент PopupMenu.
+
+    \note Не рекомендуется как либо модифицировать данный компонент или подменять его.
+
+    \sa PopupMenu::backgroundItem
+*/
+
+/*!
+    \qmlproperty Item PopupMenu::backgroundItem
+
+    Данное свойство содержит компонент для отображения фона PopupMenu.
+
+    \note Не рекомендуется как либо модифицировать данный компонент или подменять его.
+
+    \sa PopupMenu::contentItem
+*/
+
+/*!
+    \qmlproperty list<Item> PopupMenu::items
+    \default
+
+    Данный компонент содержит список всех дочерних элементов базовой страницы
+    в PopupMenu.
+
+    \sa PopupSubMenu::items
+*/
+
+
+/*!
+    \qmlproperty string PopupMenu::headerText
+
+    Данное свойство используется для размещения текста в заголовке PopupMenu.
+    Если текст не задан, то заголовок не будет отображаться.
+
+    \sa PopupMenu::headerBackground, PopupSubMenu::headerText
+*/
+
+/*!
+    \qmlproperty enumeration PopupMenu::headerBackground
+
+    Тип заднего фона заголовка PopupMenu.
+
+    \list
+    \li PopupMenuHeader.NoBackground (default) - без заднего фона
+    \li PopupMenuHeader.SolidBackground - заливка заднего фона цветом,
+    сгенерированным из системной темы.
+    \endlist
+
+    \sa PopupMenu::headerText, PopupSubMenu::headerBackground
+*/

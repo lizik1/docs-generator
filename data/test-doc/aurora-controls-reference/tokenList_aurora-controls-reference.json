@@ -1,0 +1,1314 @@
+[
+  {
+    "type": {
+      "name": "blockStart",
+      "regex": {}
+    },
+    "text": "/*!",
+    "pos": 0
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 3
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 8
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 13
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 18
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 23
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 28
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 33
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 38
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 43
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 48
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 53
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 58
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 63
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 68
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 73
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 78
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 83
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 88
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 93
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 98
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 103
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 108
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 113
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 118
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 123
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 128
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 133
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 138
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 143
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 148
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 153
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 158
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "ge",
+    "pos": 163
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 165
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "aurora-controls-reference.html",
+    "pos": 166
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 196
+  },
+  {
+    "type": {
+      "name": "title",
+      "regex": {}
+    },
+    "text": "\\title",
+    "pos": 198
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 204
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Aurora",
+    "pos": 205
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 211
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Controls",
+    "pos": 212
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 220
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Reference",
+    "pos": 221
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 230
+  },
+  {
+    "type": {
+      "name": "section1",
+      "regex": {}
+    },
+    "text": "\\section1",
+    "pos": 232
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 241
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Views",
+    "pos": 242
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 247
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "and",
+    "pos": 248
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 251
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "containers",
+    "pos": 252
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 262
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "These",
+    "pos": 264
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 269
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "are",
+    "pos": 270
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 273
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "used",
+    "pos": 274
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 278
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "to",
+    "pos": 279
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 281
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "display",
+    "pos": 282
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 289
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "or",
+    "pos": 290
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 292
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "serve",
+    "pos": 293
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 298
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "as",
+    "pos": 299
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 301
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "a",
+    "pos": 302
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 303
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "container",
+    "pos": 304
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 313
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "for",
+    "pos": 314
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 317
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "other",
+    "pos": 318
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 323
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "items",
+    "pos": 324
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 329
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 330
+  },
+  {
+    "type": {
+      "name": "a",
+      "regex": {}
+    },
+    "text": "\\a",
+    "pos": 332
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "nnotatedlist",
+    "pos": 334
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 346
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "aurora-controls-containers",
+    "pos": 347
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 373
+  },
+  {
+    "type": {
+      "name": "section1",
+      "regex": {}
+    },
+    "text": "\\section1",
+    "pos": 375
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 384
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBar",
+    "pos": 385
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 391
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Controls",
+    "pos": 392
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 400
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Control",
+    "pos": 402
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 409
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "components",
+    "pos": 410
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 420
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "which",
+    "pos": 421
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 426
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "could",
+    "pos": 427
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 432
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "be",
+    "pos": 433
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 435
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "used",
+    "pos": 436
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 440
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "inside",
+    "pos": 441
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 447
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "AppBar",
+    "pos": 448
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 454
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "component",
+    "pos": 455
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 464
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 465
+  },
+  {
+    "type": {
+      "name": "a",
+      "regex": {}
+    },
+    "text": "\\a",
+    "pos": 467
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "nnotatedlist",
+    "pos": 469
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 481
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "aurora-controls-appbarcomponents",
+    "pos": 482
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 514
+  },
+  {
+    "type": {
+      "name": "section1",
+      "regex": {}
+    },
+    "text": "\\section1",
+    "pos": 516
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 525
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "PopupMenu",
+    "pos": 526
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 535
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Controls",
+    "pos": 536
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 544
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Control",
+    "pos": 546
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 553
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "components",
+    "pos": 554
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 564
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "which",
+    "pos": 565
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 570
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "could",
+    "pos": 571
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 576
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "be",
+    "pos": 577
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 579
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "used",
+    "pos": 580
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 584
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "inside",
+    "pos": 585
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 591
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "PopupMenu",
+    "pos": 592
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 601
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "component",
+    "pos": 602
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 611
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 612
+  },
+  {
+    "type": {
+      "name": "a",
+      "regex": {}
+    },
+    "text": "\\a",
+    "pos": 614
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "nnotatedlist",
+    "pos": 616
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 628
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "aurora-controls-popupmenucomponents",
+    "pos": 629
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 664
+  },
+  {
+    "type": {
+      "name": "section1",
+      "regex": {}
+    },
+    "text": "\\section1",
+    "pos": 666
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 675
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Gestures",
+    "pos": 676
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 684
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Components",
+    "pos": 686
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 696
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "that",
+    "pos": 697
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 701
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "implement",
+    "pos": 702
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 711
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "gestures",
+    "pos": 712
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 720
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 721
+  },
+  {
+    "type": {
+      "name": "a",
+      "regex": {}
+    },
+    "text": "\\a",
+    "pos": 723
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "nnotatedlist",
+    "pos": 725
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 737
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "aurora-controls-gestures",
+    "pos": 738
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 762
+  },
+  {
+    "type": {
+      "name": "blockEnd",
+      "regex": {}
+    },
+    "text": "*/",
+    "pos": 764
+  }
+]

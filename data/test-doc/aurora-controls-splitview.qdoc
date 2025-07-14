@@ -1,0 +1,408 @@
+/*!
+    \qmltype SplitView
+    \inherits QObject
+    \inqmlmodule Aurora.Controls
+    \ingroup aurora-controls-containers
+
+    \brief Stack-based component with configurable number of displayed pages.
+
+    SplitView implements a stack-based navigation model, that displays one or multiple items arranged
+    horizontally from left to right.
+
+    Stack-based navigation model makes it simple to provide hierarchical navigation within an application.
+    When the application is required to provide a page of content, a new page can be pushed into the
+    SplitView; if a user requests to return to the previous page, the current page can be popped to reveal
+    the previous page. Otherwise, another page can be pushed into the SplitView to navigate deeper into the
+    user interface hierarchy, and so on.
+
+    SplitView can be configured to display one or more items from the top of the stack. This, for example,
+    can be used to display a single top-most page in portrait orientation, and multiple top-most pages in
+    landscape orientation.
+
+    The following code example demonstrates pushing and popping items from the SplitView:
+
+    \qml
+    import QtQuick 2.0
+    import Sailfish.Silica 1.0
+    import Aurora.Controls 1.0
+
+    ApplicationWindow {
+        initialPage: Component {
+            Page {
+                allowedOrientations: defaultAllowedOrientations
+
+                SplitView {
+                    id: splitView
+
+                    anchors.fill: parent
+                    splitter: Rectangle {
+                        color: Theme.rgba(Theme.highlightColor, Theme.opacityLow)
+                        width: 2
+                    }
+
+                    Component.onCompleted: splitView.push(mainView)
+                }
+
+                Component {
+                    id: mainView
+
+                    Item {
+                        id: root
+
+                        Column {
+                            width: parent.width
+                            spacing: Theme.paddingLarge
+
+                            PageHeader { title: "Page " + (root.SplitView.index + 1) }
+
+                            Button {
+                                text: "Next page"
+                                anchors.horizontalCenter: parent.horizontalCenter
+                                onClicked: splitView.push(mainView)
+                            }
+
+                            Button {
+                                text: "Previous page"
+                                anchors.horizontalCenter: parent.horizontalCenter
+                                onClicked: splitView.pop()
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+    \endqml
+
+    \section1 Single- and Multi-Item Modes
+    Current SplitView mode is defined by \l firstActiveItem and \l lastActiveItem properties. The first one
+    holds the first active item, displayed on the left side of the SplitView, the second one holds the last
+    active item displayed on the right side of the SplitView.
+
+    If the SplitView is not empty and \l firstActiveItem and \l lastActiveItem hold the same item, this is a
+    single-item mode. Otherwise, if \l firstActiveItem and \l lastActiveItem hold different items, this is a
+    multi-item mode.
+
+    When performing navigation, SplitView follows the constraint set by the \l maxActiveItems property.
+
+    In the following example, the number of active items is reduced from \c 3 to \c 2 with the
+    \l scrollFirstActiveItemBack() function:
+
+    \image aurora-controls-splitview-resize-1.png
+
+    The next call will reduce the number of active items to \c 1:
+
+    \image aurora-controls-splitview-resize-2.png
+
+    The opposite behavior can be achieved through the \l scrollFirstActiveItemForward() function.
+
+    \note \l scrollFirstActiveItemForward() and \l scrollFirstActiveItemBack() functions do not change the
+    value of the \l maxActiveItems property. The \l setMaxActiveItems() function should be used for this.
+
+    \section1 Basic Navigation
+
+    SplitView supports \l push() and \l pop() navigation operations.
+
+    In the following example, second item is pushed into a single-item mode SplitView with the \l push()
+    function:
+
+    \image aurora-controls-splitview-push-pop-1.png
+
+    The SplitView now contains two items, and the second one is active.
+
+    The same example for multi-item SplitView:
+
+    \image aurora-controls-splitview-push-pop-2.png
+
+    The SplitView now contains two items, and both of them are active.
+
+    Adding a third item to a double-item SplitView makes the first item inactive:
+
+    \image aurora-controls-splitview-push-pop-3.png
+
+    Through the \l pop() function, the SplitView can be returned to its first state.
+
+    \section1 Interactive Navigation
+
+    SplitView supports user interface gestures and standard button that allow a user to navigate back easily.
+
+    When a user pushes the current top-most item from left to right, this is interpreted as a "back"
+    navigation gesture, causing the current last active item to be popped off the SplitView and returning
+    the user to the previous item.
+
+    The back navigation button indicator in the top-left corner of an item follows the constraints set by the
+    \l minActiveItems and indicates whether the item can be swiped back.
+
+    \section1 Dimensions and Positioning
+
+    The preferred width of each item is set in virtual columns when pushed to the SplitView. The width of one
+    virtual column is equal to 1/12 of the SplitView width, excluding the total width of the visible
+    splitters.
+
+    When positioning items, SplitView sets their width according to the following algorithm:
+
+    \list
+    \li If the SplitView is in single-item mode, the item's width is set to the SplitView width
+    \li If the SplitView is in multi-item mode:
+        \list
+        \li For active items, except for the last one, the preferred width is set
+        \li If a pinned item is displayed and overlaps the first active item, the width of the first active
+            item is set to the width of the pinned item
+        \li The width of the last item is set equal to the width of the remaining free space between the right
+            edge of the penultimate item and the left edge of the SplitView
+        \endlist
+    \endlist
+
+    The height of the items is set equal to the SplitView height.
+
+    \section1 Splitter
+
+    Splitter is used to visually separate the SplitView items and can be set by \l {Component}{Components}
+    trough \l splitter property. An item of this component will be instantiated up to 15 times, as a count of
+    visible items increases. The height of the splitter is set equal to the SplitView height. The width should
+    be defined in the component and is limited to 6 dp.
+
+    \section1 Item Pinning
+
+    One of the SplitView items can be pinned. A pinned item in multi-item mode is attached to the left edge of
+    the SplitView and displayed on top of the items following it up in the SplitView stack.
+
+    In the following example, an inactive item is pinned:
+
+    \image aurora-controls-splitview-pinning.png
+
+    Now the pinned item overlaps the first active item, and the width of the first active item is equal to
+    the width of the pinned item.
+
+    \section1 Item Ownership
+
+    When popping items, the SplitView only destroys the ones it created from \l {Component}{Components} or
+    \l [QML] {url}{URLs}.
+*/
+
+/*!
+    \qmlproperty int SplitView::count
+    \readonly
+
+    Reports the number of items in the SplitView.
+*/
+
+/*!
+    \qmlproperty Item SplitView::firstActiveItem
+    \readonly
+
+    This property holds the left-most item displayed by the SplitView, or \c null if the SplitView is empty.
+
+    \sa scrollFirstActiveItemForward()
+    \sa scrollFirstActiveItemBack()
+*/
+
+/*!
+    \qmlproperty Item SplitView::lastActiveItem
+    \readonly
+
+    This property holds the right-most item displayed by the SplitView, which is the last item in the
+    SplitView stack, or \c null if the SplitView is empty.
+*/
+
+/*!
+    \qmlproperty Item SplitView::firstItem
+    \readonly
+
+    This property holds the first item in the SplitView, or \c null if the SplitView is empty.
+
+    \sa firstActiveItem
+*/
+
+/*!
+    \qmlproperty int SplitView::minActiveItems
+    \readonly
+
+    This property holds the minimum number of active items in the SplitView that the SplitView allows to reach
+    through back navigation using back-stepping gesture or back-indicator. See \l {Interactive Navigation} for
+    more information. Default value is \c 2.
+
+    \sa setMinActiveItems()
+*/
+
+/*!
+    \qmlproperty int SplitView::maxActiveItems
+    \readonly
+
+    This property holds the maximum number of active items in the SplitView that the SplitView follows when
+    performing push/pop/scroll operations. See \l {Single- and Multi-Item Modes} for more information. Default value is \c 2.
+
+    \sa setMaxActiveItems()
+*/
+
+/*!
+    \qmlproperty Item SplitView::pinnedItem
+
+    This property holds the pinned item, or \c null if there is no pinned item in the SplitView. See
+    \l {Item Pinning} for more information.
+*/
+
+/*!
+    \qmlproperty Component SplitView::splitter
+
+    This property holds the component to use as the splitter. See \l {Splitter} for more information.
+*/
+
+/*!
+    \qmlattachedproperty int SplitView::columnSpan
+    \readonly
+
+    This attached property holds the preferred width of the item it's attached to, or \c 0 if the item is not
+    in a SplitView. The value is set in virtual columns. See \l {Dimensions and Positioning} for more
+    information.
+*/
+
+/*!
+    \qmlattachedproperty int SplitView::index
+    \readonly
+
+    This attached property holds the SplitView index of the item it's attached to, or \c -1 if the item is not
+    in a SplitView.
+*/
+
+/*!
+    \qmlattachedproperty bool SplitView::pinnded
+    This property holds the pin status of the item, or \c false if the item is not in a SplitView. See
+    \l {Item Pinning} for more information.
+*/
+
+/*!
+    \qmlattachedproperty SplitView SplitView::view
+    \readonly
+
+    This attached property holds the SplitView of the item it's attached to, or \c null if the item is not in
+    a SplitView.
+*/
+
+/*!
+    \qmlattachedmethod void SplitView::setColumnSpan(int columnSpan)
+    Sets \l columnSpan property. If \a columnSpan is less than \c 1, \c 1 will be set. If \a columnSpan is
+    greater than \c 12, \c 12 will be set. See \l {Dimensions and Positioning} for more information.
+*/
+
+/*!
+    \qmlmethod void SplitView::clear(int operationType)
+    Removes all items from the SplitView.
+
+    The optional \a operationType parameter may be one of the following:
+
+    \value SplitView.Animated Clear the SplitView with default transition (default).
+    \value SplitView.Immediate Clear the SplitView immediately without any transition.
+*/
+
+/*!
+    \qmlmethod Item SplitView::get(int index)
+    Returns the item at position \a index in the SplitView, or \c null if the index is out of bounds.
+*/
+
+/*!
+    \qmlmethod Item SplitView::pop(Item item, int operationType)
+    Pops one or more items off the SplitView. Returns the last active item, or \c null if pop failed or
+    SplitView is empty. If the \a item argument is specified, all items down to (but not including) \a item
+    will be popped. Otherwise, only the top item in the SplitView is popped.
+
+    The optional \a operationType parameter may be one of the following:
+
+    \value SplitView.Animated An operation with default transitions (default).
+    \value SplitView.Immediate An immediate operation without transitions.
+
+    Examples:
+    \code
+    splitView.pop()
+    splitView.pop(someItem)
+    splitView.pop(someItem, SplitView.Immediate)
+    \endcode
+    \sa clear()
+*/
+
+/*!
+    \qmlmethod Item SplitView::push(Item item, object properties, int columnSpan, int operationType)
+    Pushes the specified \a item to the top of the stack. The item can be an \l Item, \l Component, or a
+    \l [QML] url. Returns lastActiveItem, or \c null if push failed.
+
+    Pushing an item:
+
+    \code
+    splitView.push(someItem)
+    // or with properties:
+    splitView.push(someItem, {"color": "red"})
+    // or with preferred width:
+    splitView.push(someItem, {}, 3)
+    // or immediately:
+    splitView.push(someItem, {}, 4, SplitView.Immediate)
+    \endcode
+
+    The optional \a properties parameter specifies a map of properties to be set on the item.
+
+    The optional \a columnSpan parameter defines the preferred width of the item in the number of virtual
+    columns. Default value is \c 4. See \l {Dimensions and Positioning} for more information.
+
+    The optional \a operationType parameter may be one of the following:
+
+    \value SplitView.Animated An operation with default transitions (default).
+    \value SplitView.Immediate An immediate operation without transitions.
+
+    \note Pushing items that already exist in the SplitView is ignored.
+*/
+
+/*!
+    \qmlmethod void SplitView::scrollFirstActiveItemForward(int number, int operationType)
+
+    Increases the number of active items by \a number by shifting \l firstActiveItem down the stack. If the
+    SplitView is empty, does nothing. If there are no more items in the SplitView, \l firstActiveItem will be
+    set to the first item in the stack.
+
+    The optional \a operationType parameter may be one of the following:
+
+    \value SplitView.Animated An operation with default transitions (default).
+    \value SplitView.Immediate An immediate operation without transitions.
+
+    \note The maximum number of active items is limited to 12.
+    \sa firstActiveItem
+    \sa {Single- and Multi-Item Modes}
+*/
+
+/*!
+    \qmlmethod void SplitView::scrollFirstActiveItemBack(int number, int operationType)
+    Decreases the number of active items by \a number by shifting \l firstActiveItem up the stack. If the
+    SplitView is empty, does nothing. If there are no more items in the SplitView, \l firstActiveItem will be
+    set to the last item in the stack.
+
+    The optional \a operationType parameter may be one of the following:
+
+    \value SplitView.Animated An operation with default transitions (default).
+    \value SplitView.Immediate An immediate operation without transitions.
+    \sa firstActiveItem
+    \sa {Single- and Multi-Item Modes}
+*/
+
+/*!
+    \qmlmethod void SplitView::setMinActiveItems(int number, int operationType)
+    Sets \l minActiveItems property. If the \a number is less than \c 1, \c 1 will be set. If the \a number is
+    greater than \c 12, \c 12 will be set.
+
+    The optional \a operationType parameter may be one of the following:
+
+    \value SplitView.Animated An operation with default transitions (default).
+    \value SplitView.Immediate An immediate operation without transitions.
+
+    \note If \l maxActiveItems property is less than \a number, it will be set to the \a number.
+*/
+
+/*!
+    \qmlmethod void SplitView::setMaxActiveItems(int number, int operationType)
+    Sets \l maxActiveItems property. If the \a number is less than \c 1, \c 1 will be set. If the \a number is
+    greater than \c 12, \c 12 will be set.
+
+    The optional \a operationType parameter may be one of the following:
+
+    \value SplitView.Animated An operation with default transitions (default).
+    \value SplitView.Immediate An immediate operation without transitions.
+
+    \note If \l minActiveItems property is greater than \a number, it will be set to the \a number.
+*/

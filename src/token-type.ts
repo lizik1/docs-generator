@@ -13,42 +13,115 @@ export default class TokenType {
 
 /**
  * Список всех типов токенов и регулярных выражений для них
+ * Сортировка должна быть по алфавиту, внутри по алфавиту, если слово заканчивается на ту же букву, что и слово рядом, то выше в списке более длинное слово.
+ * Например, сначала будет list, потом - li. Это нужно, чтобы токены определялись правильно.
  */
 export const tokenTypesList = {
+  //a
+  a: new TokenType("a", new RegExp(`^\\\\a`)),
+
+  //b
   blockStart: new TokenType("blockStart", new RegExp(`^\\/\\*!`)),
   blockEnd: new TokenType("blockEnd", new RegExp(`^\\*\\/`)),
-  space: new TokenType("space", new RegExp(`^\\s+`)),
-  qmlProperty: new TokenType("qmlProperty", new RegExp(`^\\\\qmlproperty`)),
-  sa: new TokenType("sa", new RegExp(`^\\\\sa`)),
-  note: new TokenType("note", new RegExp(`^\\\\note`)),
-  c: new TokenType("c", new RegExp(`^\\\\c`)),
-  word: new TokenType("word", new RegExp(`^[a-zA-Z0-9<>_-]+(?:[._-][a-zA-Z0-9<>_-]+)*`)),
-  scopeResolution: new TokenType("scopeResolution", new RegExp(`^::`)),
-  punctuationMarks: new TokenType("punctuationMarks", new RegExp(`^[:.,\!]`)),
-  qmlType: new TokenType("qmlType", new RegExp(`^\\\\qmltype`)),
-  inherits: new TokenType("inherits", new RegExp(`^\\\\inherits`)),
-  inQmlModule: new TokenType("inQmlModule", new RegExp(`^\\\\inqmlmodule`)),
-  inGroup: new TokenType("inGroup", new RegExp(`^\\\\ingroup`)),
   brief: new TokenType("brief", new RegExp(`^\\\\brief`)),
-  image: new TokenType("image", new RegExp(`^\\\\image`)),
-  section2: new TokenType("section2", new RegExp(`^\\\\section2`)),
-  endqml: new TokenType("endqml", new RegExp(`^\\\\endqml`)),
+  b: new TokenType("b", new RegExp(`^\\\\b`)),
+
+  //c
+  c: new TokenType("c", new RegExp(`^\\\\c`)),
+
+  //d
   default: new TokenType("default", new RegExp(`^\\\\default`)),
-  readonly: new TokenType("readonly", new RegExp(`^\\\\readonly`)),
-  qmlSignal: new TokenType("qmlSignal", new RegExp(`^\\\\qmlsignal`)),
-  qmlMethod: new TokenType("qmlMethod", new RegExp(`^\\\\qmlmethod`)),
-  qml: new TokenType("qml", new RegExp(`^\\\\qml`)),
+
+  //e
+  endCode: new TokenType("endCode", new RegExp(`^\\\\endcode`)),
+  endlist: new TokenType("endList", new RegExp(`^\\\\endlist`)),
+  endqml: new TokenType("endqml", new RegExp(`^\\\\endqml`)),
+  e: new TokenType("e", new RegExp(`^\\\\e`)),
+
+  //f
+
+  //g
+
+  //h
+
+  //i
+  inGroup: new TokenType("inGroup", new RegExp(`^\\\\ingroup`)),
+  inherits: new TokenType("inherits", new RegExp(`^\\\\inherits`)),
+  image: new TokenType("image", new RegExp(`^\\\\image`)),
+  inQmlModule: new TokenType("inQmlModule", new RegExp(`^\\\\inqmlmodule`)),
+
+  //j
+
+  //k
+
+  //l
+  list: new TokenType("list", new RegExp(`^\\\\li`)),
+  li: new TokenType("li", new RegExp(`^\\\\list`)),
   l: new TokenType("l", new RegExp(`^\\\\l`)),
-  lcb: new TokenType("lcb", new RegExp(`^\\{`)),
-  rcb: new TokenType("rcb", new RegExp(`^\\}`)),
-  lb: new TokenType("lb", new RegExp(`^\\(`)),
-  rb: new TokenType("rb", new RegExp(`^\\)`)),
+
+  //m
+
+  //n
+  note: new TokenType("note", new RegExp(`^\\\\note`)),
+
+  //0
+
+  //p
+  page: new TokenType("page", new RegExp(`\\\\page`)),
+
+  //q
+  qmlAttachedMethod: new TokenType("qmlAttachedMethod", new RegExp(`^\\\\qmlattachedmethod`)),
+  qmlMethod: new TokenType("qmlMethod", new RegExp(`^\\\\qmlmethod`)),
+  qmlProperty: new TokenType("qmlProperty", new RegExp(`^\\\\qmlproperty`)),
+  qmlSignal: new TokenType("qmlSignal", new RegExp(`^\\\\qmlsignal`)),
+  qmlType: new TokenType("qmlType", new RegExp(`^\\\\qmltype`)),
+  qml: new TokenType("qml", new RegExp(`^\\\\qml`)),
+
+  //r
+  readonly: new TokenType("readonly", new RegExp(`^\\\\readonly`)),
+
+  //s
+  sa: new TokenType("sa", new RegExp(`^\\\\sa`)),
+  section2: new TokenType("section2", new RegExp(`^\\\\section2`)),
+  section1: new TokenType("section1", new RegExp(`^\\\\section1`)),
+  startPage: new TokenType("startPage", new RegExp(`^\\\\startpage`)),
+
+  //t
+  title: new TokenType("title", new RegExp(`^\\\\title`)),
+
+  //u
+
+  //v
+  value: new TokenType("value", new RegExp(`^\\\\value`)),
+
+  //w
   wordInQuotes: new TokenType("wordInQuotes", new RegExp(`^"([^"]+)"`)),
+  word: new TokenType(
+    "word",
+    new RegExp(`^[a-zA-Z0-9<>_\\-а-яА-ЯёЁ']+(?:[._-][a-zA-Z0-9<>_\\-а-яА-ЯёЁ']+)*`),
+  ),
+
+  //x
+
+  //y
+
+  //z
+
+  // special symbols
+  scopeResolution: new TokenType("scopeResolution", new RegExp(`^::`)),
   slash: new TokenType("slash", new RegExp(`^\\/`)),
+  space: new TokenType("space", new RegExp(`^\\s+`)),
+  rb: new TokenType("rb", new RegExp(`^\\)`)),
+  rcb: new TokenType("rcb", new RegExp(`^\\}`)),
+  punctuationMarks: new TokenType("punctuationMarks", new RegExp(`^[\*!?+;:.,\!]`)),
+  lb: new TokenType("lb", new RegExp(`^\\(`)),
+  lcb: new TokenType("lcb", new RegExp(`^\\{`)),
+  lsb: new TokenType("lsb", new RegExp(`^\\[`)),
+  rsb: new TokenType("lsb", new RegExp(`^\\]`)),
 };
 
 /**
- * список имен токенов
+ * список имен токенов. Порядок не важен.
  */
 export const tokenNames = {
   blockStart: "blockStart",
@@ -74,6 +147,9 @@ export const tokenNames = {
   readonly: "readonly",
   qmlSignal: "qmlSignal",
   qmlMethod: "qmlMethod",
+  qmlAttachedMethod: "qmlAttachedMethod",
+  list: "list",
+  li: "li",
   l: "l",
   lcb: "lcb",
   rcb: "rcb",

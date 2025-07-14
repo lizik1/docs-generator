@@ -1,0 +1,970 @@
+[
+  {
+    "type": {
+      "name": "blockStart",
+      "regex": {}
+    },
+    "text": "/*!",
+    "pos": 0
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 3
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "e",
+    "pos": 8
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 9
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "aurora-controls.html",
+    "pos": 10
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 30
+  },
+  {
+    "type": {
+      "name": "title",
+      "regex": {}
+    },
+    "text": "\\title",
+    "pos": 32
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 38
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Aurora",
+    "pos": 39
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 45
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Controls",
+    "pos": 46
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 54
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "QML",
+    "pos": 55
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 58
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Module",
+    "pos": 59
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 65
+  },
+  {
+    "type": {
+      "name": "startPage",
+      "regex": {}
+    },
+    "text": "\\startpage",
+    "pos": 66
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 76
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Aurora",
+    "pos": 77
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 83
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Controls",
+    "pos": 84
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 92
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "QML",
+    "pos": 93
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 96
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Module",
+    "pos": 97
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 103
+  },
+  {
+    "type": {
+      "name": "section2",
+      "regex": {}
+    },
+    "text": "\\section2",
+    "pos": 105
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 114
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Reference",
+    "pos": 115
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 124
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "documentation",
+    "pos": 125
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 138
+  },
+  {
+    "type": {
+      "name": "list",
+      "regex": {}
+    },
+    "text": "\\li",
+    "pos": 139
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "st",
+    "pos": 142
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 144
+  },
+  {
+    "type": {
+      "name": "list",
+      "regex": {}
+    },
+    "text": "\\li",
+    "pos": 149
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 152
+  },
+  {
+    "type": {
+      "name": "l",
+      "regex": {}
+    },
+    "text": "\\l",
+    "pos": 153
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 155
+  },
+  {
+    "type": {
+      "name": "lcb",
+      "regex": {}
+    },
+    "text": "{",
+    "pos": 156
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Aurora",
+    "pos": 157
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 163
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Controls",
+    "pos": 164
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 172
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Reference",
+    "pos": 173
+  },
+  {
+    "type": {
+      "name": "rcb",
+      "regex": {}
+    },
+    "text": "}",
+    "pos": 182
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 183
+  },
+  {
+    "type": {
+      "name": "endList",
+      "regex": {}
+    },
+    "text": "\\endlist",
+    "pos": 184
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 192
+  },
+  {
+    "type": {
+      "name": "sa",
+      "regex": {}
+    },
+    "text": "\\sa",
+    "pos": 194
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 197
+  },
+  {
+    "type": {
+      "name": "lcb",
+      "regex": {}
+    },
+    "text": "{",
+    "pos": 198
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "https",
+    "pos": 199
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ":",
+    "pos": 204
+  },
+  {
+    "type": {
+      "name": "slash",
+      "regex": {}
+    },
+    "text": "/",
+    "pos": 205
+  },
+  {
+    "type": {
+      "name": "slash",
+      "regex": {}
+    },
+    "text": "/",
+    "pos": 206
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "doc.qt.io",
+    "pos": 207
+  },
+  {
+    "type": {
+      "name": "slash",
+      "regex": {}
+    },
+    "text": "/",
+    "pos": 216
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "qt-5",
+    "pos": 217
+  },
+  {
+    "type": {
+      "name": "slash",
+      "regex": {}
+    },
+    "text": "/",
+    "pos": 221
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "qtqml-index.html",
+    "pos": 222
+  },
+  {
+    "type": {
+      "name": "rcb",
+      "regex": {}
+    },
+    "text": "}",
+    "pos": 238
+  },
+  {
+    "type": {
+      "name": "lcb",
+      "regex": {}
+    },
+    "text": "{",
+    "pos": 239
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "QML",
+    "pos": 240
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 243
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "overview",
+    "pos": 244
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 252
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "documentation",
+    "pos": 253
+  },
+  {
+    "type": {
+      "name": "rcb",
+      "regex": {}
+    },
+    "text": "}",
+    "pos": 266
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ",",
+    "pos": 267
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 268
+  },
+  {
+    "type": {
+      "name": "lcb",
+      "regex": {}
+    },
+    "text": "{",
+    "pos": 269
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "https",
+    "pos": 270
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ":",
+    "pos": 275
+  },
+  {
+    "type": {
+      "name": "slash",
+      "regex": {}
+    },
+    "text": "/",
+    "pos": 276
+  },
+  {
+    "type": {
+      "name": "slash",
+      "regex": {}
+    },
+    "text": "/",
+    "pos": 277
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "doc.qt.io",
+    "pos": 278
+  },
+  {
+    "type": {
+      "name": "slash",
+      "regex": {}
+    },
+    "text": "/",
+    "pos": 287
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "qt-5",
+    "pos": 288
+  },
+  {
+    "type": {
+      "name": "slash",
+      "regex": {}
+    },
+    "text": "/",
+    "pos": 292
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "qtquick-index.html",
+    "pos": 293
+  },
+  {
+    "type": {
+      "name": "rcb",
+      "regex": {}
+    },
+    "text": "}",
+    "pos": 311
+  },
+  {
+    "type": {
+      "name": "lcb",
+      "regex": {}
+    },
+    "text": "{",
+    "pos": 312
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Qt",
+    "pos": 313
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 315
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Quick",
+    "pos": 316
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 321
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "overview",
+    "pos": 322
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 330
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "documentation",
+    "pos": 331
+  },
+  {
+    "type": {
+      "name": "rcb",
+      "regex": {}
+    },
+    "text": "}",
+    "pos": 344
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ",",
+    "pos": 345
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 346
+  },
+  {
+    "type": {
+      "name": "lcb",
+      "regex": {}
+    },
+    "text": "{",
+    "pos": 347
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "https",
+    "pos": 348
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ":",
+    "pos": 353
+  },
+  {
+    "type": {
+      "name": "slash",
+      "regex": {}
+    },
+    "text": "/",
+    "pos": 354
+  },
+  {
+    "type": {
+      "name": "slash",
+      "regex": {}
+    },
+    "text": "/",
+    "pos": 355
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "doc.qt.io",
+    "pos": 356
+  },
+  {
+    "type": {
+      "name": "slash",
+      "regex": {}
+    },
+    "text": "/",
+    "pos": 365
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "qt-5",
+    "pos": 366
+  },
+  {
+    "type": {
+      "name": "slash",
+      "regex": {}
+    },
+    "text": "/",
+    "pos": 370
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "qtquick-qmlmodule.html",
+    "pos": 371
+  },
+  {
+    "type": {
+      "name": "rcb",
+      "regex": {}
+    },
+    "text": "}",
+    "pos": 393
+  },
+  {
+    "type": {
+      "name": "lcb",
+      "regex": {}
+    },
+    "text": "{",
+    "pos": 394
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Full",
+    "pos": 395
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 399
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "list",
+    "pos": 400
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 404
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "of",
+    "pos": 405
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 407
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Qt",
+    "pos": 408
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 410
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Quick",
+    "pos": 411
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 416
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "2.0",
+    "pos": 417
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 420
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "types",
+    "pos": 421
+  },
+  {
+    "type": {
+      "name": "rcb",
+      "regex": {}
+    },
+    "text": "}",
+    "pos": 426
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 427
+  },
+  {
+    "type": {
+      "name": "blockEnd",
+      "regex": {}
+    },
+    "text": "*/",
+    "pos": 428
+  }
+]

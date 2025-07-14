@@ -37,5 +37,6 @@ export type LinksMapType = {
     type?: string | null;
     lb: string | null;
     rb: string | null;
+    args: string | null;
   };
 };

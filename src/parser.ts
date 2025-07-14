@@ -21,6 +21,7 @@ const linksTypes = {
  * @filed root - кореневой узел
  * @param tokens - список токенов
  * @param libName - название библиотеки
+ * @param filePath - путь к файлу
  */
 export default class Parser {
   private pos: number = 0;
@@ -29,6 +30,7 @@ export default class Parser {
   constructor(
     private tokens: Token[],
     private libName: string,
+    private filePath: string,
   ) {
     this.root = new Node("root", libName);
   }
@@ -68,7 +70,7 @@ export default class Parser {
     this.skipSpace();
     const token = this.match(...expected);
     if (!token) {
-      throw new Error(`На позиции ${this.pos} ожидается ${expected[0].name}`);
+      throw new Error(`На позиции ${this.pos} ожидается ${expected[0].name} [${this.filePath}]`);
     }
 
     return token;
@@ -139,6 +141,7 @@ export default class Parser {
               type: linksTypes.property,
               lb: null,
               rb: null,
+              args: null,
             };
           }
           groupNode.addChild(qmlPropertyNode);
@@ -159,6 +162,7 @@ export default class Parser {
               type: linksTypes.signal,
               lb: null,
               rb: null,
+              args: null,
             };
           }
           groupNode.addChild(qmlSignalNode);
@@ -179,11 +183,32 @@ export default class Parser {
               type: linksTypes.method,
               lb: null,
               rb: null,
+              args: null,
             };
           }
           groupNode.addChild(qmlMethodNode);
         } else {
           blockNode.addChild(qmlMethodNode);
+        }
+        if (token.type.name === tokenNames.qmlAttachedMethod) {
+          const { qmlAttachedMethodNode, group } = this.parseQmlAttachedMethod();
+          if (group) {
+            if (!groupNode) {
+              groupNode = new Node(nodeNames.groupNode, group);
+              blockNode.addChild(groupNode);
+              linksMap[`${groupNode.value}`] = {
+                name: `${groupNode.value}`,
+                desc: `${groupNode.value}`,
+                type: linksTypes.method,
+                lb: null,
+                rb: null,
+                args: null,
+              };
+            }
+            groupNode.addChild(qmlAttachedMethodNode);
+          } else {
+            blockNode.addChild(qmlAttachedMethodNode);
+          }
         }
       } else if (token.type.name === tokenNames.sa) {
         const seeAlsoNode = this.parseSeeAlso();
@@ -336,6 +361,7 @@ export default class Parser {
       type: null,
       lb: null,
       rb: null,
+      args: null,
     };
 
     section2Node.addChild(fullObjectNameNode);
@@ -347,55 +373,129 @@ export default class Parser {
     return section2Node;
   }
 
-  /**
-   * Метод для парсинга qmlMethod
-   */
-  private parseQmlMethod(): { qmlMethodNode: Node; group: string | null } {
+  private parseMethod(): { fullObjectNameNode: Node; group: string | null } {
     let group = null;
-    this.require(tokenTypesList.qmlMethod);
-    const qmlMethodNode = new Node(nodeNames.qmlMethod);
-
     const fullObjectNameNode = new Node(nodeNames.fullObjectName);
-    const scopeName = this.require(tokenTypesList.word);
 
-    this.require(tokenTypesList.scopeResolution);
+    const typeToken = this.match(tokenTypesList.word);
+    if (typeToken) {
+      fullObjectNameNode.addChild(new Node(nodeNames.type, typeToken.text));
+    }
 
-    const objectName = this.require(tokenTypesList.word);
+    const scopeName = this.match(tokenTypesList.word);
+    this.match(tokenTypesList.scopeResolution);
 
-    const propertyGroupAndName = objectName.text.split(".");
+    const objectName = this.match(tokenTypesList.word);
+
+    const propertyGroupAndName =
+      scopeName && objectName ? objectName.text.split(".") : objectName ? objectName.text.split(".") : "";
     if (propertyGroupAndName.length > 1) {
       group = propertyGroupAndName[0];
     }
 
-    fullObjectNameNode.addChild(new Node(nodeNames.scopeNameNode, scopeName.text));
-    fullObjectNameNode.addChild(new Node(nodeNames.nameNode, objectName.text));
-
-    // добавляем ссылку на этот блок
-    linksMap[`${scopeName.text}::${objectName.text}`] = {
-      name: `${objectName.text}`,
-      desc: `${objectName.text}`,
-      scope: `${scopeName.text}`,
-      type: linksTypes.method,
-      lb: null,
-      rb: null,
-    };
+    if (scopeName && objectName) {
+      fullObjectNameNode.addChild(new Node(nodeNames.scopeNameNode, scopeName.text));
+      fullObjectNameNode.addChild(new Node(nodeNames.nameNode, objectName.text));
+      // добавляем ссылку на этот блок
+      linksMap[`${scopeName.text}::${objectName.text}`] = {
+        name: `${objectName.text}`,
+        desc: `${objectName.text}`,
+        scope: `${scopeName.text}`,
+        type: linksTypes.method,
+        lb: null,
+        rb: null,
+        args: null,
+      };
+    } else if (scopeName) {
+      fullObjectNameNode.addChild(new Node(nodeNames.nameNode, scopeName.text));
+      // добавляем ссылку на этот блок
+      linksMap[`${scopeName.text}`] = {
+        name: `${scopeName.text}`,
+        desc: `${scopeName.text}`,
+        scope: `${scopeName.text}`,
+        type: linksTypes.method,
+        lb: null,
+        rb: null,
+        args: null,
+      };
+    }
 
     const lb = this.require(tokenTypesList.lb);
 
-    // как обрабатывается параметр функции, может ли что-то быть в скобках
     if (lb) {
       fullObjectNameNode.addChild(new Node(nodeNames.leftBracketNode, lb.text));
-      const rb = this.require(tokenTypesList.rb);
-      fullObjectNameNode.addChild(new Node(nodeNames.rightBracketNode, rb.text));
-      linksMap[`${scopeName.text}::${objectName.text}`].lb = lb.text;
-      linksMap[`${scopeName.text}::${objectName.text}`].rb = rb.text;
-
       // добавляем ссылку на этот блок
+      if (scopeName && objectName) {
+        linksMap[`${scopeName.text}::${objectName.text}`].lb = lb.text;
+      } else if (scopeName) {
+        linksMap[`${scopeName.text}`].lb = lb.text;
+      }
+
+      const args = this.parseMethodArgs();
+      if (args === null) {
+        console.error(`На позиции ${this.pos} неверное оформление аргументов [${this.filePath}]`);
+      } else {
+        const rb = this.require(tokenTypesList.rb);
+        fullObjectNameNode.addChild(new Node(nodeNames.rightBracketNode, rb.text));
+
+        // добавляем ссылку на этот блок
+        if (scopeName && objectName) {
+          linksMap[`${scopeName.text}::${objectName.text}`].rb = rb.text;
+        } else if (scopeName) {
+          linksMap[`${scopeName.text}`].rb = rb.text;
+        }
+
+        fullObjectNameNode.addChild(new Node(nodeNames.arguments, args));
+      }
     }
+    return { fullObjectNameNode, group };
+  }
+
+  private parseMethodArgs(): string | null {
+    let args = "";
+    while (this.pos < this.tokens.length) {
+      const token = this.tokens[this.pos];
+      if (
+        token.type === tokenTypesList.space ||
+        token.type === tokenTypesList.word ||
+        token.type === tokenTypesList.punctuationMarks
+      ) {
+        args += token.text;
+      }
+      if (token.type === tokenTypesList.rb) {
+        return args;
+      }
+      this.pos++;
+    }
+    return null;
+  }
+
+  /**
+   * Метод для парсинга qmlMethod
+   */
+  private parseQmlMethod(): { qmlMethodNode: Node; group: string | null } {
+    this.require(tokenTypesList.qmlMethod);
+    const qmlMethodNode = new Node(nodeNames.qmlMethod);
+
+    const { fullObjectNameNode, group } = this.parseMethod();
 
     qmlMethodNode.addChild(fullObjectNameNode);
 
     return { qmlMethodNode, group };
+  }
+
+  /**
+   * Метод для парсинга qmlAttachedMethod
+   */
+  private parseQmlAttachedMethod(): { qmlAttachedMethodNode: Node; group: string | null } {
+    this.require(tokenTypesList.qmlAttachedMethod);
+    const qmlAttachedMethodNode = new Node(nodeNames.qmlAttachedMethod);
+
+    const { fullObjectNameNode, group } = this.parseMethod();
+
+    qmlAttachedMethodNode.addChild(fullObjectNameNode);
+
+    return { qmlAttachedMethodNode, group };
   }
 
   /**
@@ -428,6 +528,7 @@ export default class Parser {
       type: linksTypes.method,
       lb: null,
       rb: null,
+      args: null,
     };
 
     const lb = this.require(tokenTypesList.lb);
@@ -487,6 +588,7 @@ export default class Parser {
       type: linksTypes.property,
       lb: null,
       rb: null,
+      args: null,
     };
 
     return { qmlPropertyNode, group };
@@ -560,9 +662,24 @@ export default class Parser {
         const lb = this.match(tokenTypesList.lb);
         if (lb) {
           propertyNameNode.addChild(new Node(nodeNames.leftBracketNode, lb.text));
-          const rb = this.require(tokenTypesList.rb);
-          propertyNameNode.addChild(new Node(nodeNames.rightBracketNode, rb.text));
+
+          let args = "";
+          while (this.pos < this.tokens.length) {
+            const token = this.tokens[this.pos];
+            if (token.type === tokenTypesList.space || token.type === tokenTypesList.word) {
+              args += token.text;
+            }
+            if (token.type === tokenTypesList.rb) {
+              const rb = this.require(tokenTypesList.rb);
+              propertyNameNode.addChild(new Node(nodeNames.rightBracketNode, rb.text));
+
+              break;
+            }
+            this.pos++;
+          }
+          propertyNameNode.addChild(new Node(nodeNames.arguments, args));
         }
+
         fullPropertyNameNode.addChild(propertyNameNode);
       }
     }

@@ -12556,6 +12556,11 @@
                           "type": "RightBracketNode",
                           "value": ")",
                           "children": []
+                        },
+                        {
+                          "type": "Arguments",
+                          "value": "",
+                          "children": []
                         }
                       ]
                     }
@@ -12861,6 +12866,11 @@
                           "type": "RightBracketNode",
                           "value": ")",
                           "children": []
+                        },
+                        {
+                          "type": "Arguments",
+                          "value": "",
+                          "children": []
                         }
                       ]
                     }
@@ -12885,13 +12895,8 @@
               "value": null,
               "children": [
                 {
-                  "type": "ScopeNameNode",
+                  "type": "Type",
                   "value": "AppBar",
-                  "children": []
-                },
-                {
-                  "type": "NameNode",
-                  "value": "open",
                   "children": []
                 },
                 {
@@ -12902,6 +12907,11 @@
                 {
                   "type": "RightBracketNode",
                   "value": ")",
+                  "children": []
+                },
+                {
+                  "type": "Arguments",
+                  "value": "",
                   "children": []
                 }
               ]
@@ -13255,13 +13265,8 @@
               "value": null,
               "children": [
                 {
-                  "type": "ScopeNameNode",
+                  "type": "Type",
                   "value": "AppBar",
-                  "children": []
-                },
-                {
-                  "type": "NameNode",
-                  "value": "close",
                   "children": []
                 },
                 {
@@ -13272,6 +13277,11 @@
                 {
                   "type": "RightBracketNode",
                   "value": ")",
+                  "children": []
+                },
+                {
+                  "type": "Arguments",
+                  "value": "",
                   "children": []
                 }
               ]

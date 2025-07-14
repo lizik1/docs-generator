@@ -6,6 +6,7 @@ export const nodeNames = {
   qmlProperty: "QmlProperty",
   qmlSignal: "QmlSignal",
   qmlMethod: "QmlMethod",
+  qmlAttachedMethod: "QmlAttachedMethod",
   type: "Type",
   inherits: "Inherits",
   inqmlmodule: "Inqmlmodule",
@@ -27,6 +28,7 @@ export const nodeNames = {
   section2: "Section2",
   sections1: "Sections1",
   section1: "Section1",
+  arguments: "Arguments",
 };
 
 /**

@@ -36,6 +36,30 @@ export function saveToFile(content: string, fileName: string, filePath = "") {
 }
 
 /**
+ * Метод для получения имени файла без пути
+ * @param filePath - название пути
+ */
+export function baseFileName(filePath: string): string {
+  return path.basename(filePath);
+}
+
+/**
+ * Имя файла без пути и расширения
+ * @param filePath
+ */
+export function baseFileNameWithoutExt(filePath: string): string {
+  return path.basename(filePath, baseFileExt(filePath));
+}
+
+/**
+ * Расширение файла
+ * @param filePath
+ */
+export function baseFileExt(filePath: string): string {
+  return path.extname(filePath);
+}
+
+/**
  * Метод для изменения расширения файла
  * @param fileName - имя файла
  * @param newExtension - нужное расширение

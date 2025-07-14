@@ -65,7 +65,9 @@ export default class Lexer {
         return true;
       }
     }
-    console.error(`На позиции ${this.pos} обнаружена ошибка ${this.code.substring(this.pos).split(" ")[0]}`);
+    console.error(
+      `На позиции ${this.pos} обнаружена ошибка ${this.code.substring(this.pos).split(" ")[0]} [${this.filePath}]`,
+    );
     this.pos += this.code.substring(this.pos).split(" ")[0].length;
     return true;
   }

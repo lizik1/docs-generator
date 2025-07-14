@@ -1,0 +1,15 @@
+/*!
+\page aurora-controls.html
+
+\title Aurora Controls QML Module
+\startpage Aurora Controls QML Module
+
+\section2 Reference documentation
+\list
+    \li \l {Aurora Controls Reference}
+\endlist
+
+\sa {https://doc.qt.io/qt-5/qtqml-index.html}{QML overview documentation},
+{https://doc.qt.io/qt-5/qtquick-index.html}{Qt Quick overview documentation},
+{https://doc.qt.io/qt-5/qtquick-qmlmodule.html}{Full list of Qt Quick 2.0 types}
+*/

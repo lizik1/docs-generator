@@ -1,0 +1,80 @@
+/*!
+    \qmltype PopupToolMenu
+    \inherits PopupMenu
+    \inqmlmodule Aurora.Controls
+    \ingroup aurora-controls-containers
+
+    \brief Контейнер для создания всплывающих меню со встроенной нижней панелью инструментов.
+
+    PopupToolMenu служит для создания всплывающего меню. PopupToolMenu имеет постраничную верстку,
+    каждая страница может содержать список PopupMenuItem и производных от PopupMenuItem компонентов
+    (\l PopupMenuCheckableItem, \l PopupSubMenuItem), а так же \l PopupMenuDividerItem. PopupToolMenu имеет
+    встроенную панель инструментов в нижней части компонента, которую можно заполнить кнопками PopupToolMenuButton.
+
+    \note Не рекомендуется использовать более 4 - 6 кнопок PopupToolButton.
+
+    \sa PopupMenu, PopupMenuItem, PopupMenuCheckableItem, PopupSubMenuItem, PopupMenuDividerItem, PopupToolMenu, PopupToolMenuButton
+
+    Ниже пример использования всплывающего меню с панелью инструментов и кнопками.
+
+    \qml
+    import Sailfish.Silica 1.0
+    import Aurora.Controls 1.0
+
+    Page {
+        Button {
+            onClicked: popup.open()
+
+            anchors.centerIn: parent
+            text: "popup"
+
+            PopupToolMenu {
+                id: popup
+
+                toolbar.buttons: [
+                    PopupToolMenuButton {
+                        onClicked: console.log("Refresh clicked")
+                        icon.source: "image://theme/icon-m-refresh"
+                    }
+                    PopupToolMenuButton {
+                        onClicked: console.log("Mute clicked")
+                        icon.source: "image://theme/icon-m-mic-mute"
+                    }
+                    PopupToolMenuButton {
+                        onClicked: console.log("Like clicked")
+                        icon.source: "image://theme/icon-m-like"
+                    }
+                ]
+
+                PopupMenuItem { text: "Item 1" }
+                PopupMenuItem { text: "Item 2" }
+                PopupMenuItem { text: "Item 3" }
+            }
+        }
+    }
+    \endqml
+*/
+
+/*!
+    \qmlproperty list<PopupToolMenuButton> PopupToolMenu::toolbar.buttons
+
+    Данное свойство содержит список кнопок.
+
+    \sa PopupToolMenuButton
+*/
+
+/*!
+    \qmlproperty enumeration PopupToolMenu::toolbar.layout
+
+    Данное свойство меняет способ заполнения панели инструментов кнопками.
+
+    \list
+    \li PopupMenuToolBar.LayoutJustify - заполнить панель инструментов доступными кнопками по всей
+    доступной ширине, оставив равные промежутки как между кнопками, так и отступы от краев панели
+    инструментов
+    \li PopupMenuToolBar.LayoutCenter - разместить группу кнопок по центру, оставив промежуток
+    между кнопками равный Theme.paddingLarge
+    \endlist
+
+    \sa PopupToolMenuButton
+*/
