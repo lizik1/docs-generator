@@ -260,16 +260,8 @@
       "name": "list",
       "regex": {}
     },
-    "text": "\\li",
+    "text": "\\list",
     "pos": 139
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "st",
-    "pos": 142
   },
   {
     "type": {
@@ -281,7 +273,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",

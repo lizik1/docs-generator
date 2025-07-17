@@ -2390,29 +2390,27 @@
               "type": "space",
               "value": "\n\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
             {
-              "type": "word",
-              "value": "st",
+              "type": "list",
+              "value": "\\list",
               "children": []
             },
             {
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Qt.LeftToRight",
@@ -2602,13 +2600,17 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Qt.RightToLeft",
@@ -2797,6 +2799,16 @@
             {
               "type": "space",
               "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "endList",
+              "value": "\\endlist",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n",
               "children": []
             }
           ]

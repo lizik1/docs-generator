@@ -156,18 +156,18 @@ export default class MarkdownTemplate {
         if (signal.group) {
           const groupLink = linksMap[`${signal.group}`];
           return (
-            `* ${this.renderLinks(groupLink.name, groupLink.name, null, groupLink.type ?? "")}` +
+            `* ${this.renderLinks(groupLink.target, groupLink.desc, null, groupLink.type ?? "")}` +
             `\n` +
             `${signal.objects
               .map((object: Object) => {
                 const link = linksMap[`${object.scope}::${object.name}`];
-                return `\t* ${this.renderLinks(link.name, link.name, null, link.type ?? "", link.lb ?? "", link.rb ?? "")} : ${object.type}`;
+                return `\t* ${this.renderLinks(link.target, link.desc, null, link.type ?? "", link.lb ?? "", link.rb ?? "")} : ${object.type}`;
               })
               .join("\n")} `
           );
         } else {
           const link = linksMap[`${signal.objects[0].scope}::${signal.objects[0].name}`];
-          return `* ${this.renderLinks(link.name, link.name, null, link.type ?? "", link.lb ?? "", link.rb ?? "")}`;
+          return `* ${this.renderLinks(link.target, link.desc, null, link.type ?? "", link.lb ?? "", link.rb ?? "")}`;
         }
       })
       .join("\n");
@@ -189,7 +189,7 @@ export default class MarkdownTemplate {
         const rb = signal.objects[0].rb || "";
         const link = linksMap[`${signal.objects[0].scope}::${signal.objects[0].name}`];
         return (
-          `\`\`\`qml { ${this.renderAnchor(link.name, link.type ?? "")} }\n` +
+          `\`\`\`qml { ${this.renderAnchor(link.target, link.type ?? "")} }\n` +
           `${objName}${lb}${rb}\n` +
           `\`\`\`` +
           "\n" +
@@ -214,18 +214,18 @@ export default class MarkdownTemplate {
         if (method.group) {
           const groupLink = linksMap[`${method.group}`];
           return (
-            `* ${this.renderLinks(groupLink.name, groupLink.name, null, groupLink.type ?? "")}` +
+            `* ${this.renderLinks(groupLink.target, groupLink.desc, null, groupLink.type ?? "")}` +
             `\n` +
             `${method.objects
               .map((object: Object) => {
                 const link = linksMap[`${object.scope}::${object.name}`];
-                return `\t* ${this.renderLinks(link.name, link.name, null, link.type ?? "", link.lb ?? "", link.rb ?? "")} : ${object.type}`;
+                return `\t* ${this.renderLinks(link.target, link.desc, null, link.type ?? "", link.lb ?? "", link.rb ?? "")} : ${object.type}`;
               })
               .join("\n")} `
           );
         } else {
           const link = linksMap[`${method.objects[0].scope}::${method.objects[0].name}`];
-          return `* ${this.renderLinks(link.name, link.name, null, link.type ?? "", link.lb ?? "", link.rb ?? "")}`;
+          return `* ${this.renderLinks(link.target, link.desc, null, link.type ?? "", link.lb ?? "", link.rb ?? "")}`;
         }
       })
       .join("\n");
@@ -246,7 +246,7 @@ export default class MarkdownTemplate {
         const rb = method.objects[0].rb || "";
         const link = linksMap[`${method.objects[0].scope}::${method.objects[0].name}`];
         return (
-          `\`\`\`qml { ${this.renderAnchor(link.name, link.type ?? "")} }\n` +
+          `\`\`\`qml { ${this.renderAnchor(link.target, link.type ?? "")} }\n` +
           `${objName}${lb}${rb}\n` +
           `\`\`\`\n` +
           `${method.description ? this.renderText(method.description) : ""}` +
@@ -270,18 +270,18 @@ export default class MarkdownTemplate {
         if (property.group) {
           const groupLink = linksMap[`${property.group}`];
           return (
-            `* ${this.renderLinks(groupLink.name, groupLink.name, null, groupLink.type ?? "")}` +
+            `* ${this.renderLinks(groupLink.target, groupLink.desc, null, groupLink.type ?? "")}` +
             `\n` +
             `${property.objects
               .map((object: Object) => {
                 const link = linksMap[`${object.scope}::${object.name}`];
-                return `\t* ${this.renderLinks(link.name, link.name, null, link.type ?? "")} : ${object.type}`;
+                return `\t* ${this.renderLinks(link.target, link.desc, null, link.type ?? "")} : ${object.type}`;
               })
               .join("\n")} `
           );
         } else {
           const link = linksMap[`${property.objects[0].scope}::${property.objects[0].name}`];
-          return `* ${this.renderLinks(link.name, link.name, null, link.type ?? "")} : ${property.objects[0].type} `;
+          return `* ${this.renderLinks(link.target, link.desc, null, link.type ?? "")} : ${property.objects[0].type} `;
         }
       })
       .join("\n");
@@ -301,7 +301,7 @@ export default class MarkdownTemplate {
         const objType = prop.objects[0].type;
         const link = linksMap[`${prop.objects[0].scope}::${prop.objects[0].name}`];
         return (
-          `\`\`\`qml { ${this.renderAnchor(link.name, link.type ?? "")} }\n` +
+          `\`\`\`qml { ${this.renderAnchor(link.target, link.type ?? "")} }\n` +
           `${objName} : ${objType}\n` +
           `\`\`\``.trim() +
           "\n" +
@@ -332,7 +332,7 @@ export default class MarkdownTemplate {
           ?.children?.find((c) => c.type === nodeNames.scopeNameNode)?.value ?? null;
       const link = linksMap[`${scope}::${name}`];
       if (link) {
-        linksArray.push(this.renderLinks(link.name, link.name, link.scope ?? null, link.type ?? ""));
+        linksArray.push(this.renderLinks(link.target, link.desc, link.scope ?? null, link.type ?? ""));
       }
     });
     return linksArray.join(", ");
@@ -341,20 +341,20 @@ export default class MarkdownTemplate {
   /**
    * Метод для отрисовки ссылок
    *
-   * @param linkTitle - название ссылки (внутри ссылки)
-   * @param linkName - заголовок ссылки (видимая часть)
+   * @param target - название ссылки (внутри ссылки)
+   * @param desc - заголовок ссылки (видимая часть)
    * @param scope - область видимости
    * @param type - тип ссылки
    * @param params - остальные параметры
    */
   private renderLinks(
-    linkTitle: string,
-    linkName: string,
+    target: string,
+    desc: string,
     scope: string | null,
     type: string | null,
     ...params: string[]
   ): string {
-    return `[${scope ? scope + "::" : ""}${linkTitle}${params.join("")}](#${linkName}${type ? "-" + type : ""})`;
+    return `[${scope ? scope + "::" : ""}${desc}${params.join("")}](#${target}${type ? "-" + type : ""})`;
   }
 
   /**
@@ -428,31 +428,43 @@ export default class MarkdownTemplate {
     return pos;
   }
 
-  private renderL(text: Node, curPos: number, textLength: number): { lStr: string; pos: number } {
-    let pos = curPos;
+  /**
+   * Базовый синтаксис \l [criteria] {target} {link text}
+   * Рассматриваемые варианты:
+   * \l target
+   * \l {target}
+   * \l {target} {link text}
+   *
+   * Метод для отрисовки l
+   *
+   * @param lNode - объекта класса lNode
+   */
+  private renderL(lNode: Node): string {
+    const modeValue = lNode.children?.find((c) => c.type === nodeNames.mode)?.value ?? null;
+    const targetValue = lNode.children?.find((c) => c.type === nodeNames.target)?.value ?? null;
+    const descValue = lNode.children?.find((c) => c.type === nodeNames.mode)?.value ?? null;
     let lStr = "";
-    if (text.children[pos].type !== tokenNames.lcb) {
-      console.error(`Ошибка синтаксиса на позиции ${pos} ${text.children[pos].value} [${this.fullPath}]`);
-    }
-    pos++;
-    while (pos < textLength) {
-      const currentWord = text.children[pos];
 
-      if (currentWord.type === tokenNames.rcb) {
-        pos++;
-        break;
-      }
-
-      lStr += currentWord.value;
-      pos++;
+    if (targetValue) {
+      const link = linksMap[`${targetValue.split(" ").join("-").toLowerCase()}`] ?? {
+        target: targetValue.trim().split(" ").join("-").toLowerCase(),
+        desc: descValue,
+        mode: modeValue,
+      };
+      const { target, desc } = link;
+      lStr = this.renderLinks(target, desc !== "" && desc !== null ? desc : targetValue, null, null);
+      return lStr;
     }
+    return "";
+  }
 
-    const link = linksMap[`${lStr.split(" ").join("-").toLowerCase()}`] ?? null;
-    if (link) {
-      const { name, desc } = link;
-      lStr = this.renderLinks(name, desc, null, null);
-    }
-    return { lStr, pos };
+  /**
+   * Метод для отрисовки с
+   *
+   * @param cNode - объекта класса cNode
+   */
+  private renderC(cNode: Node): string {
+    return "`" + cNode.value + "`";
   }
 
   /**
@@ -465,33 +477,32 @@ export default class MarkdownTemplate {
     let pos = 0;
     const textLength = text.children.length ?? 0;
     while (pos < textLength) {
-      let currentWord = text.children[pos];
-      if (currentWord.type === tokenNames.c) {
+      const token = text.children[pos];
+      if (token.type === tokenNames.c) {
+        procText += this.renderC(token);
         pos++;
-        pos = this.skipSpace(text, pos, textLength);
-        currentWord = text.children[pos];
-        procText += "`" + currentWord.value + "`";
-      } else if (currentWord.type === tokenNames.scopeResolution) {
-        // нужно ли делать ссылку объект, если он находится уже в области, на которую ссылаемся. Пример, ссылки в iconContainer.
-        const scope = text.children[pos - 1].value;
-        const scopeResolution = currentWord.value;
-        pos++;
-        currentWord = text.children[pos];
+      }
+      // else if (token.type === tokenNames.scopeResolution) {
+      //   // нужно ли делать ссылку объект, если он находится уже в области, на которую ссылаемся. Пример, ссылки в iconContainer.
+      //   const scope = text.children[pos - 1].value;
+      //   const scopeResolution = token.value;
+      //   pos++;
 
-        const link = linksMap[`${scope}${scopeResolution}${currentWord.value}`] ?? null;
-        if (link) {
-          const { name, scope: linkScope, type } = link;
-          procText = procText.split(" ").slice(0, -1).join(" ") + " ";
-          procText += this.renderLinks(name, name, linkScope ?? null, type ?? "");
-        }
-      } else if (currentWord.type === tokenNames.qml) {
+      //   const link = linksMap[`${scope}${scopeResolution}${token.value}`] ?? null;
+      // if (link) {
+      //   const { target, desc, scope: linkScope, type } = link;
+      //   procText = procText.split(" ").slice(0, -1).join(" ") + " ";
+      //   procText += this.renderLinks(target, desc, linkScope ?? null, type ?? "");
+      // }
+      // }
+      else if (token.type === tokenNames.qml) {
         const codeType = codeTypes.qml;
         pos++;
 
         const { codeStr: code, pos: curPos } = this.renderCode(text, pos, textLength, codeType);
         procText += code;
         pos = curPos;
-      } else if (currentWord.type === tokenNames.image) {
+      } else if (token.type === tokenNames.image) {
         // необходимо решить с сохранением картинок
         pos++;
         pos = this.skipSpace(text, pos, textLength);
@@ -500,14 +511,11 @@ export default class MarkdownTemplate {
         pos = this.skipSpace(text, pos, textLength);
         const imgDesc = text.children[pos].value;
         procText += this.renderImage(imgName ? imgName : "", imgDesc ? imgDesc : "");
-      } else if (currentWord.type === tokenNames.l) {
+      } else if (token.type === tokenNames.l) {
+        procText += this.renderL(token);
         pos++;
-        pos = this.skipSpace(text, pos, textLength);
-        const { lStr: lStr, pos: curPos } = this.renderL(text, pos, textLength);
-        procText += lStr;
-        pos = curPos;
       } else {
-        procText += currentWord.value;
+        procText += token.value;
       }
       pos++;
     }

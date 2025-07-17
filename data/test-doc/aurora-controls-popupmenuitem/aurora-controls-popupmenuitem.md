@@ -1,5 +1,5 @@
 # QML-тип PopupMenuItem
-Стандартный элемент для PopupMenu [Подробнее...](#details)
+Стандартный элемент для PopupMenu [details](#Подробнее...)
 
 ## Свойства { #properties }
 * [text](#text-prop) : string 

@@ -1,5 +1,5 @@
 # QML-тип AppBarButton
-Button component for using in AppBar. [Подробнее...](#details)
+Button component for using in AppBar. [details](#Подробнее...)
 
 ## Свойства { #properties }
 * [down](#down-prop) : bool 
@@ -62,3 +62,10 @@ layoutDirection : enumeration
 ```
 This property controls the position of the text and
 the icon into the button relative to each other.
+
+\list
+\li Qt.LeftToRight (default) - The icon goes first.
+The text is located to the right of the icon.
+\li Qt.RightToLeft - Mirroring items relative to the default.
+The icon is located to the right of the text.
+\endlist

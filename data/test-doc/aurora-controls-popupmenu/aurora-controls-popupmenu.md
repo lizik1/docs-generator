@@ -1,5 +1,5 @@
 # QML-тип PopupMenu
-Контейнер для создания всплывающих меню в приложении. [Подробнее...](#details)
+Контейнер для создания всплывающих меню в приложении. [details](#Подробнее...)
 
 ## Свойства { #properties }
 * [preferredWidth](#preferredWidth-prop) : qreal 
@@ -25,7 +25,7 @@
 ## Подробное описание { #details }
 PopupMenu служит для создания всплывающего меню. PopupMenu имеет постраничную верстку,
 каждая страница может содержать список PopupMenuItem и производных от PopupMenuItem компонентов
-(, \l PopupSubMenuItem), а так же \l PopupMenuDividerItem.
+([PopupMenuCheckableItem](#popupmenucheckableitem) [PopupSubMenuItem](#popupsubmenuitem), а так же [PopupMenuDividerItem](#popupmenudivideritem)
 
 ## Описание свойств {#описание-свойств} 
 ```qml { #preferredWidth-prop }
@@ -75,49 +75,53 @@ progress : qreal
 ```
 Данное свойство отражает текущий прогресс анимации открытия или закрытия PopupMenu.
 Значение свойства изменяется в пределах от 0 до 1.
-Если  равен 0, значит меню полностью закрыто, если \l progress равен 1, значит меню
+Если [progress](#progress)равен 0, значит меню полностью закрыто, если [progress](#progress)равен 1, значит меню
 полностью открыто.
 Данное свойство можно использовать для привязки внешних анимаций к анимации открытия
 и скрытия PopupMenu, например для произвольного эффекта скрытия контента приложения
 и акцентирования внимания на PopupMenu.
 
-\qml
-import Sailfish.Silica 1.0
-import Aurora.Controls 1.0
+```qml
 
-Page {
-Label {
-anchors {
-bottom: button.top
-bottomMargin: Theme.paddingLarge
-horizontalCenter: button.horizontalCenter
-text: "Some Application content"
-// change opacity from 1.0 to Theme.opacityLow with popup.progress
-opacity: 1.0 - (1.0 - Theme.opacityLow) * popup.progress
-}
+    import Sailfish.Silica 1.0
+    import Aurora.Controls 1.0
 
-Button {
-id: button
-onClicked: popup.open(button)
-anchors.centerIn: parent
-}
+    Page {
+        Label {
+            anchors {
+                bottom: button.top
+                bottomMargin: Theme.paddingLarge
+                horizontalCenter: button.horizontalCenter
+            }
 
-PopupMenu {
-id: popup
+            text: "Some Application content"
+            // change opacity from 1.0 to Theme.opacityLow with popup.progress
+            opacity: 1.0 - (1.0 - Theme.opacityLow) * popup.progress
+        }
 
-PopupMenuItem { text: "Item 1" }
-PopupMenuItem { text: "Item 2" }
-PopupMenuItem { text: "Item 3" }
-}
-}
-\endqml
+        Button {
+            id: button
+            onClicked: popup.open(button)
+            anchors.centerIn: parent
+        }
+
+        PopupMenu {
+            id: popup
+
+            PopupMenuItem { text: "Item 1" }
+            PopupMenuItem { text: "Item 2" }
+            PopupMenuItem { text: "Item 3" }
+        }
+    }
+    
+```
 
 ```qml { #opened-prop }
 opened : bool
 ```
+Что это?
 Данное свойство отражает состояние PopupMenu: true когда PopupMenu полностью завершило анимацию
-открытия и отображено на экране ( равен 1) и false в противном случае (\l progress
-меньше 1).
+открытия и отображено на экране ([progress](#progress)равен 1) и false в противном случае ([progress](#progress)меньше 1).
 
 **См.также** [PopupMenu::progress](#progress-prop)
 ```qml { #contentItem-prop }
@@ -155,6 +159,12 @@ headerBackground : enumeration
 ```
 Тип заднего фона заголовка PopupMenu.
 
+\list
+\li PopupMenuHeader.NoBackground (default) - без заднего фона
+\li PopupMenuHeader.SolidBackground - заливка заднего фона цветом,
+сгенерированным из системной темы.
+\endlist
+
 **См.также** [PopupMenu::headerText](#headerText-prop)
 
 ## Описание сигналов { #описание-сигналов } 
@@ -162,27 +172,27 @@ headerBackground : enumeration
 aboutToHide()
 ```
 Данный сигнал испускается вначале анимации закрытия PopupMenu при вызове
-метода ().
+метода [close](#close)).
 
 **См.также** 
 ```qml { #closed-method }
 closed()
 ```
 Данный сигнал испускается после завершения анимации закрытия PopupMenu при
-вызове метода ().
+вызове метода [close](#close)).
 
 **См.также** 
 ```qml { #aboutToShow-method }
 aboutToShow()
 ```
 Данный сигнал испускается вначале анимации открытия PopupMenu при вызове
-метода (baseItem).
+метода [open](#open)baseItem).
 
 **См.также** 
 ```qml { #opened-prop }
 opened()
 ```
 Данный сигнал испускается после завершения анимации открытия PopupMenu при
-вызове метода (baseItem).
+вызове метода [open](#open)baseItem).
 
 **См.также**

@@ -1329,7 +1329,7 @@
   },
   {
     "type": {
-      "name": "lsb",
+      "name": "rsb",
       "regex": {}
     },
     "text": "]",

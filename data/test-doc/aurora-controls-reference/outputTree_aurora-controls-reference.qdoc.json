@@ -236,13 +236,12 @@
               "type": "space",
               "value": "\n\n",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
             {
               "type": "word",
               "value": "nnotatedlist",
@@ -383,13 +382,12 @@
               "type": "space",
               "value": "\n\n",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
             {
               "type": "word",
               "value": "nnotatedlist",
@@ -530,13 +528,12 @@
               "type": "space",
               "value": "\n\n",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
             {
               "type": "word",
               "value": "nnotatedlist",
@@ -617,13 +614,12 @@
               "type": "space",
               "value": "\n\n",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
             {
               "type": "word",
               "value": "nnotatedlist",

@@ -55,8 +55,8 @@ export const tokenTypesList = {
   //k
 
   //l
-  list: new TokenType("list", new RegExp(`^\\\\li`)),
-  li: new TokenType("li", new RegExp(`^\\\\list`)),
+  list: new TokenType("list", new RegExp(`^\\\\list`)),
+  li: new TokenType("li", new RegExp(`^\\\\li`)),
   l: new TokenType("l", new RegExp(`^\\\\l`)),
 
   //m
@@ -72,6 +72,7 @@ export const tokenTypesList = {
   //q
   qmlAttachedMethod: new TokenType("qmlAttachedMethod", new RegExp(`^\\\\qmlattachedmethod`)),
   qmlMethod: new TokenType("qmlMethod", new RegExp(`^\\\\qmlmethod`)),
+  qmlModule: new TokenType("qmlModule", new RegExp(`^\\\\qmlmodule`)),
   qmlProperty: new TokenType("qmlProperty", new RegExp(`^\\\\qmlproperty`)),
   qmlSignal: new TokenType("qmlSignal", new RegExp(`^\\\\qmlsignal`)),
   qmlType: new TokenType("qmlType", new RegExp(`^\\\\qmltype`)),
@@ -117,7 +118,7 @@ export const tokenTypesList = {
   lb: new TokenType("lb", new RegExp(`^\\(`)),
   lcb: new TokenType("lcb", new RegExp(`^\\{`)),
   lsb: new TokenType("lsb", new RegExp(`^\\[`)),
-  rsb: new TokenType("lsb", new RegExp(`^\\]`)),
+  rsb: new TokenType("rsb", new RegExp(`^\\]`)),
 };
 
 /**
@@ -131,6 +132,8 @@ export const tokenNames = {
   sa: "sa",
   note: "note",
   c: "c",
+  a: "a",
+  b: "b",
   word: "word",
   scopeResolution: "scopeResolution",
   punctuationMarks: "punctuationMarks",
@@ -140,6 +143,7 @@ export const tokenNames = {
   inGroup: "inGroup",
   brief: "brief",
   image: "image",
+  section1: "section1",
   section2: "section2",
   qml: "qml",
   endqml: "endqml",
@@ -148,6 +152,7 @@ export const tokenNames = {
   qmlSignal: "qmlSignal",
   qmlMethod: "qmlMethod",
   qmlAttachedMethod: "qmlAttachedMethod",
+  qmlModule: "qmlModule",
   list: "list",
   li: "li",
   l: "l",
@@ -157,4 +162,13 @@ export const tokenNames = {
   rb: "rb",
   wordInQuotes: "wordInQuotes",
   slash: "slash",
+  endCode: "endCode",
+  endlist: "endList",
+  e: "e",
+  startPage: "startPage",
+  page: "page",
+  title: "title",
+  value: "value",
+  lsb: "lsb",
+  rsb: "rsb",
 };

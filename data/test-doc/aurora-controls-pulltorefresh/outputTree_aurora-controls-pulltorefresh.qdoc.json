@@ -698,13 +698,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "RefreshContainer",
@@ -822,17 +826,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "30",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -2041,29 +2040,37 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
             {
-              "type": "word",
-              "value": "st",
+              "type": "list",
+              "value": "\\list",
               "children": []
             },
             {
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "b",
+              "value": "\\b",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "lcb",
               "value": "{",
@@ -2208,13 +2215,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "RefreshContainer",
@@ -2299,13 +2310,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Refreshing",
@@ -2325,13 +2340,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "lcb",
               "value": "{",
@@ -2476,13 +2495,27 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "b",
+              "value": "\\b",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "lcb",
               "value": "{",
@@ -2692,29 +2725,27 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
             {
-              "type": "word",
-              "value": "st",
+              "type": "list",
+              "value": "\\list",
               "children": []
             },
             {
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "If",
@@ -2869,13 +2900,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Idle",
@@ -2900,13 +2935,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "After",
@@ -3106,13 +3145,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Pending",
@@ -3137,13 +3180,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "If",
@@ -3153,13 +3200,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "RefreshContainer",
@@ -3182,22 +3233,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Flickable",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Flickable",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -3257,22 +3304,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Flickable",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Flickable",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -3362,22 +3405,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Flickable",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Flickable",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -3484,13 +3523,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Peeking",
@@ -3515,13 +3558,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "endList",
+              "value": "\\endlist",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n        ",
+              "children": []
+            },
             {
               "type": "image",
               "value": "\\image",
@@ -3851,13 +3898,27 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "b",
+              "value": "\\b",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "lcb",
               "value": "{",
@@ -4042,29 +4103,27 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
             {
-              "type": "word",
-              "value": "st",
+              "type": "list",
+              "value": "\\list",
               "children": []
             },
             {
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "If",
@@ -4259,13 +4318,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Interacting",
@@ -4290,13 +4353,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "If",
@@ -4471,13 +4538,17 @@
               "type": "space",
               "value": "\n            ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Refreshing",
@@ -4502,13 +4573,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "endList",
+              "value": "\\endlist",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n        ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Visually",
@@ -4583,13 +4658,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Interacting",
@@ -4819,13 +4898,27 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "b",
+              "value": "\\b",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "lcb",
               "value": "{",
@@ -5058,22 +5151,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshHandler",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshHandler",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -5133,22 +5222,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshHandler",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshHandler",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n        ",
               "children": []
             },
             {
@@ -5283,22 +5368,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompleted",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompleted",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -5313,22 +5394,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompletedCustom",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompletedCustom",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -5550,29 +5627,27 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
             {
-              "type": "word",
-              "value": "st",
+              "type": "list",
+              "value": "\\list",
               "children": []
             },
             {
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "If",
@@ -5585,22 +5660,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompleted",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompleted",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -5615,22 +5686,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompletedCustom",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompletedCustom",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -5777,13 +5844,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "lcb",
               "value": "{",
@@ -5838,13 +5909,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "If",
@@ -5857,22 +5932,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompletedCustom",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompletedCustom",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -6009,13 +6080,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Idle",
@@ -6040,13 +6115,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "endList",
+              "value": "\\endlist",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n        ",
+              "children": []
+            },
             {
               "type": "image",
               "value": "\\image",
@@ -6211,13 +6290,27 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "b",
+              "value": "\\b",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "lcb",
               "value": "{",
@@ -6477,13 +6570,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Idle",
@@ -6858,13 +6955,27 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "b",
+              "value": "\\b",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Peeking",
@@ -6894,13 +7005,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "RefreshContainer",
@@ -6923,22 +7038,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Flickable",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Flickable",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -6998,22 +7109,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Flickable",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Flickable",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -7173,7 +7280,38 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Flickable",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n        ",
+              "children": []
+            },
+            {
+              "type": "list",
+              "value": "\\list",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n        ",
+              "children": []
+            },
+            {
+              "type": "li",
+              "value": "\\li",
               "children": []
             },
             {
@@ -7181,43 +7319,6 @@
               "value": " ",
               "children": []
             },
-            {
-              "type": "word",
-              "value": "Flickable",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n        ",
-              "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
-            {
-              "type": "word",
-              "value": "st",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n        ",
-              "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
             {
               "type": "word",
               "value": "If",
@@ -7372,13 +7473,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Idle",
@@ -7403,13 +7508,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "If",
@@ -7452,22 +7561,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Flickable",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Flickable",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -7564,13 +7669,17 @@
               "type": "space",
               "value": "\n            ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Interacting",
@@ -7595,6 +7704,26 @@
               "type": "space",
               "value": "\n        ",
               "children": []
+            },
+            {
+              "type": "endList",
+              "value": "\\endlist",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "endList",
+              "value": "\\endlist",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
             }
           ]
         },
@@ -7602,6 +7731,11 @@
           "type": "Note",
           "value": null,
           "children": [
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "For",
@@ -7614,22 +7748,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Flickable",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Flickable",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -7776,13 +7906,17 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Flickable.DragOverBounds",
@@ -7802,13 +7936,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Flickable.DragAndOvershootBounds",
@@ -8279,29 +8417,37 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
             {
-              "type": "word",
-              "value": "st",
+              "type": "list",
+              "value": "\\list",
               "children": []
             },
             {
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "b",
+              "value": "\\b",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "lcb",
               "value": "{",
@@ -8421,13 +8567,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Interacting",
@@ -8447,13 +8597,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Pending",
@@ -8596,22 +8750,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "description",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "description",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -8638,13 +8788,27 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "b",
+              "value": "\\b",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "lcb",
               "value": "{",
@@ -8724,13 +8888,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Refresh",
@@ -8888,22 +9056,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "view.refreshIndicator",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "view.refreshIndicator",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -9040,13 +9204,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Theme.iconSizeSmall",
@@ -9061,13 +9229,27 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "b",
+              "value": "\\b",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "lcb",
               "value": "{",
@@ -9157,13 +9339,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "lcb",
               "value": "{",
@@ -9253,29 +9439,27 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
             {
-              "type": "word",
-              "value": "st",
+              "type": "list",
+              "value": "\\list",
               "children": []
             },
             {
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Default",
@@ -9328,22 +9512,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompleted",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompleted",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -9375,13 +9555,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "success",
@@ -9439,17 +9623,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "true",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -9476,13 +9655,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "success",
@@ -9507,13 +9690,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Default",
@@ -9566,22 +9753,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompleted",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompleted",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -9596,17 +9779,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "false",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -9633,13 +9811,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "success",
@@ -9664,13 +9846,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Status",
@@ -9713,22 +9899,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompletedCustom",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompletedCustom",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -9825,13 +10007,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Status",
@@ -9874,22 +10060,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompletedCustom",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompletedCustom",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -9986,13 +10168,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Status",
@@ -10055,22 +10241,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompletedCustom",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompletedCustom",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -10157,13 +10339,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Refresh",
@@ -10246,22 +10432,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompletedCustom",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompletedCustom",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -10358,13 +10540,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "endList",
+              "value": "\\endlist",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n        ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "The",
@@ -10464,13 +10650,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Theme.iconSizeSmall",
@@ -10484,6 +10674,16 @@
             {
               "type": "space",
               "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "endList",
+              "value": "\\endlist",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n    ",
               "children": []
             }
           ]
@@ -10539,28 +10739,14 @@
             },
             {
               "type": "l",
-              "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Column",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ",",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Column",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "l",
@@ -10573,19 +10759,15 @@
               "children": []
             },
             {
-              "type": "word",
-              "value": "Row",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ",",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
+              "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Row",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "l",
@@ -10598,13 +10780,19 @@
               "children": []
             },
             {
-              "type": "word",
-              "value": "Flow",
-              "children": []
+              "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Flow",
+                  "children": []
+                }
+              ]
             },
             {
-              "type": "space",
-              "value": " ",
+              "type": "l",
+              "value": "\\l",
               "children": []
             },
             {
@@ -10619,22 +10807,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Grid",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Grid",
-              "children": []
-            },
-            {
-              "type": "rb",
-              "value": ")",
               "children": []
             },
             {
@@ -10864,22 +11048,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshHandler",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshHandler",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -11124,22 +11304,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompleted",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompleted",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -11154,22 +11330,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompletedCustom",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompletedCustom",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -11289,22 +11461,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "ListView",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "ListView",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ":",
               "children": []
             },
             {
@@ -11929,6 +12097,11 @@
           "value": null,
           "children": [
             {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
               "type": "word",
               "value": "Since",
               "children": []
@@ -12027,13 +12200,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "RefreshContainer",
@@ -12181,6 +12358,11 @@
           "value": null,
           "children": [
             {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
               "type": "word",
               "value": "If",
               "children": []
@@ -12192,22 +12374,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshHandler",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshHandler",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -12282,22 +12460,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompleted",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompleted",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -12312,22 +12486,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompletedCustom",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompletedCustom",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -12444,13 +12614,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Refreshing",
@@ -12670,17 +12844,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "true",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -12947,57 +13116,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "User interface customization",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "User",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "interface",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "customization",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "for",
               "children": []
             },
             {
@@ -13042,22 +13172,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "description",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "description",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -13454,22 +13580,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshHandler",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshHandler",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -13484,17 +13606,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "null",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -13594,22 +13711,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "enabled",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "enabled",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -13644,23 +13757,24 @@
           "value": null,
           "children": [
             {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompleted",
+                  "children": []
+                }
+              ]
+            },
+            {
               "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompleted",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -13675,22 +13789,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompletedCustom",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompletedCustom",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -13780,47 +13890,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Gesture states",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Gesture",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "states",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "for",
               "children": []
             },
             {
@@ -14107,57 +14188,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "User interface customization",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "User",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "interface",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "customization",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "for",
               "children": []
             },
             {
@@ -14202,22 +14244,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "view",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "view",
-              "children": []
-            },
-            {
-              "type": "scopeResolution",
-              "value": "::",
               "children": []
             },
             {
@@ -14242,17 +14280,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "null",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -14534,22 +14567,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshHandler",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshHandler",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -14601,13 +14630,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Refreshing",
@@ -14645,47 +14678,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Gesture states",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Gesture",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "states",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "for",
               "children": []
             },
             {
@@ -14845,22 +14849,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "enabled",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "enabled",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -14890,22 +14890,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshHandler",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshHandler",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -15284,13 +15280,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "success",
@@ -15313,17 +15313,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "true",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -15533,17 +15528,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "false",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -15815,22 +15805,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "refreshCompleted",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "refreshCompleted",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ",",
               "children": []
             },
             {
@@ -15962,13 +15948,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "iconSource",
@@ -15988,13 +15978,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "message",
@@ -16094,29 +16088,37 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
             {
-              "type": "word",
-              "value": "st",
+              "type": "list",
+              "value": "\\list",
               "children": []
             },
             {
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "iconSource",
@@ -16136,13 +16138,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "message",
@@ -16317,13 +16323,27 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "iconSource",
@@ -16363,13 +16383,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "message",
@@ -16534,13 +16558,27 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "iconSource",
@@ -16560,13 +16598,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "message",
@@ -16606,13 +16648,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "iconSource",
@@ -16737,13 +16783,17 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "both",
@@ -16758,13 +16808,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "iconSource",
@@ -16784,13 +16838,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "message",
@@ -16994,6 +17052,16 @@
             {
               "type": "space",
               "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "endList",
+              "value": "\\endlist",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n",
               "children": []
             }
           ]

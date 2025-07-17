@@ -83,10 +83,15 @@ export default class Parser {
    */
   private isTokenAllowed(token: Token): boolean {
     return (
-      token.type.name === tokenNames.c ||
-      token.type.name === tokenNames.l ||
       token.type.name === tokenNames.image ||
       token.type.name === tokenNames.qml ||
+      token.type.name === tokenNames.a ||
+      token.type.name === tokenNames.b ||
+      token.type.name === tokenNames.e ||
+      token.type.name === tokenNames.list ||
+      token.type.name === tokenNames.li ||
+      token.type.name === tokenNames.endCode ||
+      token.type.name === tokenNames.endlist ||
       token.type.name === tokenNames.endqml
     );
   }
@@ -136,7 +141,7 @@ export default class Parser {
             groupNode = new Node(nodeNames.groupNode, group);
             blockNode.addChild(groupNode);
             linksMap[`${groupNode.value}`] = {
-              name: `${groupNode.value}`,
+              target: `${groupNode.value}`,
               desc: `${groupNode.value}`,
               type: linksTypes.property,
               lb: null,
@@ -157,7 +162,7 @@ export default class Parser {
             groupNode = new Node(nodeNames.groupNode, group);
             blockNode.addChild(groupNode);
             linksMap[`${groupNode.value}`] = {
-              name: `${groupNode.value}`,
+              target: `${groupNode.value}`,
               desc: `${groupNode.value}`,
               type: linksTypes.signal,
               lb: null,
@@ -178,7 +183,7 @@ export default class Parser {
             groupNode = new Node(nodeNames.groupNode, group);
             blockNode.addChild(groupNode);
             linksMap[`${groupNode.value}`] = {
-              name: `${groupNode.value}`,
+              target: `${groupNode.value}`,
               desc: `${groupNode.value}`,
               type: linksTypes.method,
               lb: null,
@@ -197,7 +202,7 @@ export default class Parser {
               groupNode = new Node(nodeNames.groupNode, group);
               blockNode.addChild(groupNode);
               linksMap[`${groupNode.value}`] = {
-                name: `${groupNode.value}`,
+                target: `${groupNode.value}`,
                 desc: `${groupNode.value}`,
                 type: linksTypes.method,
                 lb: null,
@@ -355,7 +360,7 @@ export default class Parser {
     fullObjectNameNode.addChild(new Node(nodeNames.nameNode, objectName));
 
     linksMap[`${objectName.split(" ").join("-").toLowerCase()}`] = {
-      name: `${objectName}`,
+      target: `${objectName}`,
       desc: `${objectName.split(" ").join("-").toLowerCase()}`,
       scope: null,
       type: null,
@@ -398,7 +403,7 @@ export default class Parser {
       fullObjectNameNode.addChild(new Node(nodeNames.nameNode, objectName.text));
       // добавляем ссылку на этот блок
       linksMap[`${scopeName.text}::${objectName.text}`] = {
-        name: `${objectName.text}`,
+        target: `${objectName.text}`,
         desc: `${objectName.text}`,
         scope: `${scopeName.text}`,
         type: linksTypes.method,
@@ -410,7 +415,7 @@ export default class Parser {
       fullObjectNameNode.addChild(new Node(nodeNames.nameNode, scopeName.text));
       // добавляем ссылку на этот блок
       linksMap[`${scopeName.text}`] = {
-        name: `${scopeName.text}`,
+        target: `${scopeName.text}`,
         desc: `${scopeName.text}`,
         scope: `${scopeName.text}`,
         type: linksTypes.method,
@@ -522,7 +527,7 @@ export default class Parser {
     fullObjectNameNode.addChild(new Node(nodeNames.nameNode, objectName.text));
 
     linksMap[`${scopeName.text}::${objectName.text}`] = {
-      name: `${objectName.text}`,
+      target: `${objectName.text}`,
       desc: `${objectName.text}`,
       scope: `${scopeName.text}`,
       type: linksTypes.method,
@@ -582,7 +587,7 @@ export default class Parser {
 
     // добавляем ссылку на этот блок
     linksMap[`${scopeName.text}::${objectName.text}`] = {
-      name: `${objectName.text}`,
+      target: `${objectName.text}`,
       desc: `${objectName.text}`,
       scope: `${scopeName.text}`,
       type: linksTypes.property,
@@ -619,27 +624,7 @@ export default class Parser {
    */
   private parseNote(): Node {
     this.require(tokenTypesList.note);
-
-    const noteNode = new Node(nodeNames.note);
-
-    while (this.pos < this.tokens.length) {
-      const token = this.tokens[this.pos];
-      if (this.isTokenAllowed(token)) {
-        this.pos++;
-        noteNode.addChild(new Node(token.type.name, token.text));
-
-        continue;
-      } else if (token.text.startsWith("\\") || token.type.name === tokenNames.blockEnd) {
-        break;
-      } else if (noteNode.children.length === 0 && token.type.name === tokenNames.space) {
-        this.pos++;
-        continue;
-      }
-
-      this.pos++;
-      noteNode.addChild(new Node(token.type.name, token.text));
-    }
-
+    const noteNode = this.parseText(new Node(nodeNames.note));
     return noteNode;
   }
 
@@ -689,22 +674,126 @@ export default class Parser {
   }
 
   /**
-   * Метод для парсинга описания
+   * Метод для парсинга текста
    */
-  private parseDescription(): Node {
-    const descriptionNode = new Node(nodeNames.description);
+  private parseText(node: Node): Node {
     while (this.pos < this.tokens.length) {
       const token = this.tokens[this.pos];
-      if (this.isTokenAllowed(token)) {
+      if (token.type.name === tokenNames.l) {
+        const l = this.parseL();
+        node.addChild(l);
+      } else if (token.type.name === tokenNames.c) {
+        const c = this.parseC();
+        node.addChild(c);
+      } else if (this.isTokenAllowed(token)) {
         this.pos++;
-        descriptionNode.addChild(new Node(token.type.name, token.text));
+        node.addChild(new Node(token.type.name, token.text));
         continue;
       } else if (token.text.startsWith("\\") || token.type.name === tokenNames.blockEnd) {
         break;
       }
-      descriptionNode.addChild(new Node(token.type.name, token.text));
+      node.addChild(new Node(token.type.name, token.text));
       this.pos++;
     }
+    return node;
+  }
+
+  /**
+   * Метод для парсинга описания
+   */
+  private parseDescription(): Node {
+    const descriptionNode = this.parseText(new Node(nodeNames.description));
     return descriptionNode;
+  }
+  /**
+   * Мутод для парсинга c
+   */
+  private parseC(): Node {
+    const cNode = new Node(nodeNames.c);
+    this.require(tokenTypesList.c);
+    while (this.pos < this.tokens.length) {
+      const token = this.tokens[this.pos];
+      if (token.type.name === tokenNames.word) {
+        cNode.value = token.text;
+        break;
+      }
+      this.pos++;
+    }
+    return cNode;
+  }
+
+  /**
+   * Метод для парсинга l
+   */
+  private parseL(): Node {
+    const lNode = new Node(nodeNames.l);
+    this.require(tokenTypesList.l);
+    let modeValue = "";
+    let targetValue = "";
+    let descValue = "";
+    while (this.pos < this.tokens.length) {
+      const token = this.tokens[this.pos];
+      // mode
+      if (token.type.name === tokenNames.lsb) {
+        this.require(tokenTypesList.lsb);
+        while (this.pos < this.tokens.length) {
+          const curToken = this.tokens[this.pos];
+          if (curToken.type.name === tokenNames.rsb) {
+            break;
+          }
+          modeValue += curToken.text;
+          this.pos++;
+        }
+        const mode = new Node(nodeNames.mode, modeValue);
+        lNode.addChild(mode);
+      } else if (token.type.name === tokenNames.lcb) {
+        this.require(tokenTypesList.lcb);
+        /**
+         * target | desc
+         * Случай {target} | {target} {desc}
+         *  */
+        // target
+        if (targetValue === "") {
+          while (this.pos < this.tokens.length) {
+            const curToken = this.tokens[this.pos];
+            if (curToken.type.name === tokenNames.rcb) {
+              break;
+            }
+            targetValue += curToken.text;
+            this.pos++;
+          }
+          const target = new Node(nodeNames.target, targetValue);
+          lNode.addChild(target);
+        }
+        // desc
+        else {
+          while (this.pos < this.tokens.length) {
+            const curToken = this.tokens[this.pos];
+            if (curToken.type.name === tokenNames.rcb) {
+              break;
+            }
+            descValue += curToken.text;
+            this.pos++;
+          }
+          const desc = new Node(nodeNames.desc, descValue);
+          lNode.addChild(desc);
+        }
+        /**
+         * Случай target (одно слово без {})
+         */
+      } else if (token.type.name === tokenNames.word) {
+        if (targetValue === "") {
+          targetValue += token.text;
+          this.pos++;
+          const target = new Node(nodeNames.target, targetValue);
+          lNode.addChild(target);
+        }
+        break;
+      } else if (token.type.name !== tokenNames.space) {
+        break;
+      }
+      this.pos++;
+    }
+    return lNode;
   }
 }

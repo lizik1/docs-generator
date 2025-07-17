@@ -386,28 +386,14 @@
             },
             {
               "type": "l",
-              "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "PopupMenuCheckableItem",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ",",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "PopupMenuCheckableItem",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "l",
@@ -420,13 +406,19 @@
               "children": []
             },
             {
-              "type": "word",
-              "value": "PopupSubMenuItem",
-              "children": []
+              "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "PopupSubMenuItem",
+                  "children": []
+                }
+              ]
             },
             {
-              "type": "rb",
-              "value": ")",
+              "type": "l",
+              "value": "\\l",
               "children": []
             },
             {
@@ -471,22 +463,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "PopupMenuDividerItem",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "PopupMenuDividerItem",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
               "children": []
             },
             {
@@ -500,6 +488,11 @@
           "type": "Note",
           "value": null,
           "children": [
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "PopupMenu",
@@ -846,22 +839,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Button",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Button",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -1877,7 +1866,23 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "open",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
+              "children": []
+            },
+            {
+              "type": "e",
+              "value": "\\e",
               "children": []
             },
             {
@@ -1885,22 +1890,6 @@
               "value": " ",
               "children": []
             },
-            {
-              "type": "word",
-              "value": "open",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
-              "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
             {
               "type": "word",
               "value": "baseItem",
@@ -1935,13 +1924,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "baseItem",
@@ -2064,22 +2057,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "open",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "open",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -2645,22 +2634,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "open",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "open",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -2720,22 +2705,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "preferredHeight",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "preferredHeight",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -2852,13 +2833,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "baseItem",
@@ -2923,13 +2908,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "baseItem",
@@ -2952,22 +2941,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "AppBarButton",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "AppBarButton",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ",",
               "children": []
             },
             {
@@ -4580,6 +4565,11 @@
           "value": null,
           "children": [
             {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
               "type": "word",
               "value": "Не",
               "children": []
@@ -4887,6 +4877,11 @@
           "value": null,
           "children": [
             {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
               "type": "word",
               "value": "Не",
               "children": []
@@ -5166,13 +5161,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "e",
+              "value": "\\e",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "baseIten",
@@ -6517,22 +6516,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "close",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "close",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -6750,22 +6745,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "close",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "close",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -6973,22 +6964,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "open",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "open",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -7211,22 +7198,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "open",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "open",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -7544,22 +7527,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "progress",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "progress",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -7644,22 +7623,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "progress",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "progress",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -8843,6 +8818,31 @@
           "children": [
             {
               "type": "word",
+              "value": "Что",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
+              "type": "word",
+              "value": "это",
+              "children": []
+            },
+            {
+              "type": "punctuationMarks",
+              "value": "?",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "word",
               "value": "Данное",
               "children": []
             },
@@ -9013,22 +9013,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "progress",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "progress",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -9113,22 +9109,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "progress",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "progress",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n    ",
               "children": []
             },
             {
@@ -9329,6 +9321,11 @@
           "type": "Note",
           "value": null,
           "children": [
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Не",
@@ -9592,6 +9589,11 @@
           "type": "Note",
           "value": null,
           "children": [
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Не",
@@ -10284,29 +10286,27 @@
               "type": "space",
               "value": "\n\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
             {
-              "type": "word",
-              "value": "st",
+              "type": "list",
+              "value": "\\list",
               "children": []
             },
             {
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "PopupMenuHeader.NoBackground",
@@ -10376,13 +10376,17 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "PopupMenuHeader.SolidBackground",
@@ -10491,6 +10495,16 @@
             {
               "type": "space",
               "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "endList",
+              "value": "\\endlist",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n    ",
               "children": []
             }
           ]

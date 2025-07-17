@@ -306,42 +306,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Header block",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Header",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "block",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ",",
               "children": []
             },
             {
@@ -401,42 +377,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Context Hint",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Context",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Hint",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
               "children": []
             },
             {
@@ -536,42 +488,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Header block",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Header",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "block",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
               "children": []
             },
             {
@@ -911,47 +839,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Context Hint",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Context",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Hint",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "is",
               "children": []
             },
             {
@@ -1441,17 +1340,12 @@
                     },
                     {
                       "type": "c",
-                      "value": "\\c",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
                       "value": "context",
+                      "children": []
+                    },
+                    {
+                      "type": "c",
+                      "value": "\\c",
                       "children": []
                     },
                     {
@@ -1626,42 +1520,18 @@
                     },
                     {
                       "type": "l",
+                      "value": null,
+                      "children": [
+                        {
+                          "type": "target",
+                          "value": "Context Hint",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "l",
                       "value": "\\l",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "lcb",
-                      "value": "{",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
-                      "value": "Context",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
-                      "value": "Hint",
-                      "children": []
-                    },
-                    {
-                      "type": "rcb",
-                      "value": "}",
-                      "children": []
-                    },
-                    {
-                      "type": "punctuationMarks",
-                      "value": ":",
                       "children": []
                     },
                     {
@@ -4001,17 +3871,12 @@
                     },
                     {
                       "type": "c",
-                      "value": "\\c",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
                       "value": "context",
+                      "children": []
+                    },
+                    {
+                      "type": "c",
+                      "value": "\\c",
                       "children": []
                     },
                     {
@@ -4186,42 +4051,18 @@
                     },
                     {
                       "type": "l",
+                      "value": null,
+                      "children": [
+                        {
+                          "type": "target",
+                          "value": "Context Hint",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "l",
                       "value": "\\l",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "lcb",
-                      "value": "{",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
-                      "value": "Context",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
-                      "value": "Hint",
-                      "children": []
-                    },
-                    {
-                      "type": "rcb",
-                      "value": "}",
-                      "children": []
-                    },
-                    {
-                      "type": "punctuationMarks",
-                      "value": ":",
                       "children": []
                     },
                     {
@@ -6561,17 +6402,12 @@
                     },
                     {
                       "type": "c",
-                      "value": "\\c",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
                       "value": "context",
+                      "children": []
+                    },
+                    {
+                      "type": "c",
+                      "value": "\\c",
                       "children": []
                     },
                     {
@@ -6746,42 +6582,18 @@
                     },
                     {
                       "type": "l",
+                      "value": null,
+                      "children": [
+                        {
+                          "type": "target",
+                          "value": "Context Hint",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "l",
                       "value": "\\l",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "lcb",
-                      "value": "{",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
-                      "value": "Context",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
-                      "value": "Hint",
-                      "children": []
-                    },
-                    {
-                      "type": "rcb",
-                      "value": "}",
-                      "children": []
-                    },
-                    {
-                      "type": "punctuationMarks",
-                      "value": ":",
                       "children": []
                     },
                     {
@@ -10159,42 +9971,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Header block",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Header",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "block",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
               "children": []
             },
             {
@@ -10244,47 +10032,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Header block",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Header",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "block",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "exceeded",
               "children": []
             },
             {
@@ -10486,42 +10245,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Header block",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Header",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "block",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
               "children": []
             },
             {
@@ -10611,47 +10346,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Header block",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Header",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "block",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n    ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "has",
               "children": []
             },
             {
@@ -10785,6 +10491,11 @@
           "type": "Note",
           "value": null,
           "children": [
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "If",
@@ -11134,17 +10845,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "true",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -11249,17 +10955,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "false",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -11486,17 +11187,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n    ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "true",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -11605,6 +11301,11 @@
           "type": "Note",
           "value": null,
           "children": [
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "This",
@@ -11752,17 +11453,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "false",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -11979,17 +11675,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "true",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -12356,17 +12047,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "true",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -12501,17 +12187,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "false",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -12994,6 +12675,11 @@
           "value": null,
           "children": [
             {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
               "type": "word",
               "value": "This",
               "children": []
@@ -13333,6 +13019,11 @@
           "type": "Note",
           "value": null,
           "children": [
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "This",

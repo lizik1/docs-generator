@@ -171,22 +171,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "checked",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "checked",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
               "children": []
             },
             {
@@ -1861,6 +1857,11 @@
           "value": null,
           "children": [
             {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
               "type": "word",
               "value": "При",
               "children": []
@@ -1937,22 +1938,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "clicked",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "clicked",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -2012,22 +2009,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "checked",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "checked",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
               "children": []
             },
             {

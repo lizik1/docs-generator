@@ -1,5 +1,5 @@
 # QML-тип PopupSubMenuItem
-Вложенное меню для PopupMenu [Подробнее...](#details)
+Вложенное меню для PopupMenu [details](#Подробнее...)
 
 ## Свойства { #properties }
 * [text](#text-prop) : string 
@@ -74,5 +74,11 @@ icon : HighlightImage
 headerBackground : enumeration
 ```
 Тип заднего фона заголовка на странице вложенного меню.
+
+\list
+\li PopupMenuHeader.NoBackground (default) - без заднего фона
+\li PopupMenuHeader.SolidBackground - заливка заднего фона цветом,
+сгенерированным из системной темы.
+\endlist
 
 **См.также** [PopupMenu::headerBackground](#headerBackground-prop)

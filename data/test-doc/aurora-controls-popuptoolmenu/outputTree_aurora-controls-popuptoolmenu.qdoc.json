@@ -416,28 +416,14 @@
             },
             {
               "type": "l",
-              "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "PopupMenuCheckableItem",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ",",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "PopupMenuCheckableItem",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "l",
@@ -450,13 +436,19 @@
               "children": []
             },
             {
-              "type": "word",
-              "value": "PopupSubMenuItem",
-              "children": []
+              "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "PopupSubMenuItem",
+                  "children": []
+                }
+              ]
             },
             {
-              "type": "rb",
-              "value": ")",
+              "type": "l",
+              "value": "\\l",
               "children": []
             },
             {
@@ -501,22 +493,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "PopupMenuDividerItem",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "PopupMenuDividerItem",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
               "children": []
             },
             {
@@ -680,6 +668,11 @@
           "type": "Note",
           "value": null,
           "children": [
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Не",
@@ -1562,7 +1555,7 @@
               "children": []
             },
             {
-              "type": "lsb",
+              "type": "rsb",
               "value": "]",
               "children": []
             },
@@ -2038,29 +2031,27 @@
               "type": "space",
               "value": "\n\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
             {
-              "type": "word",
-              "value": "st",
+              "type": "list",
+              "value": "\\list",
               "children": []
             },
             {
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "PopupMenuToolBar.LayoutJustify",
@@ -2310,13 +2301,17 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "PopupMenuToolBar.LayoutCenter",
@@ -2450,6 +2445,16 @@
             {
               "type": "space",
               "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "endList",
+              "value": "\\endlist",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n    ",
               "children": []
             }
           ]

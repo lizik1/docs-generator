@@ -1,5 +1,5 @@
 # QML-тип AppBarSearchField
-A text field for entering a text search query. [Подробнее...](#details)
+A text field for entering a text search query. [details](#Подробнее...)
 
 ## Свойства { #properties }
 * [placeholderText](#placeholderText-prop) : string 
@@ -17,7 +17,7 @@ and a button that clears the entered text when clicked.
 ```qml { #placeholderText-prop }
 placeholderText : string
 ```
-The text to be displayed when [AppBarSearchField::text](#text-prop) is empty.
+The text to be displayed when AppBarSearchField::text is empty.
 
 **См.также** 
 ```qml { #context-prop }
@@ -46,5 +46,5 @@ than this value.
 preferredWidth : real
 ```
 This property controls the preferred size of the search field. The search field width will be set to
-minimal between [AppBarSearchField::preferredWidth](#preferredWidth-prop) and [AppBarSearchField::minimalWidth](#minimalWidth-prop) if
-[AppBarSearchField::preferredWidth](#preferredWidth-prop) not equal to zero, otherwise it would fit whole available space in AppBar.
+minimal between AppBarSearchField::preferredWidth and AppBarSearchField::minimalWidth if
+AppBarSearchField::preferredWidth not equal to zero, otherwise it would fit whole available space in AppBar.

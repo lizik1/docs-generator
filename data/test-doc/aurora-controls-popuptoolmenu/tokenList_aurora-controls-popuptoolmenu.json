@@ -2497,7 +2497,7 @@
   },
   {
     "type": {
-      "name": "lsb",
+      "name": "rsb",
       "regex": {}
     },
     "text": "]",
@@ -3276,16 +3276,8 @@
       "name": "list",
       "regex": {}
     },
-    "text": "\\li",
+    "text": "\\list",
     "pos": 2332
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "st",
-    "pos": 2335
   },
   {
     "type": {
@@ -3297,7 +3289,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -3713,7 +3705,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",

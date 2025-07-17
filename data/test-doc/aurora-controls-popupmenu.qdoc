@@ -290,7 +290,7 @@
 
 /*!
     \qmlproperty bool PopupMenu::opened
-
+    Что это?
     Данное свойство отражает состояние PopupMenu: true когда PopupMenu полностью завершило анимацию
     открытия и отображено на экране (\l progress равен 1) и false в противном случае (\l progress
     меньше 1).

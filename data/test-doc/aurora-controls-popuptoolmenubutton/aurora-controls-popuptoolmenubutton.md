@@ -1,5 +1,5 @@
 # QML-тип PopupToolMenuButton
-Кнопка для панели инструментов  [Подробнее...](#details)
+Кнопка для панели инструментов  [details](#Подробнее...)
 
 ## Свойства { #properties }
 * [icon](#icon-prop) : HighlightImage 
@@ -9,6 +9,8 @@
 * [clicked()](#clicked-method)
 
 ## Подробное описание { #details }
+PopupToolMenu
+
 Данный компонент служит для создания кнопок на панели инструментов PopupToolMenu
 
 ## Описание свойств {#описание-свойств} 

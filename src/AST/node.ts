@@ -29,6 +29,11 @@ export const nodeNames = {
   sections1: "Sections1",
   section1: "Section1",
   arguments: "Arguments",
+  l: "l",
+  c: "c",
+  mode: "mode",
+  target: "target",
+  desc: "desc",
 };
 
 /**

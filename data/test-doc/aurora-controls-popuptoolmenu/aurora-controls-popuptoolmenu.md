@@ -1,5 +1,5 @@
 # QML-тип PopupToolMenu
-Контейнер для создания всплывающих меню со встроенной нижней панелью инструментов. [Подробнее...](#details)
+Контейнер для создания всплывающих меню со встроенной нижней панелью инструментов. [details](#Подробнее...)
 
 ## Свойства { #properties }
 * [toolbar](#toolbar-prop)
@@ -9,7 +9,7 @@
 ## Подробное описание { #details }
 PopupToolMenu служит для создания всплывающего меню. PopupToolMenu имеет постраничную верстку,
 каждая страница может содержать список PopupMenuItem и производных от PopupMenuItem компонентов
-(, \l PopupSubMenuItem), а так же \l PopupMenuDividerItem. PopupToolMenu имеет
+([PopupMenuCheckableItem](#popupmenucheckableitem) [PopupSubMenuItem](#popupsubmenuitem), а так же [PopupMenuDividerItem](#popupmenudivideritem) PopupToolMenu имеет
 встроенную панель инструментов в нижней части компонента, которую можно заполнить кнопками PopupToolMenuButton.
 
 ## Описание свойств {#описание-свойств} 

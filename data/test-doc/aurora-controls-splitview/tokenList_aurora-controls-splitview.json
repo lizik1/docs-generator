@@ -11332,16 +11332,8 @@
       "name": "list",
       "regex": {}
     },
-    "text": "\\li",
+    "text": "\\list",
     "pos": 5710
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "st",
-    "pos": 5713
   },
   {
     "type": {
@@ -11353,7 +11345,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -11633,7 +11625,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -11772,16 +11764,8 @@
       "name": "list",
       "regex": {}
     },
-    "text": "\\li",
+    "text": "\\list",
     "pos": 5868
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "st",
-    "pos": 5871
   },
   {
     "type": {
@@ -11793,7 +11777,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -12033,7 +12017,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -12505,7 +12489,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -16065,7 +16049,7 @@
   },
   {
     "type": {
-      "name": "lsb",
+      "name": "rsb",
       "regex": {}
     },
     "text": "]",
@@ -27137,7 +27121,7 @@
   },
   {
     "type": {
-      "name": "lsb",
+      "name": "rsb",
       "regex": {}
     },
     "text": "]",
@@ -32380,7 +32364,7 @@
       "name": "space",
       "regex": {}
     },
-    "text": "\n    ",
+    "text": "\n    \n    ",
     "pos": 14141
   },
   {
@@ -32389,7 +32373,7 @@
       "regex": {}
     },
     "text": "\\value",
-    "pos": 14146
+    "pos": 14151
   },
   {
     "type": {
@@ -32397,7 +32381,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14152
+    "pos": 14157
   },
   {
     "type": {
@@ -32405,7 +32389,7 @@
       "regex": {}
     },
     "text": "SplitView.Immediate",
-    "pos": 14153
+    "pos": 14158
   },
   {
     "type": {
@@ -32413,7 +32397,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14172
+    "pos": 14177
   },
   {
     "type": {
@@ -32421,7 +32405,7 @@
       "regex": {}
     },
     "text": "An",
-    "pos": 14173
+    "pos": 14178
   },
   {
     "type": {
@@ -32429,7 +32413,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14175
+    "pos": 14180
   },
   {
     "type": {
@@ -32437,7 +32421,7 @@
       "regex": {}
     },
     "text": "immediate",
-    "pos": 14176
+    "pos": 14181
   },
   {
     "type": {
@@ -32445,7 +32429,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14185
+    "pos": 14190
   },
   {
     "type": {
@@ -32453,7 +32437,7 @@
       "regex": {}
     },
     "text": "operation",
-    "pos": 14186
+    "pos": 14191
   },
   {
     "type": {
@@ -32461,7 +32445,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14195
+    "pos": 14200
   },
   {
     "type": {
@@ -32469,7 +32453,7 @@
       "regex": {}
     },
     "text": "without",
-    "pos": 14196
+    "pos": 14201
   },
   {
     "type": {
@@ -32477,7 +32461,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14203
+    "pos": 14208
   },
   {
     "type": {
@@ -32485,7 +32469,7 @@
       "regex": {}
     },
     "text": "transitions",
-    "pos": 14204
+    "pos": 14209
   },
   {
     "type": {
@@ -32493,7 +32477,7 @@
       "regex": {}
     },
     "text": ".",
-    "pos": 14215
+    "pos": 14220
   },
   {
     "type": {
@@ -32501,7 +32485,7 @@
       "regex": {}
     },
     "text": "\n    ",
-    "pos": 14216
+    "pos": 14221
   },
   {
     "type": {
@@ -32509,7 +32493,7 @@
       "regex": {}
     },
     "text": "\\sa",
-    "pos": 14221
+    "pos": 14226
   },
   {
     "type": {
@@ -32517,7 +32501,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14224
+    "pos": 14229
   },
   {
     "type": {
@@ -32525,7 +32509,7 @@
       "regex": {}
     },
     "text": "firstActiveItem",
-    "pos": 14225
+    "pos": 14230
   },
   {
     "type": {
@@ -32533,7 +32517,7 @@
       "regex": {}
     },
     "text": "\n    ",
-    "pos": 14240
+    "pos": 14245
   },
   {
     "type": {
@@ -32541,30 +32525,6 @@
       "regex": {}
     },
     "text": "\\sa",
-    "pos": 14245
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14248
-  },
-  {
-    "type": {
-      "name": "lcb",
-      "regex": {}
-    },
-    "text": "{",
-    "pos": 14249
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "Single-",
     "pos": 14250
   },
   {
@@ -32573,7 +32533,31 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14257
+    "pos": 14253
+  },
+  {
+    "type": {
+      "name": "lcb",
+      "regex": {}
+    },
+    "text": "{",
+    "pos": 14254
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Single-",
+    "pos": 14255
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14262
   },
   {
     "type": {
@@ -32581,7 +32565,7 @@
       "regex": {}
     },
     "text": "and",
-    "pos": 14258
+    "pos": 14263
   },
   {
     "type": {
@@ -32589,7 +32573,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14261
+    "pos": 14266
   },
   {
     "type": {
@@ -32597,7 +32581,7 @@
       "regex": {}
     },
     "text": "Multi-Item",
-    "pos": 14262
+    "pos": 14267
   },
   {
     "type": {
@@ -32605,7 +32589,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14272
+    "pos": 14277
   },
   {
     "type": {
@@ -32613,7 +32597,7 @@
       "regex": {}
     },
     "text": "Modes",
-    "pos": 14273
+    "pos": 14278
   },
   {
     "type": {
@@ -32621,7 +32605,7 @@
       "regex": {}
     },
     "text": "}",
-    "pos": 14278
+    "pos": 14283
   },
   {
     "type": {
@@ -32629,7 +32613,7 @@
       "regex": {}
     },
     "text": "\n",
-    "pos": 14279
+    "pos": 14284
   },
   {
     "type": {
@@ -32637,7 +32621,7 @@
       "regex": {}
     },
     "text": "*/",
-    "pos": 14280
+    "pos": 14285
   },
   {
     "type": {
@@ -32645,7 +32629,7 @@
       "regex": {}
     },
     "text": "/*!",
-    "pos": 14284
+    "pos": 14289
   },
   {
     "type": {
@@ -32653,7 +32637,7 @@
       "regex": {}
     },
     "text": "\n    ",
-    "pos": 14287
+    "pos": 14292
   },
   {
     "type": {
@@ -32661,23 +32645,7 @@
       "regex": {}
     },
     "text": "\\qmlmethod",
-    "pos": 14292
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14302
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "void",
-    "pos": 14303
+    "pos": 14297
   },
   {
     "type": {
@@ -32692,8 +32660,24 @@
       "name": "word",
       "regex": {}
     },
-    "text": "SplitView",
+    "text": "void",
     "pos": 14308
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14312
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "SplitView",
+    "pos": 14313
   },
   {
     "type": {
@@ -32701,7 +32685,7 @@
       "regex": {}
     },
     "text": "::",
-    "pos": 14317
+    "pos": 14322
   },
   {
     "type": {
@@ -32709,7 +32693,7 @@
       "regex": {}
     },
     "text": "setMinActiveItems",
-    "pos": 14319
+    "pos": 14324
   },
   {
     "type": {
@@ -32717,7 +32701,7 @@
       "regex": {}
     },
     "text": "(",
-    "pos": 14336
+    "pos": 14341
   },
   {
     "type": {
@@ -32725,7 +32709,7 @@
       "regex": {}
     },
     "text": "int",
-    "pos": 14337
+    "pos": 14342
   },
   {
     "type": {
@@ -32733,7 +32717,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14340
+    "pos": 14345
   },
   {
     "type": {
@@ -32741,7 +32725,7 @@
       "regex": {}
     },
     "text": "number",
-    "pos": 14341
+    "pos": 14346
   },
   {
     "type": {
@@ -32749,7 +32733,7 @@
       "regex": {}
     },
     "text": ",",
-    "pos": 14347
+    "pos": 14352
   },
   {
     "type": {
@@ -32757,7 +32741,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14348
+    "pos": 14353
   },
   {
     "type": {
@@ -32765,7 +32749,7 @@
       "regex": {}
     },
     "text": "int",
-    "pos": 14349
+    "pos": 14354
   },
   {
     "type": {
@@ -32773,7 +32757,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14352
+    "pos": 14357
   },
   {
     "type": {
@@ -32781,7 +32765,7 @@
       "regex": {}
     },
     "text": "operationType",
-    "pos": 14353
+    "pos": 14358
   },
   {
     "type": {
@@ -32789,7 +32773,7 @@
       "regex": {}
     },
     "text": ")",
-    "pos": 14366
+    "pos": 14371
   },
   {
     "type": {
@@ -32797,7 +32781,7 @@
       "regex": {}
     },
     "text": "\n    ",
-    "pos": 14367
+    "pos": 14372
   },
   {
     "type": {
@@ -32805,22 +32789,6 @@
       "regex": {}
     },
     "text": "Sets",
-    "pos": 14372
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14376
-  },
-  {
-    "type": {
-      "name": "l",
-      "regex": {}
-    },
-    "text": "\\l",
     "pos": 14377
   },
   {
@@ -32829,39 +32797,15 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14379
+    "pos": 14381
   },
   {
     "type": {
-      "name": "word",
+      "name": "l",
       "regex": {}
     },
-    "text": "minActiveItems",
-    "pos": 14380
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14394
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "property",
-    "pos": 14395
-  },
-  {
-    "type": {
-      "name": "punctuationMarks",
-      "regex": {}
-    },
-    "text": ".",
-    "pos": 14403
+    "text": "\\l",
+    "pos": 14382
   },
   {
     "type": {
@@ -32869,15 +32813,47 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14404
+    "pos": 14384
+  },
+  {
+    "type": {
+      "name": "lcb",
+      "regex": {}
+    },
+    "text": "{",
+    "pos": 14385
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14386
   },
   {
     "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "If",
-    "pos": 14405
+    "text": "App",
+    "pos": 14387
+  },
+  {
+    "type": {
+      "name": "scopeResolution",
+      "regex": {}
+    },
+    "text": "::",
+    "pos": 14390
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "minActiveItemsg",
+    "pos": 14392
   },
   {
     "type": {
@@ -32889,11 +32865,27 @@
   },
   {
     "type": {
-      "name": "word",
+      "name": "rcb",
       "regex": {}
     },
-    "text": "the",
+    "text": "}",
     "pos": 14408
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14409
+  },
+  {
+    "type": {
+      "name": "lcb",
+      "regex": {}
+    },
+    "text": "{",
+    "pos": 14410
   },
   {
     "type": {
@@ -32905,10 +32897,10 @@
   },
   {
     "type": {
-      "name": "a",
+      "name": "word",
       "regex": {}
     },
-    "text": "\\a",
+    "text": "desc",
     "pos": 14412
   },
   {
@@ -32917,7 +32909,95 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14414
+    "pos": 14416
+  },
+  {
+    "type": {
+      "name": "rcb",
+      "regex": {}
+    },
+    "text": "}",
+    "pos": 14417
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14418
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "property",
+    "pos": 14419
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 14427
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14428
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "If",
+    "pos": 14429
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14431
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 14432
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14435
+  },
+  {
+    "type": {
+      "name": "a",
+      "regex": {}
+    },
+    "text": "\\a",
+    "pos": 14436
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14438
   },
   {
     "type": {
@@ -32925,127 +33005,7 @@
       "regex": {}
     },
     "text": "number",
-    "pos": 14415
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14421
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "is",
-    "pos": 14422
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14424
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "less",
-    "pos": 14425
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14429
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "than",
-    "pos": 14430
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14434
-  },
-  {
-    "type": {
-      "name": "c",
-      "regex": {}
-    },
-    "text": "\\c",
-    "pos": 14435
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14437
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "1",
-    "pos": 14438
-  },
-  {
-    "type": {
-      "name": "punctuationMarks",
-      "regex": {}
-    },
-    "text": ",",
     "pos": 14439
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14440
-  },
-  {
-    "type": {
-      "name": "c",
-      "regex": {}
-    },
-    "text": "\\c",
-    "pos": 14441
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14443
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "1",
-    "pos": 14444
   },
   {
     "type": {
@@ -33060,7 +33020,7 @@
       "name": "word",
       "regex": {}
     },
-    "text": "will",
+    "text": "is",
     "pos": 14446
   },
   {
@@ -33069,15 +33029,15 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14450
+    "pos": 14448
   },
   {
     "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "be",
-    "pos": 14451
+    "text": "less",
+    "pos": 14449
   },
   {
     "type": {
@@ -33092,16 +33052,8 @@
       "name": "word",
       "regex": {}
     },
-    "text": "set",
+    "text": "than",
     "pos": 14454
-  },
-  {
-    "type": {
-      "name": "punctuationMarks",
-      "regex": {}
-    },
-    "text": ".",
-    "pos": 14457
   },
   {
     "type": {
@@ -33113,10 +33065,10 @@
   },
   {
     "type": {
-      "name": "word",
+      "name": "c",
       "regex": {}
     },
-    "text": "If",
+    "text": "\\c",
     "pos": 14459
   },
   {
@@ -33132,40 +33084,64 @@
       "name": "word",
       "regex": {}
     },
-    "text": "the",
+    "text": "1",
     "pos": 14462
   },
   {
     "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ",",
+    "pos": 14463
+  },
+  {
+    "type": {
       "name": "space",
       "regex": {}
     },
     "text": " ",
+    "pos": 14464
+  },
+  {
+    "type": {
+      "name": "c",
+      "regex": {}
+    },
+    "text": "\\c",
     "pos": 14465
   },
   {
     "type": {
-      "name": "a",
-      "regex": {}
-    },
-    "text": "\\a",
-    "pos": 14466
-  },
-  {
-    "type": {
       "name": "space",
       "regex": {}
     },
     "text": " ",
+    "pos": 14467
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "1",
     "pos": 14468
   },
   {
     "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14469
+  },
+  {
+    "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "number",
-    "pos": 14469
+    "text": "will",
+    "pos": 14470
   },
   {
     "type": {
@@ -33173,30 +33149,54 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14475
+    "pos": 14474
   },
   {
     "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "is",
-    "pos": 14476
+    "text": "be",
+    "pos": 14475
   },
   {
     "type": {
       "name": "space",
       "regex": {}
     },
-    "text": "\n    ",
-    "pos": 14478
+    "text": " ",
+    "pos": 14477
   },
   {
     "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "greater",
+    "text": "set",
+    "pos": 14478
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 14481
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14482
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "If",
     "pos": 14483
   },
   {
@@ -33205,7 +33205,87 @@
       "regex": {}
     },
     "text": " ",
+    "pos": 14485
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 14486
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14489
+  },
+  {
+    "type": {
+      "name": "a",
+      "regex": {}
+    },
+    "text": "\\a",
     "pos": 14490
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14492
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "number",
+    "pos": 14493
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14499
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "is",
+    "pos": 14500
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 14502
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "greater",
+    "pos": 14507
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14514
   },
   {
     "type": {
@@ -33213,7 +33293,7 @@
       "regex": {}
     },
     "text": "than",
-    "pos": 14491
+    "pos": 14515
   },
   {
     "type": {
@@ -33221,7 +33301,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14495
+    "pos": 14519
   },
   {
     "type": {
@@ -33229,118 +33309,6 @@
       "regex": {}
     },
     "text": "\\c",
-    "pos": 14496
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14498
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "12",
-    "pos": 14499
-  },
-  {
-    "type": {
-      "name": "punctuationMarks",
-      "regex": {}
-    },
-    "text": ",",
-    "pos": 14501
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14502
-  },
-  {
-    "type": {
-      "name": "c",
-      "regex": {}
-    },
-    "text": "\\c",
-    "pos": 14503
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14505
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "12",
-    "pos": 14506
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14508
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "will",
-    "pos": 14509
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14513
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "be",
-    "pos": 14514
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14516
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "set",
-    "pos": 14517
-  },
-  {
-    "type": {
-      "name": "punctuationMarks",
-      "regex": {}
-    },
-    "text": ".",
     "pos": 14520
   },
   {
@@ -33348,15 +33316,39 @@
       "name": "space",
       "regex": {}
     },
-    "text": "\n\n    ",
-    "pos": 14521
+    "text": " ",
+    "pos": 14522
   },
   {
     "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "The",
+    "text": "12",
+    "pos": 14523
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ",",
+    "pos": 14525
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14526
+  },
+  {
+    "type": {
+      "name": "c",
+      "regex": {}
+    },
+    "text": "\\c",
     "pos": 14527
   },
   {
@@ -33365,7 +33357,95 @@
       "regex": {}
     },
     "text": " ",
+    "pos": 14529
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "12",
     "pos": 14530
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14532
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "will",
+    "pos": 14533
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14537
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "be",
+    "pos": 14538
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14540
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "set",
+    "pos": 14541
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 14544
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 14545
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "The",
+    "pos": 14551
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14554
   },
   {
     "type": {
@@ -33373,7 +33453,7 @@
       "regex": {}
     },
     "text": "optional",
-    "pos": 14531
+    "pos": 14555
   },
   {
     "type": {
@@ -33381,7 +33461,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14539
+    "pos": 14563
   },
   {
     "type": {
@@ -33389,39 +33469,7 @@
       "regex": {}
     },
     "text": "\\a",
-    "pos": 14540
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14542
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "operationType",
-    "pos": 14543
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14556
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "parameter",
-    "pos": 14557
+    "pos": 14564
   },
   {
     "type": {
@@ -33436,56 +33484,8 @@
       "name": "word",
       "regex": {}
     },
-    "text": "may",
+    "text": "operationType",
     "pos": 14567
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14570
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "be",
-    "pos": 14571
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14573
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "one",
-    "pos": 14574
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14577
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "of",
-    "pos": 14578
   },
   {
     "type": {
@@ -33500,7 +33500,7 @@
       "name": "word",
       "regex": {}
     },
-    "text": "the",
+    "text": "parameter",
     "pos": 14581
   },
   {
@@ -33509,7 +33509,87 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14584
+    "pos": 14590
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "may",
+    "pos": 14591
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14594
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "be",
+    "pos": 14595
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14597
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "one",
+    "pos": 14598
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14601
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "of",
+    "pos": 14602
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14604
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 14605
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14608
   },
   {
     "type": {
@@ -33517,7 +33597,7 @@
       "regex": {}
     },
     "text": "following",
-    "pos": 14585
+    "pos": 14609
   },
   {
     "type": {
@@ -33525,7 +33605,7 @@
       "regex": {}
     },
     "text": ":",
-    "pos": 14594
+    "pos": 14618
   },
   {
     "type": {
@@ -33533,7 +33613,7 @@
       "regex": {}
     },
     "text": "\n\n    ",
-    "pos": 14595
+    "pos": 14619
   },
   {
     "type": {
@@ -33541,7 +33621,7 @@
       "regex": {}
     },
     "text": "\\value",
-    "pos": 14601
+    "pos": 14625
   },
   {
     "type": {
@@ -33549,7 +33629,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14607
+    "pos": 14631
   },
   {
     "type": {
@@ -33557,7 +33637,7 @@
       "regex": {}
     },
     "text": "SplitView.Animated",
-    "pos": 14608
+    "pos": 14632
   },
   {
     "type": {
@@ -33565,7 +33645,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14626
+    "pos": 14650
   },
   {
     "type": {
@@ -33573,7 +33653,7 @@
       "regex": {}
     },
     "text": "An",
-    "pos": 14627
+    "pos": 14651
   },
   {
     "type": {
@@ -33581,7 +33661,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14629
+    "pos": 14653
   },
   {
     "type": {
@@ -33589,7 +33669,7 @@
       "regex": {}
     },
     "text": "operation",
-    "pos": 14630
+    "pos": 14654
   },
   {
     "type": {
@@ -33597,7 +33677,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14639
+    "pos": 14663
   },
   {
     "type": {
@@ -33605,7 +33685,7 @@
       "regex": {}
     },
     "text": "with",
-    "pos": 14640
+    "pos": 14664
   },
   {
     "type": {
@@ -33613,7 +33693,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14644
+    "pos": 14668
   },
   {
     "type": {
@@ -33621,7 +33701,7 @@
       "regex": {}
     },
     "text": "default",
-    "pos": 14645
+    "pos": 14669
   },
   {
     "type": {
@@ -33629,7 +33709,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14652
+    "pos": 14676
   },
   {
     "type": {
@@ -33637,7 +33717,7 @@
       "regex": {}
     },
     "text": "transitions",
-    "pos": 14653
+    "pos": 14677
   },
   {
     "type": {
@@ -33645,7 +33725,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14664
+    "pos": 14688
   },
   {
     "type": {
@@ -33653,7 +33733,7 @@
       "regex": {}
     },
     "text": "(",
-    "pos": 14665
+    "pos": 14689
   },
   {
     "type": {
@@ -33661,7 +33741,7 @@
       "regex": {}
     },
     "text": "default",
-    "pos": 14666
+    "pos": 14690
   },
   {
     "type": {
@@ -33669,7 +33749,7 @@
       "regex": {}
     },
     "text": ")",
-    "pos": 14673
+    "pos": 14697
   },
   {
     "type": {
@@ -33677,7 +33757,7 @@
       "regex": {}
     },
     "text": ".",
-    "pos": 14674
+    "pos": 14698
   },
   {
     "type": {
@@ -33685,7 +33765,7 @@
       "regex": {}
     },
     "text": "\n    ",
-    "pos": 14675
+    "pos": 14699
   },
   {
     "type": {
@@ -33693,7 +33773,7 @@
       "regex": {}
     },
     "text": "\\value",
-    "pos": 14680
+    "pos": 14704
   },
   {
     "type": {
@@ -33701,7 +33781,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14686
+    "pos": 14710
   },
   {
     "type": {
@@ -33709,7 +33789,7 @@
       "regex": {}
     },
     "text": "SplitView.Immediate",
-    "pos": 14687
+    "pos": 14711
   },
   {
     "type": {
@@ -33717,7 +33797,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14706
+    "pos": 14730
   },
   {
     "type": {
@@ -33725,7 +33805,7 @@
       "regex": {}
     },
     "text": "An",
-    "pos": 14707
+    "pos": 14731
   },
   {
     "type": {
@@ -33733,7 +33813,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14709
+    "pos": 14733
   },
   {
     "type": {
@@ -33741,7 +33821,7 @@
       "regex": {}
     },
     "text": "immediate",
-    "pos": 14710
+    "pos": 14734
   },
   {
     "type": {
@@ -33749,7 +33829,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14719
+    "pos": 14743
   },
   {
     "type": {
@@ -33757,7 +33837,7 @@
       "regex": {}
     },
     "text": "operation",
-    "pos": 14720
+    "pos": 14744
   },
   {
     "type": {
@@ -33765,7 +33845,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14729
+    "pos": 14753
   },
   {
     "type": {
@@ -33773,47 +33853,7 @@
       "regex": {}
     },
     "text": "without",
-    "pos": 14730
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14737
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "transitions",
-    "pos": 14738
-  },
-  {
-    "type": {
-      "name": "punctuationMarks",
-      "regex": {}
-    },
-    "text": ".",
-    "pos": 14749
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": "\n\n    ",
-    "pos": 14750
-  },
-  {
-    "type": {
-      "name": "note",
-      "regex": {}
-    },
-    "text": "\\note",
-    "pos": 14756
+    "pos": 14754
   },
   {
     "type": {
@@ -33828,8 +33868,32 @@
       "name": "word",
       "regex": {}
     },
-    "text": "If",
+    "text": "transitions",
     "pos": 14762
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 14773
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 14774
+  },
+  {
+    "type": {
+      "name": "note",
+      "regex": {}
+    },
+    "text": "\\note",
+    "pos": 14780
   },
   {
     "type": {
@@ -33837,7 +33901,23 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14764
+    "pos": 14785
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "If",
+    "pos": 14786
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14788
   },
   {
     "type": {
@@ -33845,39 +33925,7 @@
       "regex": {}
     },
     "text": "\\l",
-    "pos": 14765
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14767
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "maxActiveItems",
-    "pos": 14768
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14782
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "property",
-    "pos": 14783
+    "pos": 14789
   },
   {
     "type": {
@@ -33892,7 +33940,7 @@
       "name": "word",
       "regex": {}
     },
-    "text": "is",
+    "text": "maxActiveItems",
     "pos": 14792
   },
   {
@@ -33901,71 +33949,15 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14794
+    "pos": 14806
   },
   {
     "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "less",
-    "pos": 14795
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14799
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "than",
-    "pos": 14800
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14804
-  },
-  {
-    "type": {
-      "name": "a",
-      "regex": {}
-    },
-    "text": "\\a",
-    "pos": 14805
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
+    "text": "property",
     "pos": 14807
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "number",
-    "pos": 14808
-  },
-  {
-    "type": {
-      "name": "punctuationMarks",
-      "regex": {}
-    },
-    "text": ",",
-    "pos": 14814
   },
   {
     "type": {
@@ -33980,7 +33972,7 @@
       "name": "word",
       "regex": {}
     },
-    "text": "it",
+    "text": "is",
     "pos": 14816
   },
   {
@@ -33996,7 +33988,7 @@
       "name": "word",
       "regex": {}
     },
-    "text": "will",
+    "text": "less",
     "pos": 14819
   },
   {
@@ -34012,7 +34004,7 @@
       "name": "word",
       "regex": {}
     },
-    "text": "be",
+    "text": "than",
     "pos": 14824
   },
   {
@@ -34021,55 +34013,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14826
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "set",
-    "pos": 14827
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14830
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "to",
-    "pos": 14831
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14833
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "the",
-    "pos": 14834
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14837
+    "pos": 14828
   },
   {
     "type": {
@@ -34077,6 +34021,30 @@
       "regex": {}
     },
     "text": "\\a",
+    "pos": 14829
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14831
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "number",
+    "pos": 14832
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ",",
     "pos": 14838
   },
   {
@@ -34085,7 +34053,119 @@
       "regex": {}
     },
     "text": " ",
+    "pos": 14839
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "it",
     "pos": 14840
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14842
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "will",
+    "pos": 14843
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14847
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "be",
+    "pos": 14848
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14850
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "set",
+    "pos": 14851
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14854
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "to",
+    "pos": 14855
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14857
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 14858
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14861
+  },
+  {
+    "type": {
+      "name": "a",
+      "regex": {}
+    },
+    "text": "\\a",
+    "pos": 14862
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14864
   },
   {
     "type": {
@@ -34093,7 +34173,7 @@
       "regex": {}
     },
     "text": "number",
-    "pos": 14841
+    "pos": 14865
   },
   {
     "type": {
@@ -34101,7 +34181,7 @@
       "regex": {}
     },
     "text": ".",
-    "pos": 14847
+    "pos": 14871
   },
   {
     "type": {
@@ -34109,7 +34189,7 @@
       "regex": {}
     },
     "text": "\n",
-    "pos": 14848
+    "pos": 14872
   },
   {
     "type": {
@@ -34117,7 +34197,7 @@
       "regex": {}
     },
     "text": "*/",
-    "pos": 14849
+    "pos": 14873
   },
   {
     "type": {
@@ -34125,7 +34205,7 @@
       "regex": {}
     },
     "text": "/*!",
-    "pos": 14853
+    "pos": 14877
   },
   {
     "type": {
@@ -34133,7 +34213,7 @@
       "regex": {}
     },
     "text": "\n    ",
-    "pos": 14856
+    "pos": 14880
   },
   {
     "type": {
@@ -34141,7 +34221,7 @@
       "regex": {}
     },
     "text": "\\qmlmethod",
-    "pos": 14861
+    "pos": 14885
   },
   {
     "type": {
@@ -34149,7 +34229,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14871
+    "pos": 14895
   },
   {
     "type": {
@@ -34157,7 +34237,7 @@
       "regex": {}
     },
     "text": "void",
-    "pos": 14872
+    "pos": 14896
   },
   {
     "type": {
@@ -34165,7 +34245,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14876
+    "pos": 14900
   },
   {
     "type": {
@@ -34173,7 +34253,7 @@
       "regex": {}
     },
     "text": "SplitView",
-    "pos": 14877
+    "pos": 14901
   },
   {
     "type": {
@@ -34181,7 +34261,7 @@
       "regex": {}
     },
     "text": "::",
-    "pos": 14886
+    "pos": 14910
   },
   {
     "type": {
@@ -34189,7 +34269,7 @@
       "regex": {}
     },
     "text": "setMaxActiveItems",
-    "pos": 14888
+    "pos": 14912
   },
   {
     "type": {
@@ -34197,7 +34277,7 @@
       "regex": {}
     },
     "text": "(",
-    "pos": 14905
+    "pos": 14929
   },
   {
     "type": {
@@ -34205,7 +34285,7 @@
       "regex": {}
     },
     "text": "int",
-    "pos": 14906
+    "pos": 14930
   },
   {
     "type": {
@@ -34213,7 +34293,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14909
+    "pos": 14933
   },
   {
     "type": {
@@ -34221,7 +34301,7 @@
       "regex": {}
     },
     "text": "number",
-    "pos": 14910
+    "pos": 14934
   },
   {
     "type": {
@@ -34229,7 +34309,7 @@
       "regex": {}
     },
     "text": ",",
-    "pos": 14916
+    "pos": 14940
   },
   {
     "type": {
@@ -34237,7 +34317,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14917
+    "pos": 14941
   },
   {
     "type": {
@@ -34245,47 +34325,7 @@
       "regex": {}
     },
     "text": "int",
-    "pos": 14918
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14921
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "operationType",
-    "pos": 14922
-  },
-  {
-    "type": {
-      "name": "rb",
-      "regex": {}
-    },
-    "text": ")",
-    "pos": 14935
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": "\n    ",
-    "pos": 14936
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "Sets",
-    "pos": 14941
+    "pos": 14942
   },
   {
     "type": {
@@ -34297,11 +34337,35 @@
   },
   {
     "type": {
-      "name": "l",
+      "name": "word",
       "regex": {}
     },
-    "text": "\\l",
+    "text": "operationType",
     "pos": 14946
+  },
+  {
+    "type": {
+      "name": "rb",
+      "regex": {}
+    },
+    "text": ")",
+    "pos": 14959
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 14960
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Sets",
+    "pos": 14965
   },
   {
     "type": {
@@ -34309,7 +34373,23 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14948
+    "pos": 14969
+  },
+  {
+    "type": {
+      "name": "l",
+      "regex": {}
+    },
+    "text": "\\l",
+    "pos": 14970
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 14972
   },
   {
     "type": {
@@ -34317,7 +34397,7 @@
       "regex": {}
     },
     "text": "maxActiveItems",
-    "pos": 14949
+    "pos": 14973
   },
   {
     "type": {
@@ -34325,7 +34405,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14963
+    "pos": 14987
   },
   {
     "type": {
@@ -34333,7 +34413,7 @@
       "regex": {}
     },
     "text": "property",
-    "pos": 14964
+    "pos": 14988
   },
   {
     "type": {
@@ -34341,7 +34421,7 @@
       "regex": {}
     },
     "text": ".",
-    "pos": 14972
+    "pos": 14996
   },
   {
     "type": {
@@ -34349,7 +34429,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14973
+    "pos": 14997
   },
   {
     "type": {
@@ -34357,7 +34437,7 @@
       "regex": {}
     },
     "text": "If",
-    "pos": 14974
+    "pos": 14998
   },
   {
     "type": {
@@ -34365,7 +34445,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14976
+    "pos": 15000
   },
   {
     "type": {
@@ -34373,7 +34453,7 @@
       "regex": {}
     },
     "text": "the",
-    "pos": 14977
+    "pos": 15001
   },
   {
     "type": {
@@ -34381,7 +34461,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14980
+    "pos": 15004
   },
   {
     "type": {
@@ -34389,7 +34469,7 @@
       "regex": {}
     },
     "text": "\\a",
-    "pos": 14981
+    "pos": 15005
   },
   {
     "type": {
@@ -34397,7 +34477,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 14983
+    "pos": 15007
   },
   {
     "type": {
@@ -34405,127 +34485,7 @@
       "regex": {}
     },
     "text": "number",
-    "pos": 14984
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14990
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "is",
-    "pos": 14991
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14993
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "less",
-    "pos": 14994
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 14998
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "than",
-    "pos": 14999
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15003
-  },
-  {
-    "type": {
-      "name": "c",
-      "regex": {}
-    },
-    "text": "\\c",
-    "pos": 15004
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15006
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "1",
-    "pos": 15007
-  },
-  {
-    "type": {
-      "name": "punctuationMarks",
-      "regex": {}
-    },
-    "text": ",",
     "pos": 15008
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15009
-  },
-  {
-    "type": {
-      "name": "c",
-      "regex": {}
-    },
-    "text": "\\c",
-    "pos": 15010
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15012
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "1",
-    "pos": 15013
   },
   {
     "type": {
@@ -34540,7 +34500,7 @@
       "name": "word",
       "regex": {}
     },
-    "text": "will",
+    "text": "is",
     "pos": 15015
   },
   {
@@ -34549,15 +34509,15 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15019
+    "pos": 15017
   },
   {
     "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "be",
-    "pos": 15020
+    "text": "less",
+    "pos": 15018
   },
   {
     "type": {
@@ -34572,16 +34532,8 @@
       "name": "word",
       "regex": {}
     },
-    "text": "set",
+    "text": "than",
     "pos": 15023
-  },
-  {
-    "type": {
-      "name": "punctuationMarks",
-      "regex": {}
-    },
-    "text": ".",
-    "pos": 15026
   },
   {
     "type": {
@@ -34593,10 +34545,10 @@
   },
   {
     "type": {
-      "name": "word",
+      "name": "c",
       "regex": {}
     },
-    "text": "If",
+    "text": "\\c",
     "pos": 15028
   },
   {
@@ -34612,40 +34564,64 @@
       "name": "word",
       "regex": {}
     },
-    "text": "the",
+    "text": "1",
     "pos": 15031
   },
   {
     "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ",",
+    "pos": 15032
+  },
+  {
+    "type": {
       "name": "space",
       "regex": {}
     },
     "text": " ",
+    "pos": 15033
+  },
+  {
+    "type": {
+      "name": "c",
+      "regex": {}
+    },
+    "text": "\\c",
     "pos": 15034
   },
   {
     "type": {
-      "name": "a",
-      "regex": {}
-    },
-    "text": "\\a",
-    "pos": 15035
-  },
-  {
-    "type": {
       "name": "space",
       "regex": {}
     },
     "text": " ",
+    "pos": 15036
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "1",
     "pos": 15037
   },
   {
     "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15038
+  },
+  {
+    "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "number",
-    "pos": 15038
+    "text": "will",
+    "pos": 15039
   },
   {
     "type": {
@@ -34653,30 +34629,54 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15044
+    "pos": 15043
   },
   {
     "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "is",
-    "pos": 15045
+    "text": "be",
+    "pos": 15044
   },
   {
     "type": {
       "name": "space",
       "regex": {}
     },
-    "text": "\n    ",
-    "pos": 15047
+    "text": " ",
+    "pos": 15046
   },
   {
     "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "greater",
+    "text": "set",
+    "pos": 15047
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 15050
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15051
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "If",
     "pos": 15052
   },
   {
@@ -34685,7 +34685,87 @@
       "regex": {}
     },
     "text": " ",
+    "pos": 15054
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 15055
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15058
+  },
+  {
+    "type": {
+      "name": "a",
+      "regex": {}
+    },
+    "text": "\\a",
     "pos": 15059
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15061
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "number",
+    "pos": 15062
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15068
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "is",
+    "pos": 15069
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n    ",
+    "pos": 15071
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "greater",
+    "pos": 15076
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15083
   },
   {
     "type": {
@@ -34693,7 +34773,7 @@
       "regex": {}
     },
     "text": "than",
-    "pos": 15060
+    "pos": 15084
   },
   {
     "type": {
@@ -34701,7 +34781,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15064
+    "pos": 15088
   },
   {
     "type": {
@@ -34709,118 +34789,6 @@
       "regex": {}
     },
     "text": "\\c",
-    "pos": 15065
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15067
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "12",
-    "pos": 15068
-  },
-  {
-    "type": {
-      "name": "punctuationMarks",
-      "regex": {}
-    },
-    "text": ",",
-    "pos": 15070
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15071
-  },
-  {
-    "type": {
-      "name": "c",
-      "regex": {}
-    },
-    "text": "\\c",
-    "pos": 15072
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15074
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "12",
-    "pos": 15075
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15077
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "will",
-    "pos": 15078
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15082
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "be",
-    "pos": 15083
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15085
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "set",
-    "pos": 15086
-  },
-  {
-    "type": {
-      "name": "punctuationMarks",
-      "regex": {}
-    },
-    "text": ".",
     "pos": 15089
   },
   {
@@ -34828,15 +34796,39 @@
       "name": "space",
       "regex": {}
     },
-    "text": "\n\n    ",
-    "pos": 15090
+    "text": " ",
+    "pos": 15091
   },
   {
     "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "The",
+    "text": "12",
+    "pos": 15092
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ",",
+    "pos": 15094
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15095
+  },
+  {
+    "type": {
+      "name": "c",
+      "regex": {}
+    },
+    "text": "\\c",
     "pos": 15096
   },
   {
@@ -34845,7 +34837,95 @@
       "regex": {}
     },
     "text": " ",
+    "pos": 15098
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "12",
     "pos": 15099
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15101
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "will",
+    "pos": 15102
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15106
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "be",
+    "pos": 15107
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15109
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "set",
+    "pos": 15110
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 15113
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 15114
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "The",
+    "pos": 15120
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15123
   },
   {
     "type": {
@@ -34853,7 +34933,7 @@
       "regex": {}
     },
     "text": "optional",
-    "pos": 15100
+    "pos": 15124
   },
   {
     "type": {
@@ -34861,7 +34941,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15108
+    "pos": 15132
   },
   {
     "type": {
@@ -34869,39 +34949,7 @@
       "regex": {}
     },
     "text": "\\a",
-    "pos": 15109
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15111
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "operationType",
-    "pos": 15112
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15125
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "parameter",
-    "pos": 15126
+    "pos": 15133
   },
   {
     "type": {
@@ -34916,56 +34964,8 @@
       "name": "word",
       "regex": {}
     },
-    "text": "may",
+    "text": "operationType",
     "pos": 15136
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15139
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "be",
-    "pos": 15140
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15142
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "one",
-    "pos": 15143
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15146
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "of",
-    "pos": 15147
   },
   {
     "type": {
@@ -34980,7 +34980,7 @@
       "name": "word",
       "regex": {}
     },
-    "text": "the",
+    "text": "parameter",
     "pos": 15150
   },
   {
@@ -34989,7 +34989,87 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15153
+    "pos": 15159
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "may",
+    "pos": 15160
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15163
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "be",
+    "pos": 15164
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15166
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "one",
+    "pos": 15167
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15170
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "of",
+    "pos": 15171
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15173
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 15174
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15177
   },
   {
     "type": {
@@ -34997,7 +35077,7 @@
       "regex": {}
     },
     "text": "following",
-    "pos": 15154
+    "pos": 15178
   },
   {
     "type": {
@@ -35005,7 +35085,7 @@
       "regex": {}
     },
     "text": ":",
-    "pos": 15163
+    "pos": 15187
   },
   {
     "type": {
@@ -35013,7 +35093,7 @@
       "regex": {}
     },
     "text": "\n\n    ",
-    "pos": 15164
+    "pos": 15188
   },
   {
     "type": {
@@ -35021,7 +35101,7 @@
       "regex": {}
     },
     "text": "\\value",
-    "pos": 15170
+    "pos": 15194
   },
   {
     "type": {
@@ -35029,7 +35109,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15176
+    "pos": 15200
   },
   {
     "type": {
@@ -35037,7 +35117,7 @@
       "regex": {}
     },
     "text": "SplitView.Animated",
-    "pos": 15177
+    "pos": 15201
   },
   {
     "type": {
@@ -35045,7 +35125,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15195
+    "pos": 15219
   },
   {
     "type": {
@@ -35053,7 +35133,7 @@
       "regex": {}
     },
     "text": "An",
-    "pos": 15196
+    "pos": 15220
   },
   {
     "type": {
@@ -35061,7 +35141,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15198
+    "pos": 15222
   },
   {
     "type": {
@@ -35069,7 +35149,7 @@
       "regex": {}
     },
     "text": "operation",
-    "pos": 15199
+    "pos": 15223
   },
   {
     "type": {
@@ -35077,7 +35157,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15208
+    "pos": 15232
   },
   {
     "type": {
@@ -35085,7 +35165,7 @@
       "regex": {}
     },
     "text": "with",
-    "pos": 15209
+    "pos": 15233
   },
   {
     "type": {
@@ -35093,7 +35173,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15213
+    "pos": 15237
   },
   {
     "type": {
@@ -35101,7 +35181,7 @@
       "regex": {}
     },
     "text": "default",
-    "pos": 15214
+    "pos": 15238
   },
   {
     "type": {
@@ -35109,7 +35189,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15221
+    "pos": 15245
   },
   {
     "type": {
@@ -35117,7 +35197,7 @@
       "regex": {}
     },
     "text": "transitions",
-    "pos": 15222
+    "pos": 15246
   },
   {
     "type": {
@@ -35125,7 +35205,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15233
+    "pos": 15257
   },
   {
     "type": {
@@ -35133,7 +35213,7 @@
       "regex": {}
     },
     "text": "(",
-    "pos": 15234
+    "pos": 15258
   },
   {
     "type": {
@@ -35141,7 +35221,7 @@
       "regex": {}
     },
     "text": "default",
-    "pos": 15235
+    "pos": 15259
   },
   {
     "type": {
@@ -35149,7 +35229,7 @@
       "regex": {}
     },
     "text": ")",
-    "pos": 15242
+    "pos": 15266
   },
   {
     "type": {
@@ -35157,7 +35237,7 @@
       "regex": {}
     },
     "text": ".",
-    "pos": 15243
+    "pos": 15267
   },
   {
     "type": {
@@ -35165,7 +35245,7 @@
       "regex": {}
     },
     "text": "\n    ",
-    "pos": 15244
+    "pos": 15268
   },
   {
     "type": {
@@ -35173,7 +35253,7 @@
       "regex": {}
     },
     "text": "\\value",
-    "pos": 15249
+    "pos": 15273
   },
   {
     "type": {
@@ -35181,7 +35261,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15255
+    "pos": 15279
   },
   {
     "type": {
@@ -35189,7 +35269,7 @@
       "regex": {}
     },
     "text": "SplitView.Immediate",
-    "pos": 15256
+    "pos": 15280
   },
   {
     "type": {
@@ -35197,7 +35277,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15275
+    "pos": 15299
   },
   {
     "type": {
@@ -35205,7 +35285,7 @@
       "regex": {}
     },
     "text": "An",
-    "pos": 15276
+    "pos": 15300
   },
   {
     "type": {
@@ -35213,7 +35293,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15278
+    "pos": 15302
   },
   {
     "type": {
@@ -35221,7 +35301,7 @@
       "regex": {}
     },
     "text": "immediate",
-    "pos": 15279
+    "pos": 15303
   },
   {
     "type": {
@@ -35229,7 +35309,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15288
+    "pos": 15312
   },
   {
     "type": {
@@ -35237,7 +35317,7 @@
       "regex": {}
     },
     "text": "operation",
-    "pos": 15289
+    "pos": 15313
   },
   {
     "type": {
@@ -35245,7 +35325,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15298
+    "pos": 15322
   },
   {
     "type": {
@@ -35253,47 +35333,7 @@
       "regex": {}
     },
     "text": "without",
-    "pos": 15299
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15306
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "transitions",
-    "pos": 15307
-  },
-  {
-    "type": {
-      "name": "punctuationMarks",
-      "regex": {}
-    },
-    "text": ".",
-    "pos": 15318
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": "\n\n    ",
-    "pos": 15319
-  },
-  {
-    "type": {
-      "name": "note",
-      "regex": {}
-    },
-    "text": "\\note",
-    "pos": 15325
+    "pos": 15323
   },
   {
     "type": {
@@ -35308,8 +35348,32 @@
       "name": "word",
       "regex": {}
     },
-    "text": "If",
+    "text": "transitions",
     "pos": 15331
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 15342
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n    ",
+    "pos": 15343
+  },
+  {
+    "type": {
+      "name": "note",
+      "regex": {}
+    },
+    "text": "\\note",
+    "pos": 15349
   },
   {
     "type": {
@@ -35317,7 +35381,23 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15333
+    "pos": 15354
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "If",
+    "pos": 15355
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15357
   },
   {
     "type": {
@@ -35325,39 +35405,7 @@
       "regex": {}
     },
     "text": "\\l",
-    "pos": 15334
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15336
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "minActiveItems",
-    "pos": 15337
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15351
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "property",
-    "pos": 15352
+    "pos": 15358
   },
   {
     "type": {
@@ -35372,7 +35420,7 @@
       "name": "word",
       "regex": {}
     },
-    "text": "is",
+    "text": "minActiveItems",
     "pos": 15361
   },
   {
@@ -35381,71 +35429,31 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15363
+    "pos": 15375
   },
   {
     "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "greater",
-    "pos": 15364
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15371
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "than",
-    "pos": 15372
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
+    "text": "property",
     "pos": 15376
   },
   {
     "type": {
-      "name": "a",
-      "regex": {}
-    },
-    "text": "\\a",
-    "pos": 15377
-  },
-  {
-    "type": {
       "name": "space",
       "regex": {}
     },
     "text": " ",
-    "pos": 15379
+    "pos": 15384
   },
   {
     "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "number",
-    "pos": 15380
-  },
-  {
-    "type": {
-      "name": "punctuationMarks",
-      "regex": {}
-    },
-    "text": ",",
-    "pos": 15386
+    "text": "is",
+    "pos": 15385
   },
   {
     "type": {
@@ -35460,24 +35468,8 @@
       "name": "word",
       "regex": {}
     },
-    "text": "it",
+    "text": "greater",
     "pos": 15388
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15390
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "will",
-    "pos": 15391
   },
   {
     "type": {
@@ -35492,7 +35484,7 @@
       "name": "word",
       "regex": {}
     },
-    "text": "be",
+    "text": "than",
     "pos": 15396
   },
   {
@@ -35501,55 +35493,7 @@
       "regex": {}
     },
     "text": " ",
-    "pos": 15398
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "set",
-    "pos": 15399
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15402
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "to",
-    "pos": 15403
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15405
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "the",
-    "pos": 15406
-  },
-  {
-    "type": {
-      "name": "space",
-      "regex": {}
-    },
-    "text": " ",
-    "pos": 15409
+    "pos": 15400
   },
   {
     "type": {
@@ -35557,6 +35501,30 @@
       "regex": {}
     },
     "text": "\\a",
+    "pos": 15401
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15403
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "number",
+    "pos": 15404
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ",",
     "pos": 15410
   },
   {
@@ -35565,7 +35533,119 @@
       "regex": {}
     },
     "text": " ",
+    "pos": 15411
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "it",
     "pos": 15412
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15414
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "will",
+    "pos": 15415
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15419
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "be",
+    "pos": 15420
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15422
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "set",
+    "pos": 15423
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15426
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "to",
+    "pos": 15427
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15429
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 15430
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15433
+  },
+  {
+    "type": {
+      "name": "a",
+      "regex": {}
+    },
+    "text": "\\a",
+    "pos": 15434
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 15436
   },
   {
     "type": {
@@ -35573,7 +35653,7 @@
       "regex": {}
     },
     "text": "number",
-    "pos": 15413
+    "pos": 15437
   },
   {
     "type": {
@@ -35581,7 +35661,7 @@
       "regex": {}
     },
     "text": ".",
-    "pos": 15419
+    "pos": 15443
   },
   {
     "type": {
@@ -35589,7 +35669,7 @@
       "regex": {}
     },
     "text": "\n",
-    "pos": 15420
+    "pos": 15444
   },
   {
     "type": {
@@ -35597,6 +35677,6 @@
       "regex": {}
     },
     "text": "*/",
-    "pos": 15421
+    "pos": 15445
   }
 ]

@@ -151,82 +151,51 @@
                       "type": "space",
                       "value": "\n",
                       "children": []
+                    },
+                    {
+                      "type": "list",
+                      "value": "\\list",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": "\n    ",
+                      "children": []
+                    },
+                    {
+                      "type": "li",
+                      "value": "\\li",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "l",
+                      "value": null,
+                      "children": [
+                        {
+                          "type": "target",
+                          "value": "Aurora Controls Reference",
+                          "children": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "l",
+                      "value": "\\l",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": "\n\n",
+                      "children": []
                     }
                   ]
                 }
               ]
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
-            {
-              "type": "word",
-              "value": "st",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n    ",
-              "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
-            {
-              "type": "l",
-              "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Aurora",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Controls",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Reference",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n",
-              "children": []
             }
           ]
         },

@@ -1,5 +1,5 @@
 # QML-тип AppBar
-Styled container for organizing navigation in applications. [Подробнее...](#details)
+Styled container for organizing navigation in applications. [details](#Подробнее...)
 
 ## Свойства { #properties }
 * [content](#content-prop) : list<Item> 
@@ -22,10 +22,10 @@ Styled container for organizing navigation in applications. [Подробнее.
 * [headerClicked()](#headerClicked-method)
 
 ## Подробное описание { #details }
-AppBar is a styled component for organizing navigation in applications. AppBar consists of the [Header block](#header-block)
-the controls block and the [Context Hint](#context-hint) The header block is optional, to see more: [Header block](#header-block)
+AppBar is a styled component for organizing navigation in applications. AppBar consists of the [header-block](#Header block)
+the controls block and the [context-hint](#Context Hint) The header block is optional, to see more: [header-block](#Header block)
 The controls block is used to layout AppBar controls (AppBarButton, AppBarSpacer, AppBarSearchField) which can be
-added into it. Note that adding other types of controls results in undefined behavior. The [Context Hint](#context-hint)is used
+added into it. Note that adding other types of controls results in undefined behavior. The [context-hint](#Context Hint) used
 to display hint when the corresponding controls are focused by Pulley gesture.
 
 !["AppBar scheme"](/files/aurora_controls_appbar_scheme.png)
@@ -35,7 +35,7 @@ to display hint when the corresponding controls are focused by Pulley gesture.
 Some description can be specified for the AppBar element, which will be displayed when the element is focused by
 Pulley gesture. To do this, set the property `context` of the element with the desired description.
 
-The example below demonstrates AppBar containing AppBarButton with a [Context Hint](#context-hint)
+The example below demonstrates AppBar containing AppBarButton with a [context-hint](#Context Hint)
 
 ```qml
 
@@ -62,15 +62,15 @@ the AppBar.
 
 Controls positioning in the AppBar is achieved by using a combination of AppBarSpacer and others interactive controls.
 The whole available space inside the AppBar is divided equally between all AppBarSpacer instances. All AppBarSpacers
-dynamically change their width, to fill the available space execept AppBarSpacers with defined AppBarSpacer.
+dynamically change their width, to fill the available space execept AppBarSpacers with defined AppBarSpacer::fixedWidth.
 
 !["AppBar spacers examlple"](/files/aurora_controls_appbar_spacers.png)
 
 ## Header block { #header-block }
 
-The header block consists of the AppBar, the title and the subtitle. For example, the header block can be
+The header block consists of the AppBar::iconContainer, the title and the subtitle. For example, the header block can be
 useful for showing title of a page or showing a contact with an avatar. The header block could be clickable and width of
-the block could be limited by [AppBar::maximumHeaderWidth](#maximumHeaderWidth-prop) and [AppBar::minimumHeaderWidth](#minimumHeaderWidth-prop).
+the block could be limited by AppBar::maximumHeaderWidth and AppBar::minimumHeaderWidth.
 
 The example below demonstrates AppBar containing icon, icon background and header text:
 
@@ -108,28 +108,28 @@ iconContainer.backgroundColor : color
 The iconContainer group has several properties to configure special container before header text.
 Size of the container is Theme.iconSizeMedium.
 
-[AppBar::iconContainer.backgroundColor](#iconContainer.backgroundColor-prop) holds background color of iconContainer block. The default value is "transparent".
+AppBar::iconContainer.backgroundColor holds background color of iconContainer block. The default value is "transparent".
 
-[AppBar::iconContainer.radius](#iconContainer.radius-prop) holds radius of the container background. The default value is Theme.iconSizeMedium / 2.
+AppBar::iconContainer.radius holds radius of the container background. The default value is Theme.iconSizeMedium / 2.
 
-[AppBar::iconContainer.imageItem](#iconContainer.imageItem-prop) readonly property holds image item centered on the container.
+AppBar::iconContainer.imageItem readonly property holds image item centered on the container.
 
-[AppBar::iconContainer.textItem](#iconContainer.textItem-prop) readonly property holds text item with predefined style centered on the container.
+AppBar::iconContainer.textItem readonly property holds text item with predefined style centered on the container.
 
 
 ```qml { #maximumHeaderWidth-prop }
 maximumHeaderWidth : real
 ```
-This property holds maximum width of the [Header block](#header-block) The content  of the  [Header block](#header-block)exceeded the
+This property holds maximum width of the [header-block](#Header block) The content  of the  [header-block](#Header block) the
 limit  will be clipped.
 
 **См.также** [AppBar::minimumHeaderWidth](#minimumHeaderWidth-prop)
 ```qml { #minimumHeaderWidth-prop }
 minimumHeaderWidth : real
 ```
-This property holds minimum width of the [Header block](#header-block) If this property more than zero and the [Header block](#header-block)has visible content, the block will not be narrower than this value.
+This property holds minimum width of the [header-block](#Header block) If this property more than zero and the [header-block](#Header block) visible content, the block will not be narrower than this value.
 
-**Примечание.** If [AppBar::headerClickable](#headerClickable-prop) is true then [AppBar::minimumHeaderWidth](#minimumHeaderWidth-prop) could not be less than Theme.iconSizeMedium.
+**Примечание.** If AppBar::headerClickable is true then AppBar::minimumHeaderWidth could not be less than Theme.iconSizeMedium.
 
 **См.также** [AppBar::maximumHeaderWidth](#maximumHeaderWidth-prop)
 ```qml { #background-prop }
@@ -144,7 +144,7 @@ The default value is `false`.
 monochrome : bool
 ```
 This property holds whether the AppBar background color is monochrome. If this property is `true` the AppBar background color becomes monochrome and colored otherwise.
-**Примечание.** This property only takes effect if [AppBar::background](#background-prop) is true.
+**Примечание.** This property only takes effect if AppBar::background is true.
 The default value is `false`.
 
 **См.также** [AppBar::background](#background-prop)
@@ -178,6 +178,6 @@ header and subheader text become Theme.primary. Default value is `false`.
 headerClicked()
 ```
 This signal emitted when header block has been clicked. This signal is emitted only when
-[AppBar::headerClickable](#headerClickable-prop) is true.
+AppBar::headerClickable is true.
 
 **См.также** [AppBar::headerClickable](#headerClickable-prop)

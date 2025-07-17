@@ -3316,16 +3316,8 @@
       "name": "list",
       "regex": {}
     },
-    "text": "\\li",
+    "text": "\\list",
     "pos": 1404
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "st",
-    "pos": 1407
   },
   {
     "type": {
@@ -3337,7 +3329,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -4049,7 +4041,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -4420,16 +4412,8 @@
       "name": "list",
       "regex": {}
     },
-    "text": "\\li",
+    "text": "\\list",
     "pos": 1827
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "st",
-    "pos": 1830
   },
   {
     "type": {
@@ -4441,7 +4425,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -4761,7 +4745,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -5153,7 +5137,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -6321,7 +6305,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -6652,16 +6636,8 @@
       "name": "list",
       "regex": {}
     },
-    "text": "\\li",
+    "text": "\\list",
     "pos": 2749
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "st",
-    "pos": 2752
   },
   {
     "type": {
@@ -6673,7 +6649,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -7057,7 +7033,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -7929,7 +7905,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -9124,16 +9100,8 @@
       "name": "list",
       "regex": {}
     },
-    "text": "\\li",
+    "text": "\\list",
     "pos": 3772
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "st",
-    "pos": 3775
   },
   {
     "type": {
@@ -9145,7 +9113,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -9593,7 +9561,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -10209,7 +10177,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -11273,7 +11241,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -11844,16 +11812,8 @@
       "name": "list",
       "regex": {}
     },
-    "text": "\\li",
+    "text": "\\list",
     "pos": 4991
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "st",
-    "pos": 4994
   },
   {
     "type": {
@@ -11865,7 +11825,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -12185,7 +12145,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -13660,16 +13620,8 @@
       "name": "list",
       "regex": {}
     },
-    "text": "\\li",
+    "text": "\\list",
     "pos": 5746
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "st",
-    "pos": 5749
   },
   {
     "type": {
@@ -13681,7 +13633,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -14265,7 +14217,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -14977,7 +14929,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -15316,16 +15268,8 @@
       "name": "list",
       "regex": {}
     },
-    "text": "\\li",
+    "text": "\\list",
     "pos": 6438
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "st",
-    "pos": 6441
   },
   {
     "type": {
@@ -15337,7 +15281,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -15737,7 +15681,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -16001,7 +15945,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -16265,7 +16209,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -16529,7 +16473,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -16809,7 +16753,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -26492,16 +26436,8 @@
       "name": "list",
       "regex": {}
     },
-    "text": "\\li",
+    "text": "\\list",
     "pos": 11717
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "st",
-    "pos": 11720
   },
   {
     "type": {
@@ -26513,7 +26449,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -26873,7 +26809,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -27249,7 +27185,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",
@@ -27609,7 +27545,7 @@
   },
   {
     "type": {
-      "name": "list",
+      "name": "li",
       "regex": {}
     },
     "text": "\\li",

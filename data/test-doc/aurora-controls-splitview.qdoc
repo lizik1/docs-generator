@@ -376,6 +376,7 @@
     The optional \a operationType parameter may be one of the following:
 
     \value SplitView.Animated An operation with default transitions (default).
+    
     \value SplitView.Immediate An immediate operation without transitions.
     \sa firstActiveItem
     \sa {Single- and Multi-Item Modes}
@@ -383,7 +384,7 @@
 
 /*!
     \qmlmethod void SplitView::setMinActiveItems(int number, int operationType)
-    Sets \l minActiveItems property. If the \a number is less than \c 1, \c 1 will be set. If the \a number is
+    Sets \l { App::minActiveItemsg } { desc } property. If the \a number is less than \c 1, \c 1 will be set. If the \a number is
     greater than \c 12, \c 12 will be set.
 
     The optional \a operationType parameter may be one of the following:

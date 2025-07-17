@@ -1,5 +1,5 @@
 # QML-тип AppBarSpacer
-Fills space [Подробнее...](#details)
+Fills space [details](#Подробнее...)
 
 ## Свойства { #properties }
 * [fixedWidth](#fixedWidth-prop) : real
@@ -8,7 +8,7 @@ Fills space [Подробнее...](#details)
 This element is used to control the layout of components in the AppBar. When added to the AppBar,
 it takes up the entire available width pushing the components to the sides. If the AppBar has more
 than one spacer, all available space will be divided equally between them. However width of component
-will be fixed to [AppBarSpacer::fixedWidth](#fixedWidth-prop) when it is not equal to zero.
+will be fixed to AppBarSpacer::fixedWidth when it is not equal to zero.
 
 ```qml
 

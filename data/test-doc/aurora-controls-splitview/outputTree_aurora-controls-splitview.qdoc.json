@@ -2792,22 +2792,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "firstActiveItem",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "firstActiveItem",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -2822,22 +2818,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "lastActiveItem",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "lastActiveItem",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -3262,22 +3254,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "firstActiveItem",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "firstActiveItem",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -3292,22 +3280,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "lastActiveItem",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "lastActiveItem",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -3437,22 +3421,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "firstActiveItem",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "firstActiveItem",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -3467,22 +3447,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "lastActiveItem",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "lastActiveItem",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -3682,22 +3658,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "maxActiveItems",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "maxActiveItems",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -3842,17 +3814,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "3",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -3872,17 +3839,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "2",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -3912,22 +3874,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "scrollFirstActiveItemBack",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "scrollFirstActiveItemBack",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -4087,17 +4045,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "1",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -4212,22 +4165,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "scrollFirstActiveItemForward",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "scrollFirstActiveItemForward",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -4262,23 +4211,24 @@
           "value": null,
           "children": [
             {
-              "type": "l",
-              "value": "\\l",
-              "children": []
-            },
-            {
               "type": "space",
               "value": " ",
               "children": []
             },
             {
-              "type": "word",
-              "value": "scrollFirstActiveItemForward",
-              "children": []
+              "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "scrollFirstActiveItemForward",
+                  "children": []
+                }
+              ]
             },
             {
-              "type": "lb",
-              "value": "(",
+              "type": "l",
+              "value": "\\l",
               "children": []
             },
             {
@@ -4303,22 +4253,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "scrollFirstActiveItemBack",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "scrollFirstActiveItemBack",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -4413,22 +4359,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "maxActiveItems",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "maxActiveItems",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -4458,22 +4400,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "setMaxActiveItems",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "setMaxActiveItems",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -4599,22 +4537,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "push",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "push",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -4639,22 +4573,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "pop",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "pop",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -4849,22 +4779,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "push",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "push",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -5434,22 +5360,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "pop",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "pop",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
               "children": []
             },
             {
@@ -6360,22 +6282,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "minActiveItems",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "minActiveItems",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -7043,29 +6961,27 @@
               "type": "space",
               "value": "\n\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
             {
-              "type": "word",
-              "value": "st",
+              "type": "list",
+              "value": "\\list",
               "children": []
             },
             {
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "If",
@@ -7230,13 +7146,17 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "If",
@@ -7311,29 +7231,27 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
             {
-              "type": "word",
-              "value": "st",
+              "type": "list",
+              "value": "\\list",
               "children": []
             },
             {
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "For",
@@ -7473,13 +7391,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "If",
@@ -7764,13 +7686,17 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "li",
+              "value": "\\li",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "The",
@@ -8090,13 +8016,27 @@
               "type": "space",
               "value": "\n        ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "endList",
+              "value": "\\endlist",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "endList",
+              "value": "\\endlist",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n    ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "The",
@@ -8380,58 +8320,19 @@
             },
             {
               "type": "l",
-              "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Component",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Components",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n    ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "trough",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Component",
+                  "children": []
+                },
+                {
+                  "type": "desc",
+                  "value": "Components",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "l",
@@ -8444,13 +8345,19 @@
               "children": []
             },
             {
-              "type": "word",
-              "value": "splitter",
-              "children": []
+              "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "splitter",
+                  "children": []
+                }
+              ]
             },
             {
-              "type": "space",
-              "value": " ",
+              "type": "l",
+              "value": "\\l",
               "children": []
             },
             {
@@ -9887,52 +9794,23 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Component",
+                  "children": []
+                },
+                {
+                  "type": "desc",
+                  "value": "Components",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Component",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Components",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "or",
               "children": []
             },
             {
@@ -9942,67 +9820,28 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "mode",
+                  "value": "QML",
+                  "children": []
+                },
+                {
+                  "type": "target",
+                  "value": "url",
+                  "children": []
+                },
+                {
+                  "type": "desc",
+                  "value": "URLs",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lsb",
-              "value": "[",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "QML",
-              "children": []
-            },
-            {
-              "type": "lsb",
-              "value": "]",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "url",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "URLs",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
               "children": []
             },
             {
@@ -10290,17 +10129,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "null",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -10702,17 +10536,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "null",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -10921,17 +10750,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "null",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -11333,47 +11157,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Interactive Navigation",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Interactive",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Navigation",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "for",
               "children": []
             },
             {
@@ -11438,17 +11233,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "2",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -11781,67 +11571,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Single- and Multi-Item Modes",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Single-",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "and",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Multi-Item",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Modes",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "for",
               "children": []
             },
             {
@@ -11906,17 +11647,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "2",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -12089,17 +11825,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "null",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -12214,47 +11945,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Item Pinning",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Item",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Pinning",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "for",
               "children": []
             },
             {
@@ -12443,37 +12145,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Splitter",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Splitter",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "for",
               "children": []
             },
             {
@@ -12716,17 +12399,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "0",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -12906,57 +12584,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Dimensions and Positioning",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Dimensions",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "and",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Positioning",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "for",
               "children": []
             },
             {
@@ -13199,17 +12838,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "-1",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -13466,17 +13100,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "false",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -13581,47 +13210,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Item Pinning",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Item",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Pinning",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "for",
               "children": []
             },
             {
@@ -13854,17 +13454,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "null",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -14036,22 +13631,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "columnSpan",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "columnSpan",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -14078,13 +13669,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "columnSpan",
@@ -14127,17 +13722,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "1",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -14152,17 +13742,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "1",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -14214,13 +13799,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "columnSpan",
@@ -14263,17 +13852,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "12",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -14288,17 +13872,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "12",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -14353,57 +13932,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Dimensions and Positioning",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Dimensions",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "and",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Positioning",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "for",
               "children": []
             },
             {
@@ -14574,13 +14114,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "operationType",
@@ -14961,13 +14505,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "index",
@@ -15025,17 +14573,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "null",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -15324,17 +14867,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "null",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -15436,13 +14974,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "item",
@@ -15567,13 +15109,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "item",
@@ -15748,13 +15294,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "operationType",
@@ -16019,12 +15569,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
+              "value": "ode",
               "children": []
             },
             {
-              "type": "word",
-              "value": "ode",
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -16110,6 +15660,16 @@
             {
               "type": "rb",
               "value": ")",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n    ",
+              "children": []
+            },
+            {
+              "type": "endCode",
+              "value": "\\endcode",
               "children": []
             },
             {
@@ -16244,13 +15804,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "item",
@@ -16378,28 +15942,14 @@
             },
             {
               "type": "l",
-              "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Item",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ",",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Item",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "l",
@@ -16412,13 +15962,19 @@
               "children": []
             },
             {
-              "type": "word",
-              "value": "Component",
-              "children": []
+              "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Component",
+                  "children": []
+                }
+              ]
             },
             {
-              "type": "punctuationMarks",
-              "value": ",",
+              "type": "l",
+              "value": "\\l",
               "children": []
             },
             {
@@ -16448,42 +16004,23 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "mode",
+                  "value": "QML",
+                  "children": []
+                },
+                {
+                  "type": "target",
+                  "value": "url",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lsb",
-              "value": "[",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "QML",
-              "children": []
-            },
-            {
-              "type": "lsb",
-              "value": "]",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "url",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
               "children": []
             },
             {
@@ -16528,17 +16065,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "null",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -16618,12 +16150,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
+              "value": "ode",
               "children": []
             },
             {
-              "type": "word",
-              "value": "ode",
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -17005,13 +16537,17 @@
               "type": "space",
               "value": "\n    ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "endCode",
+              "value": "\\endcode",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": "\n\n    ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "The",
@@ -17031,13 +16567,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "properties",
@@ -17192,13 +16732,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "columnSpan",
@@ -17386,17 +16930,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "4",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -17421,57 +16960,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "Dimensions and Positioning",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lcb",
-              "value": "{",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Dimensions",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "and",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Positioning",
-              "children": []
-            },
-            {
-              "type": "rcb",
-              "value": "}",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "for",
               "children": []
             },
             {
@@ -17523,13 +17023,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "operationType",
@@ -17783,6 +17287,11 @@
           "type": "Note",
           "value": null,
           "children": [
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "Pushing",
@@ -18011,13 +17520,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "number",
@@ -18050,22 +17563,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "firstActiveItem",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "firstActiveItem",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -18280,22 +17789,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "firstActiveItem",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "firstActiveItem",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -18422,13 +17927,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "operationType",
@@ -18682,6 +18191,11 @@
           "type": "Note",
           "value": null,
           "children": [
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "The",
@@ -19006,13 +18520,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "number",
@@ -19045,22 +18563,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "firstActiveItem",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "firstActiveItem",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -19275,22 +18789,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "firstActiveItem",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "firstActiveItem",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -19417,13 +18927,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "operationType",
@@ -19597,7 +19111,7 @@
             },
             {
               "type": "space",
-              "value": "\n    ",
+              "value": "\n    \n    ",
               "children": []
             }
           ]
@@ -19833,27 +19347,23 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": " App::minActiveItemsg ",
+                  "children": []
+                },
+                {
+                  "type": "desc",
+                  "value": " desc ",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "minActiveItems",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "property",
               "children": []
             },
             {
@@ -19885,13 +19395,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "number",
@@ -19934,17 +19448,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "1",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -19959,17 +19468,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "1",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -20031,13 +19535,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "number",
@@ -20080,17 +19588,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "12",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -20105,17 +19608,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "12",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -20177,13 +19675,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "operationType",
@@ -20438,6 +19940,11 @@
           "value": null,
           "children": [
             {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
               "type": "word",
               "value": "If",
               "children": []
@@ -20449,22 +19956,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "maxActiveItems",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "maxActiveItems",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -20506,13 +20009,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "number",
@@ -20587,13 +20094,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "number",
@@ -20675,22 +20186,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "maxActiveItems",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "maxActiveItems",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -20727,13 +20234,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "number",
@@ -20776,17 +20287,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "1",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -20801,17 +20307,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "1",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -20873,13 +20374,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "number",
@@ -20922,17 +20427,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "12",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -20947,17 +20447,12 @@
             },
             {
               "type": "c",
-              "value": "\\c",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
               "value": "12",
+              "children": []
+            },
+            {
+              "type": "c",
+              "value": "\\c",
               "children": []
             },
             {
@@ -21019,13 +20514,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "operationType",
@@ -21280,6 +20779,11 @@
           "value": null,
           "children": [
             {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
+            {
               "type": "word",
               "value": "If",
               "children": []
@@ -21291,22 +20795,18 @@
             },
             {
               "type": "l",
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "minActiveItems",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "type": "l",
               "value": "\\l",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "minActiveItems",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
               "children": []
             },
             {
@@ -21348,13 +20848,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "number",
@@ -21429,13 +20933,17 @@
               "type": "space",
               "value": " ",
               "children": []
-            }
-          ]
-        },
-        {
-          "type": "Description",
-          "value": null,
-          "children": [
+            },
+            {
+              "type": "a",
+              "value": "\\a",
+              "children": []
+            },
+            {
+              "type": "space",
+              "value": " ",
+              "children": []
+            },
             {
               "type": "word",
               "value": "number",

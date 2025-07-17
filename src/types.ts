@@ -31,7 +31,7 @@ export type SaType = {
  */
 export type LinksMapType = {
   [key: string]: {
-    name: string;
+    target: string;
     desc: string;
     scope?: string | null;
     type?: string | null;

@@ -1,5 +1,5 @@
 # QML-тип PopupMenuCheckableItem
-Элемент меню с переключателем. [Подробнее...](#details)
+Элемент меню с переключателем. [details](#Подробнее...)
 
 ## Свойства { #properties }
 * [text](#text-prop) : string 
@@ -12,64 +12,68 @@
 * [clicked()](#clicked-method)
 
 ## Подробное описание { #details }
-Состояние переключателя определяется свойством .
+Состояние переключателя определяется свойством [checked](#checked)
 
 Его можно использовать для набора переключаемых опций внутри меню.
 
-\qml
-import Sailfish.Silica 1.0
-import Aurora.Controls 1.0
+```qml
 
-Page {
-Rectangle {
-id: rectangle
+    import Sailfish.Silica 1.0
+    import Aurora.Controls 1.0
 
-anchors {
-bottom: button.top
-horizontalCenter: button.horizontalCenter
-bottomMargin: Theme.paddingMedium
-width: Theme.iconSizeLauncher
-height: Theme.iconSizeLauncher
+    Page {
+        Rectangle {
+            id: rectangle
 
-color: colorCheckable.checked ? "red" : "green"
-opacity: opacityCheckable.checked ? Theme.opacityLow : 1
-radius: radiusCheckable.checked ? Theme.paddingMedium : 0
-}
+            anchors {
+                bottom: button.top
+                horizontalCenter: button.horizontalCenter
+                bottomMargin: Theme.paddingMedium
+            }
 
-Button {
-id: button
+            width: Theme.iconSizeLauncher
+            height: Theme.iconSizeLauncher
 
-onClicked: popup.open()
+            color: colorCheckable.checked ? "red" : "green"
+            opacity: opacityCheckable.checked ? Theme.opacityLow : 1
+            radius: radiusCheckable.checked ? Theme.paddingMedium : 0
+        }
 
-anchors.centerIn: parent
-text: "Setup"
+        Button {
+            id: button
 
-PopupMenu {
-id: popup
+            onClicked: popup.open()
 
-headerText: "Choose Rectangle color"
+            anchors.centerIn: parent
+            text: "Setup"
 
-PopupMenuCheckableItem {
-id: colorCheckable
-text: "Red color"
-hint: "Use red color for Rectangle"
-}
+            PopupMenu {
+                id: popup
 
-PopupMenuCheckableItem {
-id: opacityCheckable
-text: "Low opacity"
-hint: "Use low opacity for Rectangle"
-}
+                headerText: "Choose Rectangle color"
 
-PopupMenuCheckableItem {
-id: radiusCheckable
-text: "Rounded"
-hint: "Use rounded corners for Rectangle"
-}
-}
-}
-}
-\endqml
+                PopupMenuCheckableItem {
+                    id: colorCheckable
+                    text: "Red color"
+                    hint: "Use red color for Rectangle"
+                }
+
+                PopupMenuCheckableItem {
+                    id: opacityCheckable
+                    text: "Low opacity"
+                    hint: "Use low opacity for Rectangle"
+                }
+
+                PopupMenuCheckableItem {
+                    id: radiusCheckable
+                    text: "Rounded"
+                    hint: "Use rounded corners for Rectangle"
+                }
+            }
+        }
+    }
+    
+```
 
 ## Описание свойств {#описание-свойств} 
 ```qml { #text-prop }
@@ -93,8 +97,8 @@ checked : bool
 ```
 Данное свойство отражает состояние переключателя.
 
-**Примечание.** При нажатии на элемент, сначала испускается сигнал (), а затем меняется
-состояние \l checked.
+**Примечание.** При нажатии на элемент, сначала испускается сигнал [clicked](#clicked)), а затем меняется
+состояние [checked](#checked)
 
 **См.также** [PopupMenuCheckableItem::clicked](#clicked-method)
 ```qml { #closeOnClick-prop }
