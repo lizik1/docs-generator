@@ -83,10 +83,8 @@ export default class Parser {
    */
   private isTokenAllowed(token: Token): boolean {
     return (
-      token.type.name === tokenNames.image ||
       token.type.name === tokenNames.qml ||
       token.type.name === tokenNames.a ||
-      token.type.name === tokenNames.b ||
       token.type.name === tokenNames.e ||
       token.type.name === tokenNames.list ||
       token.type.name === tokenNames.li ||
@@ -313,27 +311,91 @@ export default class Parser {
   }
 
   /**
+   * Метод для парсинга списка
+   */
+
+  private parseList(): Node {
+    const listNode = new Node(nodeNames.list);
+    const listNodeChildren = new Node(nodeNames.listChildren);
+    let listStack = [listNodeChildren];
+    let currentList = listNodeChildren;
+
+    const createAndPushList = (parentNode: Node) => {
+      const newListNode = new Node(nodeNames.list);
+      const newListChildren = new Node(nodeNames.listChildren);
+
+      newListNode.addChild(newListChildren);
+      parentNode.addChild(newListNode);
+      listStack.push(newListChildren);
+      currentList = newListChildren;
+
+      this.pos++;
+      while (this.pos < this.tokens.length) {
+        const nextToken = this.tokens[this.pos];
+        if (this.conditionTextStartsWithN(nextToken)) {
+          break;
+        } else if (nextToken.type.name === tokenNames.word) {
+          const numberingNode = new Node(nodeNames.numbering, nextToken.text);
+          listNode.addChild(numberingNode);
+          this.pos++;
+          break;
+        }
+        this.pos++;
+      }
+    };
+
+    while (this.pos < this.tokens.length) {
+      const token = this.tokens[this.pos];
+
+      if (token.type.name === tokenNames.list) {
+        createAndPushList(currentList);
+      } else if (token.type.name === tokenNames.endlist) {
+        listStack.pop();
+        currentList = listStack[listStack.length - 1] || listNodeChildren;
+        this.pos++;
+      } else if (token.type.name === tokenNames.li) {
+        let liText = "";
+        this.require(tokenTypesList.li);
+        const liNode = new Node(nodeNames.li);
+        currentList.addChild(liNode);
+
+        while (this.pos < this.tokens.length) {
+          const curToken = this.tokens[this.pos];
+
+          if (curToken.type.name === tokenNames.li || curToken.type.name === tokenNames.endlist) {
+            break;
+          }
+
+          if (curToken.type.name === tokenNames.list) {
+            createAndPushList(liNode);
+          } else {
+            liText += curToken.text;
+            this.pos++;
+          }
+        }
+        if (liText.trim() !== "") {
+          liNode.addChild(new Node(nodeNames.text, liText.trim()));
+        }
+      } else {
+        this.pos++;
+      }
+    }
+
+    listNode.addChild(listNodeChildren);
+    return listNode;
+  }
+
+  /**
+   * Условие, что токен начинается с \n
+   */
+  private conditionTextStartsWithN = (token: Token) => token.text.startsWith("\n");
+
+  /**
    * Метод для парсинга brief
    */
   private parseBrief(): Node {
     this.require(tokenTypesList.brief);
-    const briefNode = new Node(nodeNames.brief);
-    while (this.pos < this.tokens.length) {
-      const token = this.tokens[this.pos];
-      if (this.isTokenAllowed(token)) {
-        this.pos++;
-        briefNode.addChild(new Node(token.type.name, token.text));
-        continue;
-      } else if (
-        token.text.startsWith("\\") ||
-        token.type.name === tokenNames.blockEnd ||
-        token.text.startsWith("\n")
-      ) {
-        break;
-      }
-      briefNode.addChild(new Node(token.type.name, token.text));
-      this.pos++;
-    }
+    const briefNode = this.parseText(new Node(nodeNames.brief), this.conditionTextStartsWithN);
     return briefNode;
   }
 
@@ -360,8 +422,8 @@ export default class Parser {
     fullObjectNameNode.addChild(new Node(nodeNames.nameNode, objectName));
 
     linksMap[`${objectName.split(" ").join("-").toLowerCase()}`] = {
-      target: `${objectName}`,
-      desc: `${objectName.split(" ").join("-").toLowerCase()}`,
+      target: `${objectName.split(" ").join("-").toLowerCase()}`,
+      desc: `${objectName}`,
       scope: null,
       type: null,
       lb: null,
@@ -378,6 +440,9 @@ export default class Parser {
     return section2Node;
   }
 
+  /**
+   * Метод для парсинга методов
+   */
   private parseMethod(): { fullObjectNameNode: Node; group: string | null } {
     let group = null;
     const fullObjectNameNode = new Node(nodeNames.fullObjectName);
@@ -456,6 +521,9 @@ export default class Parser {
     return { fullObjectNameNode, group };
   }
 
+  /**
+   * Метод для парсинга аргументов метода
+   */
   private parseMethodArgs(): string | null {
     let args = "";
     while (this.pos < this.tokens.length) {
@@ -676,7 +744,7 @@ export default class Parser {
   /**
    * Метод для парсинга текста
    */
-  private parseText(node: Node): Node {
+  private parseText(node: Node, exitCondition?: (token: Token) => boolean): Node {
     while (this.pos < this.tokens.length) {
       const token = this.tokens[this.pos];
       if (token.type.name === tokenNames.l) {
@@ -685,15 +753,29 @@ export default class Parser {
       } else if (token.type.name === tokenNames.c) {
         const c = this.parseC();
         node.addChild(c);
+      } else if (token.type.name === tokenNames.image) {
+        const image = this.parseImage();
+        node.addChild(image);
+      } else if (token.type.name === tokenNames.b) {
+        const b = this.parseB();
+        node.addChild(b);
+      } else if (token.type.name === tokenNames.list) {
+        const list = this.parseList();
+        node.addChild(list);
       } else if (this.isTokenAllowed(token)) {
         this.pos++;
         node.addChild(new Node(token.type.name, token.text));
         continue;
-      } else if (token.text.startsWith("\\") || token.type.name === tokenNames.blockEnd) {
+      } else if (
+        token.text.startsWith("\\") ||
+        token.type.name === tokenNames.blockEnd ||
+        (exitCondition && exitCondition(token))
+      ) {
         break;
+      } else {
+        node.addChild(new Node(token.type.name, token.text));
+        this.pos++;
       }
-      node.addChild(new Node(token.type.name, token.text));
-      this.pos++;
     }
     return node;
   }
@@ -705,16 +787,131 @@ export default class Parser {
     const descriptionNode = this.parseText(new Node(nodeNames.description));
     return descriptionNode;
   }
+
+  /**
+   * Метод для парсинга Image
+   * Обрабатываемый синтаксис
+   * \image {Bandit.png} {A Golden Retriever holding a bag of coffee in its mouth}
+   * \image Bandit.png {A Golden Retriever holding a bag of coffee in its mouth}
+   * \image Bandit.png Bandit
+   * \image Bandit.png "A Golden Retriever holding a bag of coffee in its mouth"
+   */
+  private parseImage(): Node {
+    const image = this.require(tokenTypesList.image);
+    const imageNode = new Node(nodeNames.image, image.text);
+    let targetValue = "";
+    let descValue = "";
+    while (this.pos < this.tokens.length) {
+      const token = this.tokens[this.pos];
+
+      // {target}
+      if (token.type.name === tokenNames.lcb) {
+        if (targetValue === "") {
+          while (this.pos < this.tokens.length) {
+            const curToken = this.tokens[this.pos];
+            if (curToken.type.name === tokenNames.rcb) {
+              break;
+            }
+            targetValue += curToken.text;
+            this.pos++;
+          }
+          const target = new Node(nodeNames.target, targetValue);
+          imageNode.addChild(target);
+        }
+        // {desc}
+        else {
+          while (this.pos < this.tokens.length) {
+            const curToken = this.tokens[this.pos];
+            if (curToken.type.name === tokenNames.rcb) {
+              break;
+            }
+            descValue += curToken.text;
+            this.pos++;
+          }
+          const desc = new Node(nodeNames.desc, descValue);
+          imageNode.addChild(desc);
+        }
+      } else if (token.type.name === tokenNames.word) {
+        if (targetValue === "") {
+          targetValue += token.text;
+          this.pos++;
+          const target = new Node(nodeNames.target, targetValue);
+          imageNode.addChild(target);
+        } else {
+          break;
+        }
+      } else if (token.type.name === tokenNames.wordInQuotes) {
+        descValue += token.text;
+        this.pos++;
+        const desc = new Node(nodeNames.desc, descValue);
+        imageNode.addChild(desc);
+      } else if (token.type.name !== tokenNames.space) {
+        break;
+      }
+      this.pos++;
+    }
+    return imageNode;
+  }
+
+  /**
+   * Метод для парсинга Image
+   */
+  private parseA(): Node {
+    const aNode = new Node(nodeNames.a);
+    this.require(tokenTypesList.a);
+    return aNode;
+  }
+
+  /**
+   * Метод для парсинга Image
+   */
+  private parseB(): Node {
+    const b = this.require(tokenTypesList.b);
+    const bNode = new Node(nodeNames.b, b.text);
+    let bValue = "";
+    while (this.pos < this.tokens.length) {
+      const token = this.tokens[this.pos];
+      if (token.type.name === tokenNames.lcb) {
+        this.require(tokenTypesList.lcb);
+        while (this.pos < this.tokens.length) {
+          const curToken = this.tokens[this.pos];
+          if (curToken.type.name === tokenNames.rcb) {
+            break;
+          }
+          bValue += curToken.text;
+          this.pos++;
+        }
+        break;
+      }
+      this.pos++;
+    }
+    const bNodeValue = new Node(nodeNames.target, bValue);
+    bNode.addChild(bNodeValue);
+
+    return bNode;
+  }
+
+  /**
+   * Метод для парсинга Image
+   */
+  private parceE(): Node {
+    const e = this.require(tokenTypesList.e);
+    const eNode = new Node(nodeNames.e, e.text);
+    return eNode;
+  }
+
   /**
    * Мутод для парсинга c
    */
   private parseC(): Node {
-    const cNode = new Node(nodeNames.c);
-    this.require(tokenTypesList.c);
+    const c = this.require(tokenTypesList.c);
+    const cNode = new Node(nodeNames.c, c.text);
     while (this.pos < this.tokens.length) {
       const token = this.tokens[this.pos];
       if (token.type.name === tokenNames.word) {
-        cNode.value = token.text;
+        const cNodeValue = new Node(nodeNames.target, token.text);
+        cNode.addChild(cNodeValue);
+        this.pos++;
         break;
       }
       this.pos++;
@@ -726,8 +923,8 @@ export default class Parser {
    * Метод для парсинга l
    */
   private parseL(): Node {
-    const lNode = new Node(nodeNames.l);
-    this.require(tokenTypesList.l);
+    const l = this.require(tokenTypesList.l);
+    const lNode = new Node(nodeNames.l, l.text);
     let modeValue = "";
     let targetValue = "";
     let descValue = "";
@@ -794,6 +991,7 @@ export default class Parser {
       }
       this.pos++;
     }
+
     return lNode;
   }
 }

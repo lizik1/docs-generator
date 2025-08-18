@@ -2393,423 +2393,49 @@
             },
             {
               "type": "list",
-              "value": "\\list",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n    ",
-              "children": []
-            },
-            {
-              "type": "li",
-              "value": "\\li",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Qt.LeftToRight",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "lb",
-              "value": "(",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "default",
-              "children": []
-            },
-            {
-              "type": "rb",
-              "value": ")",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "-",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "The",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "icon",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "goes",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "first",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n        ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "The",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "text",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "is",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "located",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "to",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "the",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "right",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "of",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "the",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "icon",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n    ",
-              "children": []
-            },
-            {
-              "type": "li",
-              "value": "\\li",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Qt.RightToLeft",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "-",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Mirroring",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "items",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "relative",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "to",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "the",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "default",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n        ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "The",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "icon",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "is",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "located",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "to",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "the",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "right",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "of",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "the",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "text",
-              "children": []
-            },
-            {
-              "type": "punctuationMarks",
-              "value": ".",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n    ",
-              "children": []
-            },
-            {
-              "type": "endList",
-              "value": "\\endlist",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n",
-              "children": []
+              "value": null,
+              "children": [
+                {
+                  "type": "listChildren",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "list",
+                      "value": null,
+                      "children": [
+                        {
+                          "type": "listChildren",
+                          "value": null,
+                          "children": [
+                            {
+                              "type": "li",
+                              "value": null,
+                              "children": [
+                                {
+                                  "type": "Text",
+                                  "value": "Qt.LeftToRight (default) - The icon goes first.\n        The text is located to the right of the icon.",
+                                  "children": []
+                                }
+                              ]
+                            },
+                            {
+                              "type": "li",
+                              "value": null,
+                              "children": [
+                                {
+                                  "type": "Text",
+                                  "value": "Qt.RightToLeft - Mirroring items relative to the default.\n        The icon is located to the right of the text.",
+                                  "children": []
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
             }
           ]
         }

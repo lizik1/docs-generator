@@ -1,5 +1,5 @@
 # QML-тип PopupMenu
-Контейнер для создания всплывающих меню в приложении. [details](#Подробнее...)
+Контейнер для создания всплывающих меню в приложении. [Подробнее...](#details)
 
 ## Свойства { #properties }
 * [preferredWidth](#preferredWidth-prop) : qreal 
@@ -159,13 +159,7 @@ headerBackground : enumeration
 ```
 Тип заднего фона заголовка PopupMenu.
 
-\list
-\li PopupMenuHeader.NoBackground (default) - без заднего фона
-\li PopupMenuHeader.SolidBackground - заливка заднего фона цветом,
-сгенерированным из системной темы.
-\endlist
-
-**См.также** [PopupMenu::headerText](#headerText-prop)
+null
 
 ## Описание сигналов { #описание-сигналов } 
 ```qml { #aboutToHide-method }

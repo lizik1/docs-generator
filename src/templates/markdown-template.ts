@@ -105,7 +105,7 @@ export default class MarkdownTemplate {
         qmlTypeDesc += `# QML-тип ${object.name}`.trim() + "\n";
       });
       qmlTypeDesc += qmlType.brief
-        ? this.renderText(qmlType.brief) + " " + `${this.renderLinks("Подробнее...", "details", null, null)}`
+        ? this.renderText(qmlType.brief) + " " + `${this.renderLinks("details", "Подробнее...", null, null)}`
         : "";
     });
     return qmlTypeDesc;
@@ -374,8 +374,10 @@ export default class MarkdownTemplate {
    * @param imgDesc - описания картинки
    * @param addPath - добавочный путь
    */
-  private renderImage(imgName: string, imgDesc: string, addPath = "/files"): string {
-    return `![${imgDesc}](${path.join(addPath, this.libName.split("-").join("_") + "_" + imgName)})`;
+  private renderImage(imageNode: Node, addPath = "/files"): string {
+    const targetValue = imageNode.children?.find((c) => c.type === nodeNames.target)?.value ?? null;
+    const descValue = imageNode.children?.find((c) => c.type === nodeNames.desc)?.value ?? targetValue;
+    return `![${descValue}](${path.join(addPath, this.libName.split("-").join("_") + "_" + targetValue)})`;
   }
 
   // необходимо сделать обработки для различных типов кода, сейчас qml
@@ -453,6 +455,8 @@ export default class MarkdownTemplate {
       };
       const { target, desc } = link;
       lStr = this.renderLinks(target, desc !== "" && desc !== null ? desc : targetValue, null, null);
+      // console.log(lStr, lNode);
+
       return lStr;
     }
     return "";
@@ -464,7 +468,18 @@ export default class MarkdownTemplate {
    * @param cNode - объекта класса cNode
    */
   private renderC(cNode: Node): string {
-    return "`" + cNode.value + "`";
+    const targetValue = cNode.children?.find((c) => c.type === nodeNames.target)?.value ?? null;
+    return "`" + targetValue + "`";
+  }
+
+  /**
+   * Метод для отрисовки с
+   *
+   * @param cNode - объекта класса cNode
+   */
+  private renderB(bNode: Node): string {
+    const targetValue = bNode.children?.find((c) => c.type === nodeNames.target)?.value ?? null;
+    return `**${targetValue}**`;
   }
 
   /**
@@ -481,7 +496,14 @@ export default class MarkdownTemplate {
       if (token.type === tokenNames.c) {
         procText += this.renderC(token);
         pos++;
+      } else if (token.type === tokenNames.image) {
+        procText += this.renderImage(token);
+        pos++;
+      } else if (token.type === tokenNames.b) {
+        procText += this.renderB(token);
+        pos++;
       }
+      // TODO
       // else if (token.type === tokenNames.scopeResolution) {
       //   // нужно ли делать ссылку объект, если он находится уже в области, на которую ссылаемся. Пример, ссылки в iconContainer.
       //   const scope = text.children[pos - 1].value;
@@ -502,15 +524,6 @@ export default class MarkdownTemplate {
         const { codeStr: code, pos: curPos } = this.renderCode(text, pos, textLength, codeType);
         procText += code;
         pos = curPos;
-      } else if (token.type === tokenNames.image) {
-        // необходимо решить с сохранением картинок
-        pos++;
-        pos = this.skipSpace(text, pos, textLength);
-        const imgName = text.children[pos].value;
-        pos++;
-        pos = this.skipSpace(text, pos, textLength);
-        const imgDesc = text.children[pos].value;
-        procText += this.renderImage(imgName ? imgName : "", imgDesc ? imgDesc : "");
       } else if (token.type === tokenNames.l) {
         procText += this.renderL(token);
         pos++;

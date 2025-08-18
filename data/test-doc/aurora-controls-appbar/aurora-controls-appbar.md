@@ -1,5 +1,5 @@
 # QML-тип AppBar
-Styled container for organizing navigation in applications. [details](#Подробнее...)
+Styled container for organizing navigation in applications. [Подробнее...](#details)
 
 ## Свойства { #properties }
 * [content](#content-prop) : list<Item> 
@@ -22,20 +22,18 @@ Styled container for organizing navigation in applications. [details](#Подр�
 * [headerClicked()](#headerClicked-method)
 
 ## Подробное описание { #details }
-AppBar is a styled component for organizing navigation in applications. AppBar consists of the [header-block](#Header block)
-the controls block and the [context-hint](#Context Hint) The header block is optional, to see more: [header-block](#Header block)
+AppBar is a styled component for organizing navigation in applications. AppBar consists of the [Header block](#header-block)
+the controls block and the [Context Hint](#context-hint) The header block is optional, to see more: [Header block](#header-block)
 The controls block is used to layout AppBar controls (AppBarButton, AppBarSpacer, AppBarSearchField) which can be
-added into it. Note that adding other types of controls results in undefined behavior. The [context-hint](#Context Hint) used
+added into it. Note that adding other types of controls results in undefined behavior. The [Context Hint](#context-hint) used
 to display hint when the corresponding controls are focused by Pulley gesture.
 
-!["AppBar scheme"](/files/aurora_controls_appbar_scheme.png)
-
-## Context Hint { #context-hint }
+!["AppBar scheme"](/files/aurora_controls_appbar_scheme.png)## Context Hint { #context-hint }
 
 Some description can be specified for the AppBar element, which will be displayed when the element is focused by
-Pulley gesture. To do this, set the property `context` of the element with the desired description.
+Pulley gesture. To do this, set the property `context`of the element with the desired description.
 
-The example below demonstrates AppBar containing AppBarButton with a [context-hint](#Context Hint)
+The example below demonstrates AppBar containing AppBarButton with a [Context Hint](#context-hint)
 
 ```qml
 
@@ -64,9 +62,7 @@ Controls positioning in the AppBar is achieved by using a combination of AppBarS
 The whole available space inside the AppBar is divided equally between all AppBarSpacer instances. All AppBarSpacers
 dynamically change their width, to fill the available space execept AppBarSpacers with defined AppBarSpacer::fixedWidth.
 
-!["AppBar spacers examlple"](/files/aurora_controls_appbar_spacers.png)
-
-## Header block { #header-block }
+!["AppBar spacers examlple"](/files/aurora_controls_appbar_spacers.png)## Header block { #header-block }
 
 The header block consists of the AppBar::iconContainer, the title and the subtitle. For example, the header block can be
 useful for showing title of a page or showing a contact with an avatar. The header block could be clickable and width of
@@ -120,14 +116,14 @@ AppBar::iconContainer.textItem readonly property holds text item with predefined
 ```qml { #maximumHeaderWidth-prop }
 maximumHeaderWidth : real
 ```
-This property holds maximum width of the [header-block](#Header block) The content  of the  [header-block](#Header block) the
+This property holds maximum width of the [Header block](#header-block) The content  of the  [Header block](#header-block) the
 limit  will be clipped.
 
 **См.также** [AppBar::minimumHeaderWidth](#minimumHeaderWidth-prop)
 ```qml { #minimumHeaderWidth-prop }
 minimumHeaderWidth : real
 ```
-This property holds minimum width of the [header-block](#Header block) If this property more than zero and the [header-block](#Header block) visible content, the block will not be narrower than this value.
+This property holds minimum width of the [Header block](#header-block) If this property more than zero and the [Header block](#header-block) visible content, the block will not be narrower than this value.
 
 **Примечание.** If AppBar::headerClickable is true then AppBar::minimumHeaderWidth could not be less than Theme.iconSizeMedium.
 
@@ -135,17 +131,16 @@ This property holds minimum width of the [header-block](#Header block) If this p
 ```qml { #background-prop }
 background : bool
 ```
-This property holds whether the AppBar background is enabled. When this property is `true`
-the AppBar background becomes visible.
-The default value is `false`.
+This property holds whether the AppBar background is enabled. When this property is `true`the AppBar background becomes visible.
+The default value is `false`
 
 **См.также** [AppBar::monochrome](#monochrome-prop)
 ```qml { #monochrome-prop }
 monochrome : bool
 ```
-This property holds whether the AppBar background color is monochrome. If this property is `true` the AppBar background color becomes monochrome and colored otherwise.
+This property holds whether the AppBar background color is monochrome. If this property is `true`the AppBar background color becomes monochrome and colored otherwise.
 **Примечание.** This property only takes effect if AppBar::background is true.
-The default value is `false`.
+The default value is `false`
 
 **См.также** [AppBar::background](#background-prop)
 ```qml { #divider-prop }
@@ -153,7 +148,7 @@ divider : bool
 ```
 This property holds visibility of the AppBar bottom line.
 
-The default value is `true`.
+The default value is `true`
 
 ```qml { #headerText-prop }
 headerText : string
@@ -168,8 +163,8 @@ This property holds subheader text.
 ```qml { #headerClickable-prop }
 headerClickable : bool
 ```
-This property holds whether header block is clickable. When this property is `true` the color of
-header and subheader text become Theme.primary. Default value is `false`.
+This property holds whether header block is clickable. When this property is `true`the color of
+header and subheader text become Theme.primary. Default value is `false`
 
 **См.также** [AppBar::headerClicked](#headerClicked-method)
 

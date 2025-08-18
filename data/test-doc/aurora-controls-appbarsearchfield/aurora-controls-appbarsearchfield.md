@@ -1,5 +1,5 @@
 # QML-тип AppBarSearchField
-A text field for entering a text search query. [details](#Подробнее...)
+A text field for entering a text search query. [Подробнее...](#details)
 
 ## Свойства { #properties }
 * [placeholderText](#placeholderText-prop) : string 

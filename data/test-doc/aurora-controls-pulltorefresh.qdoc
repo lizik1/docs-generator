@@ -10,6 +10,11 @@
     visual item whose content needs to be refreshed, pulls the touch point down beyond the refresh trigger
     boundary and releases it to refresh the content of that item.
 
+    \image appbar_spacers.png "AppBar spacers examlple" \image appbar_spacers.png
+
+    \image {appbar_spacers.png} {AppBar spacers examlple}
+    \image appbar_spacers.png "AppBar spacers examlple"
+
     The item on which gesture is enabled is called \e RefreshContainer.
 
     The refresh trigger boundary is determined by a distance of \c 30 millimeters down from the point at which
@@ -223,7 +228,7 @@
     result status.
 
     The \a iconSource and \a message parameters are optional. The following combinations are possible:
-    \list
+    \list f
     \li \a iconSource and \a message are specified and are not empty - the corresponding message with the
         icon will be displayed.
     \li \a iconSource is specified and \a message is not specified or is empty - the corresponding icon

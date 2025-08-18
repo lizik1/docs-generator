@@ -1,5 +1,5 @@
 # QML-тип PopupMenuCheckableItem
-Элемент меню с переключателем. [details](#Подробнее...)
+Элемент меню с переключателем. [Подробнее...](#details)
 
 ## Свойства { #properties }
 * [text](#text-prop) : string 

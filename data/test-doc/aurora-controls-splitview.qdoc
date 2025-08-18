@@ -4,7 +4,7 @@
     \inqmlmodule Aurora.Controls
     \ingroup aurora-controls-containers
 
-    \brief Stack-based component with configurable number of displayed pages.
+    \brief Stack-based component \b {with configurable} number of displayed pages.
 
     SplitView implements a stack-based navigation model, that displays one or multiple items arranged
     horizontally from left to right.
@@ -141,7 +141,7 @@
 
     When positioning items, SplitView sets their width according to the following algorithm:
 
-    \list
+    \list G
     \li If the SplitView is in single-item mode, the item's width is set to the SplitView width
     \li If the SplitView is in multi-item mode:
         \list

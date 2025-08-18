@@ -306,7 +306,7 @@
             },
             {
               "type": "l",
-              "value": null,
+              "value": "\\l",
               "children": [
                 {
                   "type": "target",
@@ -316,8 +316,8 @@
               ]
             },
             {
-              "type": "l",
-              "value": "\\l",
+              "type": "punctuationMarks",
+              "value": ",",
               "children": []
             },
             {
@@ -377,7 +377,7 @@
             },
             {
               "type": "l",
-              "value": null,
+              "value": "\\l",
               "children": [
                 {
                   "type": "target",
@@ -387,8 +387,8 @@
               ]
             },
             {
-              "type": "l",
-              "value": "\\l",
+              "type": "punctuationMarks",
+              "value": ".",
               "children": []
             },
             {
@@ -488,7 +488,7 @@
             },
             {
               "type": "l",
-              "value": null,
+              "value": "\\l",
               "children": [
                 {
                   "type": "target",
@@ -498,8 +498,8 @@
               ]
             },
             {
-              "type": "l",
-              "value": "\\l",
+              "type": "punctuationMarks",
+              "value": ".",
               "children": []
             },
             {
@@ -839,7 +839,7 @@
             },
             {
               "type": "l",
-              "value": null,
+              "value": "\\l",
               "children": [
                 {
                   "type": "target",
@@ -849,8 +849,8 @@
               ]
             },
             {
-              "type": "l",
-              "value": "\\l",
+              "type": "word",
+              "value": "is",
               "children": []
             },
             {
@@ -996,32 +996,18 @@
             {
               "type": "image",
               "value": "\\image",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "appbar_scheme.png",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "wordInQuotes",
-              "value": "\"AppBar scheme\"",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n\n    ",
-              "children": []
+              "children": [
+                {
+                  "type": "target",
+                  "value": "appbar_scheme.png",
+                  "children": []
+                },
+                {
+                  "type": "desc",
+                  "value": "\"AppBar scheme\"",
+                  "children": []
+                }
+              ]
             }
           ]
         },
@@ -1340,13 +1326,14 @@
                     },
                     {
                       "type": "c",
-                      "value": "context",
-                      "children": []
-                    },
-                    {
-                      "type": "c",
                       "value": "\\c",
-                      "children": []
+                      "children": [
+                        {
+                          "type": "target",
+                          "value": "context",
+                          "children": []
+                        }
+                      ]
                     },
                     {
                       "type": "space",
@@ -1520,7 +1507,7 @@
                     },
                     {
                       "type": "l",
-                      "value": null,
+                      "value": "\\l",
                       "children": [
                         {
                           "type": "target",
@@ -1530,8 +1517,8 @@
                       ]
                     },
                     {
-                      "type": "l",
-                      "value": "\\l",
+                      "type": "punctuationMarks",
+                      "value": ":",
                       "children": []
                     },
                     {
@@ -2525,32 +2512,18 @@
                     {
                       "type": "image",
                       "value": "\\image",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
-                      "value": "appbar_spacers.png",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "wordInQuotes",
-                      "value": "\"AppBar spacers examlple\"",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": "\n\n    ",
-                      "children": []
+                      "children": [
+                        {
+                          "type": "target",
+                          "value": "appbar_spacers.png",
+                          "children": []
+                        },
+                        {
+                          "type": "desc",
+                          "value": "\"AppBar spacers examlple\"",
+                          "children": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -3523,32 +3496,18 @@
                     {
                       "type": "image",
                       "value": "\\image",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
-                      "value": "appbar_header_block_scheme.png",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "wordInQuotes",
-                      "value": "\"Header block schematic view\"",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": "\n\n    ",
-                      "children": []
+                      "children": [
+                        {
+                          "type": "target",
+                          "value": "appbar_header_block_scheme.png",
+                          "children": []
+                        },
+                        {
+                          "type": "desc",
+                          "value": "\"Header block schematic view\"",
+                          "children": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -3871,13 +3830,14 @@
                     },
                     {
                       "type": "c",
-                      "value": "context",
-                      "children": []
-                    },
-                    {
-                      "type": "c",
                       "value": "\\c",
-                      "children": []
+                      "children": [
+                        {
+                          "type": "target",
+                          "value": "context",
+                          "children": []
+                        }
+                      ]
                     },
                     {
                       "type": "space",
@@ -4051,7 +4011,7 @@
                     },
                     {
                       "type": "l",
-                      "value": null,
+                      "value": "\\l",
                       "children": [
                         {
                           "type": "target",
@@ -4061,8 +4021,8 @@
                       ]
                     },
                     {
-                      "type": "l",
-                      "value": "\\l",
+                      "type": "punctuationMarks",
+                      "value": ":",
                       "children": []
                     },
                     {
@@ -5056,32 +5016,18 @@
                     {
                       "type": "image",
                       "value": "\\image",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
-                      "value": "appbar_spacers.png",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "wordInQuotes",
-                      "value": "\"AppBar spacers examlple\"",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": "\n\n    ",
-                      "children": []
+                      "children": [
+                        {
+                          "type": "target",
+                          "value": "appbar_spacers.png",
+                          "children": []
+                        },
+                        {
+                          "type": "desc",
+                          "value": "\"AppBar spacers examlple\"",
+                          "children": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -6054,32 +6000,18 @@
                     {
                       "type": "image",
                       "value": "\\image",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
-                      "value": "appbar_header_block_scheme.png",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "wordInQuotes",
-                      "value": "\"Header block schematic view\"",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": "\n\n    ",
-                      "children": []
+                      "children": [
+                        {
+                          "type": "target",
+                          "value": "appbar_header_block_scheme.png",
+                          "children": []
+                        },
+                        {
+                          "type": "desc",
+                          "value": "\"Header block schematic view\"",
+                          "children": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -6402,13 +6334,14 @@
                     },
                     {
                       "type": "c",
-                      "value": "context",
-                      "children": []
-                    },
-                    {
-                      "type": "c",
                       "value": "\\c",
-                      "children": []
+                      "children": [
+                        {
+                          "type": "target",
+                          "value": "context",
+                          "children": []
+                        }
+                      ]
                     },
                     {
                       "type": "space",
@@ -6582,7 +6515,7 @@
                     },
                     {
                       "type": "l",
-                      "value": null,
+                      "value": "\\l",
                       "children": [
                         {
                           "type": "target",
@@ -6592,8 +6525,8 @@
                       ]
                     },
                     {
-                      "type": "l",
-                      "value": "\\l",
+                      "type": "punctuationMarks",
+                      "value": ":",
                       "children": []
                     },
                     {
@@ -7587,32 +7520,18 @@
                     {
                       "type": "image",
                       "value": "\\image",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
-                      "value": "appbar_spacers.png",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "wordInQuotes",
-                      "value": "\"AppBar spacers examlple\"",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": "\n\n    ",
-                      "children": []
+                      "children": [
+                        {
+                          "type": "target",
+                          "value": "appbar_spacers.png",
+                          "children": []
+                        },
+                        {
+                          "type": "desc",
+                          "value": "\"AppBar spacers examlple\"",
+                          "children": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -8585,32 +8504,18 @@
                     {
                       "type": "image",
                       "value": "\\image",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "word",
-                      "value": "appbar_header_block_scheme.png",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": " ",
-                      "children": []
-                    },
-                    {
-                      "type": "wordInQuotes",
-                      "value": "\"Header block schematic view\"",
-                      "children": []
-                    },
-                    {
-                      "type": "space",
-                      "value": "\n\n    ",
-                      "children": []
+                      "children": [
+                        {
+                          "type": "target",
+                          "value": "appbar_header_block_scheme.png",
+                          "children": []
+                        },
+                        {
+                          "type": "desc",
+                          "value": "\"Header block schematic view\"",
+                          "children": []
+                        }
+                      ]
                     }
                   ]
                 }
@@ -9971,7 +9876,7 @@
             },
             {
               "type": "l",
-              "value": null,
+              "value": "\\l",
               "children": [
                 {
                   "type": "target",
@@ -9981,8 +9886,8 @@
               ]
             },
             {
-              "type": "l",
-              "value": "\\l",
+              "type": "punctuationMarks",
+              "value": ".",
               "children": []
             },
             {
@@ -10032,7 +9937,7 @@
             },
             {
               "type": "l",
-              "value": null,
+              "value": "\\l",
               "children": [
                 {
                   "type": "target",
@@ -10042,8 +9947,8 @@
               ]
             },
             {
-              "type": "l",
-              "value": "\\l",
+              "type": "word",
+              "value": "exceeded",
               "children": []
             },
             {
@@ -10245,7 +10150,7 @@
             },
             {
               "type": "l",
-              "value": null,
+              "value": "\\l",
               "children": [
                 {
                   "type": "target",
@@ -10255,8 +10160,8 @@
               ]
             },
             {
-              "type": "l",
-              "value": "\\l",
+              "type": "punctuationMarks",
+              "value": ".",
               "children": []
             },
             {
@@ -10346,7 +10251,7 @@
             },
             {
               "type": "l",
-              "value": null,
+              "value": "\\l",
               "children": [
                 {
                   "type": "target",
@@ -10356,8 +10261,8 @@
               ]
             },
             {
-              "type": "l",
-              "value": "\\l",
+              "type": "word",
+              "value": "has",
               "children": []
             },
             {
@@ -10845,13 +10750,14 @@
             },
             {
               "type": "c",
-              "value": "true",
-              "children": []
-            },
-            {
-              "type": "c",
               "value": "\\c",
-              "children": []
+              "children": [
+                {
+                  "type": "target",
+                  "value": "true",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "space",
@@ -10955,13 +10861,14 @@
             },
             {
               "type": "c",
-              "value": "false",
-              "children": []
-            },
-            {
-              "type": "c",
               "value": "\\c",
-              "children": []
+              "children": [
+                {
+                  "type": "target",
+                  "value": "false",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "punctuationMarks",
@@ -11187,13 +11094,14 @@
             },
             {
               "type": "c",
-              "value": "true",
-              "children": []
-            },
-            {
-              "type": "c",
               "value": "\\c",
-              "children": []
+              "children": [
+                {
+                  "type": "target",
+                  "value": "true",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "space",
@@ -11453,13 +11361,14 @@
             },
             {
               "type": "c",
-              "value": "false",
-              "children": []
-            },
-            {
-              "type": "c",
               "value": "\\c",
-              "children": []
+              "children": [
+                {
+                  "type": "target",
+                  "value": "false",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "punctuationMarks",
@@ -11675,13 +11584,14 @@
             },
             {
               "type": "c",
-              "value": "true",
-              "children": []
-            },
-            {
-              "type": "c",
               "value": "\\c",
-              "children": []
+              "children": [
+                {
+                  "type": "target",
+                  "value": "true",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "punctuationMarks",
@@ -12047,13 +11957,14 @@
             },
             {
               "type": "c",
-              "value": "true",
-              "children": []
-            },
-            {
-              "type": "c",
               "value": "\\c",
-              "children": []
+              "children": [
+                {
+                  "type": "target",
+                  "value": "true",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "space",
@@ -12187,13 +12098,14 @@
             },
             {
               "type": "c",
-              "value": "false",
-              "children": []
-            },
-            {
-              "type": "c",
               "value": "\\c",
-              "children": []
+              "children": [
+                {
+                  "type": "target",
+                  "value": "false",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "punctuationMarks",

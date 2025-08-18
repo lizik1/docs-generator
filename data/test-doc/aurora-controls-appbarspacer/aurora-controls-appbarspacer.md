@@ -1,5 +1,5 @@
 # QML-тип AppBarSpacer
-Fills space [details](#Подробнее...)
+Fills space [Подробнее...](#details)
 
 ## Свойства { #properties }
 * [fixedWidth](#fixedWidth-prop) : real

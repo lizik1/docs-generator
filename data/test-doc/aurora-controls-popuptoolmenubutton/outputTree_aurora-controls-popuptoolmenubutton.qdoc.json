@@ -122,6 +122,17 @@
               "type": "space",
               "value": " ",
               "children": []
+            },
+            {
+              "type": "l",
+              "value": "\\l",
+              "children": [
+                {
+                  "type": "target",
+                  "value": "PopupToolMenu",
+                  "children": []
+                }
+              ]
             }
           ]
         },
@@ -129,16 +140,6 @@
           "type": "Description",
           "value": null,
           "children": [
-            {
-              "type": "word",
-              "value": "PopupToolMenu",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n\n    ",
-              "children": []
-            },
             {
               "type": "word",
               "value": "Данный",
