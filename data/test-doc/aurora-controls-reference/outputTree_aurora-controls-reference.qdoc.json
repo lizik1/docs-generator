@@ -239,13 +239,14 @@
             },
             {
               "type": "a",
-              "value": "\\a",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "nnotatedlist",
-              "children": []
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "nnotatedlist",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "space",
@@ -385,13 +386,14 @@
             },
             {
               "type": "a",
-              "value": "\\a",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "nnotatedlist",
-              "children": []
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "nnotatedlist",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "space",
@@ -531,13 +533,14 @@
             },
             {
               "type": "a",
-              "value": "\\a",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "nnotatedlist",
-              "children": []
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "nnotatedlist",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "space",
@@ -617,13 +620,14 @@
             },
             {
               "type": "a",
-              "value": "\\a",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "nnotatedlist",
-              "children": []
+              "value": null,
+              "children": [
+                {
+                  "type": "target",
+                  "value": "nnotatedlist",
+                  "children": []
+                }
+              ]
             },
             {
               "type": "space",

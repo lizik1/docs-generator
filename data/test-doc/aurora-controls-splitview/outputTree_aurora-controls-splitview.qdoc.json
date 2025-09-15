@@ -6931,83 +6931,1044 @@
                   "children": []
                 },
                 {
-                  "type": "listChildren",
+                  "type": "li",
                   "value": null,
                   "children": [
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "If",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "the",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "SplitView",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "is",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "in",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "single-item",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "mode",
+                      "children": []
+                    },
+                    {
+                      "type": "punctuationMarks",
+                      "value": ",",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "the",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "item's",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "width",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "is",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "set",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "to",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "the",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "SplitView",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "width",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": "\n    ",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "li",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "If",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "the",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "SplitView",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "is",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "in",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "multi-item",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "mode",
+                      "children": []
+                    },
+                    {
+                      "type": "punctuationMarks",
+                      "value": ":",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": "\n        ",
+                      "children": []
+                    },
                     {
                       "type": "list",
                       "value": null,
                       "children": [
                         {
-                          "type": "listChildren",
+                          "type": "li",
                           "value": null,
                           "children": [
                             {
-                              "type": "li",
-                              "value": null,
-                              "children": [
-                                {
-                                  "type": "Text",
-                                  "value": "If the SplitView is in single-item mode, the item's width is set to the SplitView width",
-                                  "children": []
-                                }
-                              ]
+                              "type": "space",
+                              "value": " ",
+                              "children": []
                             },
                             {
-                              "type": "li",
-                              "value": null,
-                              "children": [
-                                {
-                                  "type": "list",
-                                  "value": null,
-                                  "children": [
-                                    {
-                                      "type": "listChildren",
-                                      "value": null,
-                                      "children": [
-                                        {
-                                          "type": "li",
-                                          "value": null,
-                                          "children": [
-                                            {
-                                              "type": "Text",
-                                              "value": "For active items, except for the last one, the preferred width is set",
-                                              "children": []
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "li",
-                                          "value": null,
-                                          "children": [
-                                            {
-                                              "type": "Text",
-                                              "value": "If a pinned item is displayed and overlaps the first active item, the width of the first active\n            item is set to the width of the pinned item",
-                                              "children": []
-                                            }
-                                          ]
-                                        },
-                                        {
-                                          "type": "li",
-                                          "value": null,
-                                          "children": [
-                                            {
-                                              "type": "Text",
-                                              "value": "The width of the last item is set equal to the width of the remaining free space between the right\n            edge of the penultimate item and the left edge of the SplitView",
-                                              "children": []
-                                            }
-                                          ]
-                                        }
-                                      ]
-                                    }
-                                  ]
-                                },
-                                {
-                                  "type": "Text",
-                                  "value": "If the SplitView is in multi-item mode:",
-                                  "children": []
-                                }
-                              ]
+                              "type": "word",
+                              "value": "For",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "active",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "items",
+                              "children": []
+                            },
+                            {
+                              "type": "punctuationMarks",
+                              "value": ",",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "except",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "for",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "the",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "last",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "one",
+                              "children": []
+                            },
+                            {
+                              "type": "punctuationMarks",
+                              "value": ",",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "the",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "preferred",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "width",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "is",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "set",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": "\n        ",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "li",
+                          "value": null,
+                          "children": [
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "If",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "a",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "pinned",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "item",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "is",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "displayed",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "and",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "overlaps",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "the",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "first",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "active",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "item",
+                              "children": []
+                            },
+                            {
+                              "type": "punctuationMarks",
+                              "value": ",",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "the",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "width",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "of",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "the",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "first",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "active",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": "\n            ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "item",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "is",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "set",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "to",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "the",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "width",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "of",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "the",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "pinned",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "item",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": "\n        ",
+                              "children": []
+                            }
+                          ]
+                        },
+                        {
+                          "type": "li",
+                          "value": null,
+                          "children": [
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "The",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "width",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "of",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "the",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "last",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "item",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "is",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "set",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "equal",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "to",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "the",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "width",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "of",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "the",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "remaining",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "free",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "space",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "between",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "the",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "right",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": "\n            ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "edge",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "of",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "the",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "penultimate",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "item",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "and",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "the",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "left",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "edge",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "of",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "the",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "word",
+                              "value": "SplitView",
+                              "children": []
+                            },
+                            {
+                              "type": "space",
+                              "value": "\n        ",
+                              "children": []
                             }
                           ]
                         }

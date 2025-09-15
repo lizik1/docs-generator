@@ -1920,42 +1920,204 @@
               "value": null,
               "children": [
                 {
-                  "type": "listChildren",
+                  "type": "li",
                   "value": null,
                   "children": [
                     {
-                      "type": "list",
-                      "value": null,
-                      "children": [
-                        {
-                          "type": "listChildren",
-                          "value": null,
-                          "children": [
-                            {
-                              "type": "li",
-                              "value": null,
-                              "children": [
-                                {
-                                  "type": "Text",
-                                  "value": "PopupMenuHeader.NoBackground (default) - без заднего фона",
-                                  "children": []
-                                }
-                              ]
-                            },
-                            {
-                              "type": "li",
-                              "value": null,
-                              "children": [
-                                {
-                                  "type": "Text",
-                                  "value": "PopupMenuHeader.SolidBackground - заливка заднего фона цветом,\n    сгенерированным из системной темы.",
-                                  "children": []
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "PopupMenuHeader.NoBackground",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "lb",
+                      "value": "(",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "default",
+                      "children": []
+                    },
+                    {
+                      "type": "rb",
+                      "value": ")",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "-",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "без",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "заднего",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "фона",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": "\n    ",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "li",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "PopupMenuHeader.SolidBackground",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "-",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "заливка",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "заднего",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "фона",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "цветом",
+                      "children": []
+                    },
+                    {
+                      "type": "punctuationMarks",
+                      "value": ",",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": "\n    ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "сгенерированным",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "из",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "системной",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "темы",
+                      "children": []
+                    },
+                    {
+                      "type": "punctuationMarks",
+                      "value": ".",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": "\n    ",
+                      "children": []
                     }
                   ]
                 }

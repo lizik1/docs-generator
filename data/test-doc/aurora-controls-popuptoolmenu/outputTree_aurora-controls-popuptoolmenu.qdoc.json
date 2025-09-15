@@ -2037,42 +2037,409 @@
               "value": null,
               "children": [
                 {
-                  "type": "listChildren",
+                  "type": "li",
                   "value": null,
                   "children": [
                     {
-                      "type": "list",
-                      "value": null,
-                      "children": [
-                        {
-                          "type": "listChildren",
-                          "value": null,
-                          "children": [
-                            {
-                              "type": "li",
-                              "value": null,
-                              "children": [
-                                {
-                                  "type": "Text",
-                                  "value": "PopupMenuToolBar.LayoutJustify - заполнить панель инструментов доступными кнопками по всей\n    доступной ширине, оставив равные промежутки как между кнопками, так и отступы от краев панели\n    инструментов",
-                                  "children": []
-                                }
-                              ]
-                            },
-                            {
-                              "type": "li",
-                              "value": null,
-                              "children": [
-                                {
-                                  "type": "Text",
-                                  "value": "PopupMenuToolBar.LayoutCenter - разместить группу кнопок по центру, оставив промежуток\n    между кнопками равный Theme.paddingLarge",
-                                  "children": []
-                                }
-                              ]
-                            }
-                          ]
-                        }
-                      ]
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "PopupMenuToolBar.LayoutJustify",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "-",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "заполнить",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "панель",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "инструментов",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "доступными",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "кнопками",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "по",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "всей",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": "\n    ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "доступной",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "ширине",
+                      "children": []
+                    },
+                    {
+                      "type": "punctuationMarks",
+                      "value": ",",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "оставив",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "равные",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "промежутки",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "как",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "между",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "кнопками",
+                      "children": []
+                    },
+                    {
+                      "type": "punctuationMarks",
+                      "value": ",",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "так",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "и",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "отступы",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "от",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "краев",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "панели",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": "\n    ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "инструментов",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": "\n    ",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "type": "li",
+                  "value": null,
+                  "children": [
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "PopupMenuToolBar.LayoutCenter",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "-",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "разместить",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "группу",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "кнопок",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "по",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "центру",
+                      "children": []
+                    },
+                    {
+                      "type": "punctuationMarks",
+                      "value": ",",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "оставив",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "промежуток",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": "\n    ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "между",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "кнопками",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "равный",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": " ",
+                      "children": []
+                    },
+                    {
+                      "type": "word",
+                      "value": "Theme.paddingLarge",
+                      "children": []
+                    },
+                    {
+                      "type": "space",
+                      "value": "\n    ",
+                      "children": []
                     }
                   ]
                 }

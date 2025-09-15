@@ -157,29 +157,22 @@
                       "value": null,
                       "children": [
                         {
-                          "type": "listChildren",
+                          "type": "li",
                           "value": null,
                           "children": [
                             {
-                              "type": "list",
-                              "value": null,
+                              "type": "space",
+                              "value": " ",
+                              "children": []
+                            },
+                            {
+                              "type": "l",
+                              "value": "\\l",
                               "children": [
                                 {
-                                  "type": "listChildren",
-                                  "value": null,
-                                  "children": [
-                                    {
-                                      "type": "li",
-                                      "value": null,
-                                      "children": [
-                                        {
-                                          "type": "Text",
-                                          "value": "\\l {Aurora Controls Reference}",
-                                          "children": []
-                                        }
-                                      ]
-                                    }
-                                  ]
+                                  "type": "target",
+                                  "value": "Aurora Controls Reference",
+                                  "children": []
                                 }
                               ]
                             }

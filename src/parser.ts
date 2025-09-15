@@ -84,12 +84,8 @@ export default class Parser {
   private isTokenAllowed(token: Token): boolean {
     return (
       token.type.name === tokenNames.qml ||
-      token.type.name === tokenNames.a ||
       token.type.name === tokenNames.e ||
-      token.type.name === tokenNames.list ||
-      token.type.name === tokenNames.li ||
       token.type.name === tokenNames.endCode ||
-      token.type.name === tokenNames.endlist ||
       token.type.name === tokenNames.endqml
     );
   }
@@ -316,48 +312,27 @@ export default class Parser {
 
   private parseList(): Node {
     const listNode = new Node(nodeNames.list);
-    const listNodeChildren = new Node(nodeNames.listChildren);
-    let listStack = [listNodeChildren];
-    let currentList = listNodeChildren;
 
-    const createAndPushList = (parentNode: Node) => {
-      const newListNode = new Node(nodeNames.list);
-      const newListChildren = new Node(nodeNames.listChildren);
-
-      newListNode.addChild(newListChildren);
-      parentNode.addChild(newListNode);
-      listStack.push(newListChildren);
-      currentList = newListChildren;
-
-      this.pos++;
-      while (this.pos < this.tokens.length) {
-        const nextToken = this.tokens[this.pos];
-        if (this.conditionTextStartsWithN(nextToken)) {
-          break;
-        } else if (nextToken.type.name === tokenNames.word) {
-          const numberingNode = new Node(nodeNames.numbering, nextToken.text);
-          listNode.addChild(numberingNode);
-          this.pos++;
-          break;
-        }
+    while (this.pos < this.tokens.length) {
+      const nextToken = this.tokens[this.pos];
+      if (this.conditionTextStartsWithN(nextToken)) {
+        break;
+      } else if (nextToken.type.name === tokenNames.word) {
+        const numberingNode = new Node(nodeNames.numbering, nextToken.text);
+        listNode.addChild(numberingNode);
         this.pos++;
+        break;
       }
-    };
+      this.pos++;
+    }
 
     while (this.pos < this.tokens.length) {
       const token = this.tokens[this.pos];
 
-      if (token.type.name === tokenNames.list) {
-        createAndPushList(currentList);
-      } else if (token.type.name === tokenNames.endlist) {
-        listStack.pop();
-        currentList = listStack[listStack.length - 1] || listNodeChildren;
-        this.pos++;
-      } else if (token.type.name === tokenNames.li) {
-        let liText = "";
+      if (token.type.name === tokenNames.li) {
         this.require(tokenTypesList.li);
         const liNode = new Node(nodeNames.li);
-        currentList.addChild(liNode);
+        listNode.addChild(liNode);
 
         while (this.pos < this.tokens.length) {
           const curToken = this.tokens[this.pos];
@@ -365,23 +340,17 @@ export default class Parser {
           if (curToken.type.name === tokenNames.li || curToken.type.name === tokenNames.endlist) {
             break;
           }
-
-          if (curToken.type.name === tokenNames.list) {
-            createAndPushList(liNode);
-          } else {
-            liText += curToken.text;
-            this.pos++;
-          }
-        }
-        if (liText.trim() !== "") {
-          liNode.addChild(new Node(nodeNames.text, liText.trim()));
+          this.parseText(
+            liNode,
+            (token) => token.type.name === tokenNames.endlist || token.type.name === tokenNames.li,
+          );
+          break;
         }
       } else {
         this.pos++;
       }
     }
 
-    listNode.addChild(listNodeChildren);
     return listNode;
   }
 
@@ -753,6 +722,9 @@ export default class Parser {
       } else if (token.type.name === tokenNames.c) {
         const c = this.parseC();
         node.addChild(c);
+      } else if (token.type.name === tokenNames.a) {
+        const a = this.parseA();
+        node.addChild(a);
       } else if (token.type.name === tokenNames.image) {
         const image = this.parseImage();
         node.addChild(image);
@@ -854,11 +826,21 @@ export default class Parser {
   }
 
   /**
-   * Метод для парсинга Image
+   * Метод для парсинга \a
    */
   private parseA(): Node {
     const aNode = new Node(nodeNames.a);
     this.require(tokenTypesList.a);
+    while (this.pos < this.tokens.length) {
+      const token = this.tokens[this.pos];
+      if (token.type.name === tokenNames.word) {
+        const aNodeValue = new Node(nodeNames.target, token.text);
+        aNode.addChild(aNodeValue);
+        this.pos++;
+        break;
+      }
+      this.pos++;
+    }
     return aNode;
   }
 
@@ -892,16 +874,40 @@ export default class Parser {
   }
 
   /**
-   * Метод для парсинга Image
+   * Метод для парсинга \e (emphasis, italics)
    */
-  private parceE(): Node {
+  // TODO: работает не совсем корректно, смотреть дерево
+  private parseE(): Node {
     const e = this.require(tokenTypesList.e);
     const eNode = new Node(nodeNames.e, e.text);
+    let eValue = "";
+    while (this.pos < this.tokens.length) {
+      const token = this.tokens[this.pos];
+      if (token.type.name === tokenNames.lcb) {
+        this.require(tokenTypesList.lcb);
+        while (this.pos < this.tokens.length) {
+          const curToken = this.tokens[this.pos];
+          if (curToken.type.name === tokenNames.rcb) {
+            break;
+          }
+          eValue += curToken.text;
+          this.pos++;
+        }
+        break;
+      } else if (token.type.name === tokenNames.word) {
+        eValue += token.text;
+        break;
+      }
+      this.pos++;
+    }
+    const eNodeValue = new Node(nodeNames.target, eValue);
+    eNode.addChild(eNodeValue);
+
     return eNode;
   }
 
   /**
-   * Мутод для парсинга c
+   * Мутод для парсинга \c
    */
   private parseC(): Node {
     const c = this.require(tokenTypesList.c);
