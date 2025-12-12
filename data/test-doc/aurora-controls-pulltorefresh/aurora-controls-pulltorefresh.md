@@ -6,7 +6,7 @@ Pull-to-refresh is a user interface interaction in which the user touches the sc
 visual item whose content needs to be refreshed, pulls the touch point down beyond the refresh trigger
 boundary and releases it to refresh the content of that item.
 
-!["AppBar spacers examlple"](/files/aurora_controls_appbar_spacers.png)![{AppBar spacers examlple](/files/aurora_controls_{appbar_spacers.png)The item on which gesture is enabled is called \e RefreshContainer.
+\image\image\image\imageThe item on which gesture is enabled is called \e.
 
 The refresh trigger boundary is determined by a distance of `30`millimeters down from the point at which
 the gesture started. Releasing the touch point at or below this boundary initiates the refresh process,

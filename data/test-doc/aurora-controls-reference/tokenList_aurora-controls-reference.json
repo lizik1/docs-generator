@@ -9,267 +9,403 @@
   },
   {
     "type": {
-      "name": "page",
+      "name": "space",
       "regex": {}
     },
-    "text": "\\page",
+    "text": "\n",
     "pos": 3
   },
   {
     "type": {
-      "name": "page",
+      "name": "qmlModule",
       "regex": {}
     },
-    "text": "\\page",
-    "pos": 8
+    "text": "\\qmlmodule",
+    "pos": 4
   },
   {
     "type": {
-      "name": "page",
+      "name": "space",
       "regex": {}
     },
-    "text": "\\page",
-    "pos": 13
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 18
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 23
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 28
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 33
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 38
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 43
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 48
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 53
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 58
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 63
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 68
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 73
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 78
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 83
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 88
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 93
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 98
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 103
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 108
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 113
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 118
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 123
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 128
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 133
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 138
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 143
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 148
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 153
-  },
-  {
-    "type": {
-      "name": "page",
-      "regex": {}
-    },
-    "text": "\\page",
-    "pos": 158
+    "text": " ",
+    "pos": 14
   },
   {
     "type": {
       "name": "word",
       "regex": {}
     },
-    "text": "ge",
-    "pos": 163
+    "text": "Aurora.Controls",
+    "pos": 15
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 30
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "1.0",
+    "pos": 31
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 34
+  },
+  {
+    "type": {
+      "name": "title",
+      "regex": {}
+    },
+    "text": "\\title",
+    "pos": 35
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 41
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Aurora",
+    "pos": 42
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 48
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Controls",
+    "pos": 49
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 57
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "QML",
+    "pos": 58
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 61
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Types",
+    "pos": 62
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n\n",
+    "pos": 67
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "This",
+    "pos": 69
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 73
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "is",
+    "pos": 74
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 76
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 77
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 80
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "alphabetical",
+    "pos": 81
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 93
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "listing",
+    "pos": 94
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 101
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "of",
+    "pos": 102
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 104
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "all",
+    "pos": 105
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 108
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "QML",
+    "pos": 109
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 112
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "types",
+    "pos": 113
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 118
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "from",
+    "pos": 119
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 123
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "the",
+    "pos": 124
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 127
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "Aurora",
+    "pos": 128
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 134
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "controls",
+    "pos": 135
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": " ",
+    "pos": 143
+  },
+  {
+    "type": {
+      "name": "word",
+      "regex": {}
+    },
+    "text": "module",
+    "pos": 144
+  },
+  {
+    "type": {
+      "name": "punctuationMarks",
+      "regex": {}
+    },
+    "text": ".",
+    "pos": 150
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 151
+  },
+  {
+    "type": {
+      "name": "blockEnd",
+      "regex": {}
+    },
+    "text": "*/",
+    "pos": 152
+  },
+  {
+    "type": {
+      "name": "blockStart",
+      "regex": {}
+    },
+    "text": "/*!",
+    "pos": 156
+  },
+  {
+    "type": {
+      "name": "space",
+      "regex": {}
+    },
+    "text": "\n",
+    "pos": 159
+  },
+  {
+    "type": {
+      "name": "page",
+      "regex": {}
+    },
+    "text": "\\page",
+    "pos": 160
   },
   {
     "type": {
@@ -641,19 +777,11 @@
   },
   {
     "type": {
-      "name": "a",
+      "name": "annotatedList",
       "regex": {}
     },
-    "text": "\\a",
+    "text": "\\annotatedlist",
     "pos": 332
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "nnotatedlist",
-    "pos": 334
   },
   {
     "type": {
@@ -881,19 +1009,11 @@
   },
   {
     "type": {
-      "name": "a",
+      "name": "annotatedList",
       "regex": {}
     },
-    "text": "\\a",
+    "text": "\\annotatedlist",
     "pos": 467
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "nnotatedlist",
-    "pos": 469
   },
   {
     "type": {
@@ -1121,19 +1241,11 @@
   },
   {
     "type": {
-      "name": "a",
+      "name": "annotatedList",
       "regex": {}
     },
-    "text": "\\a",
+    "text": "\\annotatedlist",
     "pos": 614
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "nnotatedlist",
-    "pos": 616
   },
   {
     "type": {
@@ -1265,19 +1377,11 @@
   },
   {
     "type": {
-      "name": "a",
+      "name": "annotatedList",
       "regex": {}
     },
-    "text": "\\a",
+    "text": "\\annotatedlist",
     "pos": 723
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "nnotatedlist",
-    "pos": 725
   },
   {
     "type": {

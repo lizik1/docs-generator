@@ -12,45 +12,7 @@
 элемента осуществляется анимированный переход на вложенную страницу меню.
 Кол-во вложенных меню ограниченно лишь аппаратными возможностями устройств.
 
-```qml
-
-    import Sailfish.Silica 1.0
-    import Aurora.Controls 1.0
-
-    Page {
-        Button {
-            onClicked: popup.open()
-
-            anchors.centerIn: parent
-            text: "popup"
-
-            PopupMenu {
-                id: popup
-
-                PopupSubMenuItem {
-                    text: "Sub menu: First level"
-
-                    PopupSubMenuItem {
-                        text: "Sub menu: Second level"
-
-                        PopupMenuItem { text: "Item 1" }
-                        PopupMenuItem { text: "Item 2" }
-                        PopupMenuItem { text: "Item 3" }
-                    }
-
-                    PopupMenuItem { text: "Item 1" }
-                    PopupMenuItem { text: "Item 2" }
-                    PopupMenuItem { text: "Item 3" }
-                }
-
-                PopupMenuItem { text: "Item 1" }
-                PopupMenuItem { text: "Item 2" }
-                PopupMenuItem { text: "Item 3" }
-            }
-        }
-    }
-    
-```
+null
 
 ## Описание свойств {#описание-свойств} 
 ```qml { #text-prop }

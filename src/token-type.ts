@@ -18,6 +18,7 @@ export default class TokenType {
  */
 export const tokenTypesList = {
   //a
+  annotatedList: new TokenType("annotatedList", new RegExp(`^\\\\annotatedlist`)),
   a: new TokenType("a", new RegExp(`^\\\\a`)),
 
   //b
@@ -27,6 +28,7 @@ export const tokenTypesList = {
   b: new TokenType("b", new RegExp(`^\\\\b`)),
 
   //c
+  code: new TokenType("code", new RegExp(`^\\\\code`)),
   c: new TokenType("c", new RegExp(`^\\\\c`)),
 
   //d
@@ -35,7 +37,7 @@ export const tokenTypesList = {
   //e
   endCode: new TokenType("endCode", new RegExp(`^\\\\endcode`)),
   endlist: new TokenType("endList", new RegExp(`^\\\\endlist`)),
-  endqml: new TokenType("endqml", new RegExp(`^\\\\endqml`)),
+  endQml: new TokenType("endQml", new RegExp(`^\\\\endqml`)),
   e: new TokenType("e", new RegExp(`^\\\\e`)),
 
   //f
@@ -67,10 +69,11 @@ export const tokenTypesList = {
   //0
 
   //p
-  page: new TokenType("page", new RegExp(`\\\\page`)),
+  page: new TokenType("page", new RegExp(`^\\\\page`)),
 
   //q
   qmlAttachedMethod: new TokenType("qmlAttachedMethod", new RegExp(`^\\\\qmlattachedmethod`)),
+  qmlAttachedProperty: new TokenType("qmlAttachedProperty", new RegExp(`^\\\\qmlattachedproperty`)),
   qmlMethod: new TokenType("qmlMethod", new RegExp(`^\\\\qmlmethod`)),
   qmlModule: new TokenType("qmlModule", new RegExp(`^\\\\qmlmodule`)),
   qmlProperty: new TokenType("qmlProperty", new RegExp(`^\\\\qmlproperty`)),
@@ -146,7 +149,7 @@ export const tokenNames = {
   section1: "section1",
   section2: "section2",
   qml: "qml",
-  endqml: "endqml",
+  endQml: "endQml",
   default: "default",
   readonly: "readonly",
   qmlSignal: "qmlSignal",
@@ -171,4 +174,6 @@ export const tokenNames = {
   value: "value",
   lsb: "lsb",
   rsb: "rsb",
+  annotatedList: "annotatedList",
+  code: "code",
 };

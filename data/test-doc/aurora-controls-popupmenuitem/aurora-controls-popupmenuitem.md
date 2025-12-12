@@ -16,40 +16,7 @@
 имеет два поля для текстового описания и две иконки, которые отображаются
 слева и справа внутри компонента.
 
-```qml
-
-    import Sailfish.Silica 1.0
-    import Aurora.Controls 1.0
-
-    Page {
-        Button {
-            onClicked: popup.open()
-
-            anchors.centerIn: parent
-            text: "Show popup"
-
-            PopupMenu {
-                id: popup
-
-                PopupMenuItem {
-                    text: "Menu Item 1"
-                    hint: "First menu item"
-                }
-
-                PopupMenuItem {
-                    text: "Menu Item 2"
-                    hint: "Second menu item"
-                }
-
-                PopupMenuItem {
-                    text: "Menu Item 3"
-                    hint: "Third menu item"
-                }
-            }
-        }
-    }
-    
-```
+null
 
 ## Описание свойств {#описание-свойств} 
 ```qml { #text-prop }

@@ -28,41 +28,20 @@ The controls block is used to layout AppBar controls (AppBarButton, AppBarSpacer
 added into it. Note that adding other types of controls results in undefined behavior. The [Context Hint](#context-hint) used
 to display hint when the corresponding controls are focused by Pulley gesture.
 
-!["AppBar scheme"](/files/aurora_controls_appbar_scheme.png)## Context Hint { #context-hint }
+\image## Context Hint { #context-hint }
 
 Some description can be specified for the AppBar element, which will be displayed when the element is focused by
 Pulley gesture. To do this, set the property `context`of the element with the desired description.
 
 The example below demonstrates AppBar containing AppBarButton with a [Context Hint](#context-hint)
 
-```qml
-
-    import Sailfish.Silica 1.0
-    import Aurora.Controls 1.0
-
-    Page {
-        AppBar {
-            AppBarSpacer {}
-
-            AppBarButton {
-                context: "Print document"
-
-                icon.source: "image://theme/icon-m-print"
-            }
-        }
-    }
-    
-```
-When the button is focused by the gesture, a floating rectangle with "Print document" label will be displayed below
-the AppBar.
-
-## Controls Positioning { #controls-positioning }
+null## Controls Positioning { #controls-positioning }
 
 Controls positioning in the AppBar is achieved by using a combination of AppBarSpacer and others interactive controls.
 The whole available space inside the AppBar is divided equally between all AppBarSpacer instances. All AppBarSpacers
 dynamically change their width, to fill the available space execept AppBarSpacers with defined AppBarSpacer::fixedWidth.
 
-!["AppBar spacers examlple"](/files/aurora_controls_appbar_spacers.png)## Header block { #header-block }
+\image## Header block { #header-block }
 
 The header block consists of the AppBar::iconContainer, the title and the subtitle. For example, the header block can be
 useful for showing title of a page or showing a contact with an avatar. The header block could be clickable and width of
@@ -70,21 +49,7 @@ the block could be limited by AppBar::maximumHeaderWidth and AppBar::minimumHead
 
 The example below demonstrates AppBar containing icon, icon background and header text:
 
-```qml
-
-    import Sailfish.Silica 1.0
-    import Aurora.Controls 1.0
-
-    Page {
-        AppBar {
-            headerText: "Header text"
-            iconContainer.background: Theme.rgba(Theme.highlightColor, Theme.opacityHigh)
-            iconContainer.imageItem.source: "image://theme/icon-splus-contact"
-        }
-    }
-    
-```
-!["Header block schematic view"](/files/aurora_controls_appbar_header_block_scheme.png)
+null
 
 ## Описание свойств {#описание-свойств} 
 ```qml { #content-prop }

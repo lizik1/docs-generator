@@ -20793,19 +20793,11 @@
   },
   {
     "type": {
-      "name": "qml",
+      "name": "qmlAttachedProperty",
       "regex": {}
     },
-    "text": "\\qml",
+    "text": "\\qmlattachedproperty",
     "pos": 9357
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "attachedproperty",
-    "pos": 9361
   },
   {
     "type": {
@@ -21145,19 +21137,11 @@
   },
   {
     "type": {
-      "name": "qml",
+      "name": "qmlAttachedProperty",
       "regex": {}
     },
-    "text": "\\qml",
+    "text": "\\qmlattachedproperty",
     "pos": 9526
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "attachedproperty",
-    "pos": 9530
   },
   {
     "type": {
@@ -22057,19 +22041,11 @@
   },
   {
     "type": {
-      "name": "qml",
+      "name": "qmlAttachedProperty",
       "regex": {}
     },
-    "text": "\\qml",
+    "text": "\\qmlattachedproperty",
     "pos": 9920
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "attachedproperty",
-    "pos": 9924
   },
   {
     "type": {
@@ -23017,19 +22993,11 @@
   },
   {
     "type": {
-      "name": "qml",
+      "name": "qmlAttachedProperty",
       "regex": {}
     },
-    "text": "\\qml",
+    "text": "\\qmlattachedproperty",
     "pos": 10333
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "attachedproperty",
-    "pos": 10337
   },
   {
     "type": {

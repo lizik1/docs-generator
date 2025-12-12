@@ -8,8 +8,8 @@ import Parser from "./parser";
 import MarkdownTemplate from "./templates/markdown-template";
 
 // папка со всеми тестовыми файлами
-const directoryPath: string = `./data/test-doc`;
-const outputDir: string = `./data/test-doc`;
+const directoryPath: string = `./data/test-d`;
+const outputDir: string = `./data/test-d`;
 
 // название библиотеки, потом будет браться из названия папки
 const libName = "aurora-controls";

@@ -20401,19 +20401,11 @@
   },
   {
     "type": {
-      "name": "qml",
+      "name": "qmlAttachedProperty",
       "regex": {}
     },
-    "text": "\\qml",
+    "text": "\\qmlattachedproperty",
     "pos": 9320
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "attachedproperty",
-    "pos": 9324
   },
   {
     "type": {
@@ -21185,19 +21177,11 @@
   },
   {
     "type": {
-      "name": "qml",
+      "name": "qmlAttachedProperty",
       "regex": {}
     },
-    "text": "\\qml",
+    "text": "\\qmlattachedproperty",
     "pos": 9623
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "attachedproperty",
-    "pos": 9627
   },
   {
     "type": {
@@ -21697,19 +21681,11 @@
   },
   {
     "type": {
-      "name": "qml",
+      "name": "qmlAttachedProperty",
       "regex": {}
     },
-    "text": "\\qml",
+    "text": "\\qmlattachedproperty",
     "pos": 9823
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "attachedproperty",
-    "pos": 9827
   },
   {
     "type": {
@@ -22265,19 +22241,11 @@
   },
   {
     "type": {
-      "name": "qml",
+      "name": "qmlAttachedProperty",
       "regex": {}
     },
-    "text": "\\qml",
+    "text": "\\qmlattachedproperty",
     "pos": 10027
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "attachedproperty",
-    "pos": 10031
   },
   {
     "type": {
@@ -26289,19 +26257,11 @@
   },
   {
     "type": {
-      "name": "c",
+      "name": "code",
       "regex": {}
     },
-    "text": "\\c",
+    "text": "\\code",
     "pos": 11620
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "ode",
-    "pos": 11622
   },
   {
     "type": {
@@ -27409,19 +27369,11 @@
   },
   {
     "type": {
-      "name": "c",
+      "name": "code",
       "regex": {}
     },
-    "text": "\\c",
+    "text": "\\code",
     "pos": 12062
-  },
-  {
-    "type": {
-      "name": "word",
-      "regex": {}
-    },
-    "text": "ode",
-    "pos": 12064
   },
   {
     "type": {

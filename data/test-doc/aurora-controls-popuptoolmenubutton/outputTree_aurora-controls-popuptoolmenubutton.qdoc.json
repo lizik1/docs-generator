@@ -128,7 +128,7 @@
               "value": "\\l",
               "children": [
                 {
-                  "type": "target",
+                  "type": "Target",
                   "value": "PopupToolMenu",
                   "children": []
                 }
@@ -269,16 +269,6 @@
           "type": "Description",
           "value": null,
           "children": [
-            {
-              "type": "qml",
-              "value": "\\qml",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n    ",
-              "children": []
-            },
             {
               "type": "word",
               "value": "import",
@@ -1022,16 +1012,6 @@
             {
               "type": "space",
               "value": "\n    ",
-              "children": []
-            },
-            {
-              "type": "endqml",
-              "value": "\\endqml",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n",
               "children": []
             }
           ]

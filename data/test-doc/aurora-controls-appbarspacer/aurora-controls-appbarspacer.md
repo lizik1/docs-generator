@@ -10,23 +10,7 @@ it takes up the entire available width pushing the components to the sides. If t
 than one spacer, all available space will be divided equally between them. However width of component
 will be fixed to AppBarSpacer::fixedWidth when it is not equal to zero.
 
-```qml
-
-    import Sailfish.Silica 1.0
-    import Aurora.Controls 1.0
-
-    Page {
-        AppBar {
-            AppBarSpacer {}
-
-            AppBarButton {
-                text: "Button"
-            }
-        }
-    }
-    
-```
-In the example above, the AppBarSpacer shifts the AppBarButton to the right edge of the AppBar.
+null
 
 ## Описание свойств {#описание-свойств} 
 ```qml { #fixedWidth-prop }

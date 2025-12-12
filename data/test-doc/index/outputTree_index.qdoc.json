@@ -7,120 +7,53 @@
       "value": null,
       "children": [
         {
-          "type": "Description",
+          "type": "Page",
           "value": null,
           "children": [
             {
-              "type": "word",
-              "value": "e",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "aurora-controls.html",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n\n",
-              "children": []
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "NameNode",
+                  "value": "aurora-controls.html",
+                  "children": []
+                }
+              ]
             }
           ]
         },
         {
-          "type": "Description",
+          "type": "Title",
           "value": null,
           "children": [
             {
-              "type": "word",
-              "value": "Aurora",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Controls",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "QML",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Module",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n",
-              "children": []
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "NameNode",
+                  "value": "Aurora Controls QML Module",
+                  "children": []
+                }
+              ]
             }
           ]
         },
         {
-          "type": "Description",
+          "type": "StartPage",
           "value": null,
           "children": [
             {
-              "type": "word",
-              "value": "Aurora",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Controls",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "QML",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": " ",
-              "children": []
-            },
-            {
-              "type": "word",
-              "value": "Module",
-              "children": []
-            },
-            {
-              "type": "space",
-              "value": "\n\n",
-              "children": []
+              "type": "FullObjectName",
+              "value": null,
+              "children": [
+                {
+                  "type": "NameNode",
+                  "value": "Aurora Controls QML Module",
+                  "children": []
+                }
+              ]
             }
           ]
         },
@@ -170,7 +103,7 @@
                               "value": "\\l",
                               "children": [
                                 {
-                                  "type": "target",
+                                  "type": "Target",
                                   "value": "Aurora Controls Reference",
                                   "children": []
                                 }

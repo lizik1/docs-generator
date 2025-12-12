@@ -9,19 +9,19 @@
   },
   {
     "type": {
-      "name": "page",
+      "name": "space",
       "regex": {}
     },
-    "text": "\\page",
+    "text": "\n",
     "pos": 3
   },
   {
     "type": {
-      "name": "word",
+      "name": "page",
       "regex": {}
     },
-    "text": "e",
-    "pos": 8
+    "text": "\\page",
+    "pos": 4
   },
   {
     "type": {

@@ -82,12 +82,7 @@ export default class Parser {
    * @param token - токен
    */
   private isTokenAllowed(token: Token): boolean {
-    return (
-      token.type.name === tokenNames.qml ||
-      token.type.name === tokenNames.e ||
-      token.type.name === tokenNames.endCode ||
-      token.type.name === tokenNames.endqml
-    );
+    return token.type.name === tokenNames.value;
   }
 
   /**
@@ -113,22 +108,15 @@ export default class Parser {
     this.require(tokenTypesList.blockStart);
     const blockNode = new Node(nodeNames.block);
     let groupNode = null;
-    // let sections1Node = new Node(nodeNames.sections1);
-    let sections2Node = new Node(nodeNames.sections2);
     while (this.pos < this.tokens.length) {
       const token = this.tokens[this.pos];
-
       if (token.type.name === tokenNames.blockEnd) {
         this.pos++;
         break;
-      }
-
-      if (token.type.name === tokenNames.space) {
+      } else if (token.type.name === tokenNames.space) {
         this.pos++;
         continue;
-      }
-
-      if (token.type.name === tokenNames.qmlProperty) {
+      } else if (token.type.name === tokenNames.qmlProperty) {
         const { qmlPropertyNode, group } = this.parseQmlProperty();
         if (group) {
           if (!groupNode) {
@@ -147,9 +135,7 @@ export default class Parser {
         } else {
           blockNode.addChild(qmlPropertyNode);
         }
-      }
-
-      if (token.type.name === tokenNames.qmlSignal) {
+      } else if (token.type.name === tokenNames.qmlSignal) {
         const { qmlSignalNode, group } = this.parseQmlSignal();
         if (group) {
           if (!groupNode) {
@@ -168,9 +154,7 @@ export default class Parser {
         } else {
           blockNode.addChild(qmlSignalNode);
         }
-      }
-
-      if (token.type.name === tokenNames.qmlMethod) {
+      } else if (token.type.name === tokenNames.qmlMethod) {
         const { qmlMethodNode, group } = this.parseQmlMethod();
         if (group) {
           if (!groupNode) {
@@ -189,25 +173,24 @@ export default class Parser {
         } else {
           blockNode.addChild(qmlMethodNode);
         }
-        if (token.type.name === tokenNames.qmlAttachedMethod) {
-          const { qmlAttachedMethodNode, group } = this.parseQmlAttachedMethod();
-          if (group) {
-            if (!groupNode) {
-              groupNode = new Node(nodeNames.groupNode, group);
-              blockNode.addChild(groupNode);
-              linksMap[`${groupNode.value}`] = {
-                target: `${groupNode.value}`,
-                desc: `${groupNode.value}`,
-                type: linksTypes.method,
-                lb: null,
-                rb: null,
-                args: null,
-              };
-            }
-            groupNode.addChild(qmlAttachedMethodNode);
-          } else {
-            blockNode.addChild(qmlAttachedMethodNode);
+      } else if (token.type.name === tokenNames.qmlAttachedMethod) {
+        const { qmlAttachedMethodNode, group } = this.parseQmlAttachedMethod();
+        if (group) {
+          if (!groupNode) {
+            groupNode = new Node(nodeNames.groupNode, group);
+            blockNode.addChild(groupNode);
+            linksMap[`${groupNode.value}`] = {
+              target: `${groupNode.value}`,
+              desc: `${groupNode.value}`,
+              type: linksTypes.method,
+              lb: null,
+              rb: null,
+              args: null,
+            };
           }
+          groupNode.addChild(qmlAttachedMethodNode);
+        } else {
+          blockNode.addChild(qmlAttachedMethodNode);
         }
       } else if (token.type.name === tokenNames.sa) {
         const seeAlsoNode = this.parseSeeAlso();
@@ -222,8 +205,23 @@ export default class Parser {
         const qmlTypeNode = this.parseQmlType();
         blockNode.addChild(qmlTypeNode);
       } else if (token.type.name === tokenNames.inherits) {
-        const inheritsfNode = this.parseInherits();
-        blockNode.addChild(inheritsfNode);
+        const inheritsNode = this.parseInherits();
+        blockNode.addChild(inheritsNode);
+      } else if (token.type.name === tokenNames.page) {
+        const pageNode = this.parsePage();
+        blockNode.addChild(pageNode);
+      } else if (token.type.name === tokenNames.qmlModule) {
+        const qmlModuleNode = this.parseQmlModule();
+        blockNode.addChild(qmlModuleNode);
+      } else if (token.type.name === tokenNames.annotatedList) {
+        const annotatedListNode = this.parseAnnotatedList();
+        blockNode.addChild(annotatedListNode);
+      } else if (token.type.name === tokenNames.startPage) {
+        const startPageNode = this.parseStartPage();
+        blockNode.addChild(startPageNode);
+      } else if (token.type.name === tokenNames.title) {
+        const titleNode = this.parseTitle();
+        blockNode.addChild(titleNode);
       } else if (token.type.name === tokenNames.inQmlModule) {
         const inQmlModuleNode = this.parseInQmlModule();
         blockNode.addChild(inQmlModuleNode);
@@ -233,10 +231,12 @@ export default class Parser {
       } else if (token.type.name === tokenNames.brief) {
         const briefNode = this.parseBrief();
         blockNode.addChild(briefNode);
+      } else if (token.type.name === tokenNames.section1) {
+        const section1Node = this.parseSection1();
+        blockNode.addChild(section1Node);
       } else if (token.type.name === tokenNames.section2) {
         const section2Node = this.parseSection2();
-        sections2Node.addChild(section2Node);
-        blockNode.addChild(sections2Node);
+        blockNode.addChild(section2Node);
       }
 
       // пока пропускаем то, что не знаем
@@ -330,28 +330,63 @@ export default class Parser {
       const token = this.tokens[this.pos];
 
       if (token.type.name === tokenNames.li) {
+        const liNode = new Node(nodeNames.li, token.text);
+
         this.require(tokenTypesList.li);
-        const liNode = new Node(nodeNames.li);
         listNode.addChild(liNode);
 
-        while (this.pos < this.tokens.length) {
-          const curToken = this.tokens[this.pos];
+        this.parseText(
+          liNode,
+          (token) => token.type.name === tokenNames.endlist || token.type.name === tokenNames.li,
+        );
 
-          if (curToken.type.name === tokenNames.li || curToken.type.name === tokenNames.endlist) {
-            break;
-          }
-          this.parseText(
-            liNode,
-            (token) => token.type.name === tokenNames.endlist || token.type.name === tokenNames.li,
-          );
-          break;
-        }
+        // while (this.pos < this.tokens.length) {
+        //   const curToken = this.tokens[this.pos];
+
+        //   if (curToken.type.name === tokenNames.endlist) {
+        //     break;
+        //   }
+        //   this.parseText(
+        //     liNode,
+        //     (token) => token.type.name === tokenNames.endlist || token.type.name === tokenNames.li,
+        //   );
+        //   break;
+        // }
+        
       } else {
         this.pos++;
       }
     }
 
+    console.log(this.tokens[this.pos]);
+
     return listNode;
+  }
+
+  private parseCode(endToken: string) {
+    const params = {
+      endQml: {
+        tokenType: tokenNames.qml,
+        nodeName: nodeNames.qmlCode,
+        condition: this.conditionTokenTypeIsEndqml,
+      },
+      endCode: {
+        tokenType: tokenNames.code,
+        nodeName: nodeNames.cppCode,
+        condition: this.conditionTokenTypeIsEndcode,
+      },
+    };
+
+    const token = this.tokens[this.pos];
+    const code = params[endToken as keyof typeof params];
+
+    this.require(tokenTypesList[code.tokenType as keyof typeof tokenTypesList]);
+
+    const codeNode = this.parseText(new Node(code.nodeName, token.text), code.condition);
+    // if (code.tokenType === tokenNames.code) {
+    //   console.log(codeNode);
+    // }
+    return codeNode;
   }
 
   /**
@@ -360,12 +395,63 @@ export default class Parser {
   private conditionTextStartsWithN = (token: Token) => token.text.startsWith("\n");
 
   /**
+   * Условие, что у токена тип endqml
+   */
+  private conditionTokenTypeIsEndqml = (token: Token) => token.type.name === tokenNames.endQml;
+
+  /**
+   * Условие, что у токена тип endcode
+   */
+  private conditionTokenTypeIsEndcode = (token: Token) => token.type.name === tokenNames.endCode;
+
+  /**
    * Метод для парсинга brief
    */
   private parseBrief(): Node {
     this.require(tokenTypesList.brief);
     const briefNode = this.parseText(new Node(nodeNames.brief), this.conditionTextStartsWithN);
     return briefNode;
+  }
+
+  /**
+   * Метод для парсинга section1
+   */
+  private parseSection1(): Node {
+    const nameParts = [];
+    const token = this.tokens[this.pos];
+    const section1Node = new Node(nodeNames.section1, token.text);
+    this.require(tokenTypesList.section1);
+
+    while (this.pos < this.tokens.length) {
+      const token = this.tokens[this.pos];
+
+      if (token.text.startsWith("\n")) {
+        break;
+      }
+      nameParts.push(token.text);
+      this.pos++;
+    }
+
+    const fullObjectNameNode = new Node(nodeNames.fullObjectName);
+    const objectName = nameParts.join("").trim();
+    fullObjectNameNode.addChild(new Node(nodeNames.nameNode, objectName));
+
+    linksMap[`${objectName.split(" ").join("-").toLowerCase()}`] = {
+      target: `${objectName.split(" ").join("-").toLowerCase()}`,
+      desc: `${objectName}`,
+      scope: null,
+      type: null,
+      lb: null,
+      rb: null,
+      args: null,
+    };
+
+    section1Node.addChild(fullObjectNameNode);
+
+    const descriptionNode = this.parseDescription();
+    section1Node.addChild(descriptionNode);
+
+    return section1Node;
   }
 
   /**
@@ -402,10 +488,9 @@ export default class Parser {
 
     section2Node.addChild(fullObjectNameNode);
 
-    if (!token.text.startsWith("\\") || this.isTokenAllowed(token)) {
-      const descriptionNode = this.parseDescription();
-      section2Node.addChild(descriptionNode);
-    }
+    const descriptionNode = this.parseDescription();
+    section2Node.addChild(descriptionNode);
+
     return section2Node;
   }
 
@@ -719,6 +804,12 @@ export default class Parser {
       if (token.type.name === tokenNames.l) {
         const l = this.parseL();
         node.addChild(l);
+      } else if (token.type.name === tokenNames.qml) {
+        const qmlCode = this.parseCode(tokenNames.endQml);
+        node.addChild(qmlCode);
+      } else if (token.type.name === tokenNames.code) {
+        const cppCode = this.parseCode(tokenNames.endCode);
+        node.addChild(cppCode);
       } else if (token.type.name === tokenNames.c) {
         const c = this.parseC();
         node.addChild(c);
@@ -731,13 +822,15 @@ export default class Parser {
       } else if (token.type.name === tokenNames.b) {
         const b = this.parseB();
         node.addChild(b);
+      } else if (token.type.name === tokenNames.e) {
+        const e = this.parseE();
+        node.addChild(e);
       } else if (token.type.name === tokenNames.list) {
         const list = this.parseList();
         node.addChild(list);
       } else if (this.isTokenAllowed(token)) {
         this.pos++;
         node.addChild(new Node(token.type.name, token.text));
-        continue;
       } else if (
         token.text.startsWith("\\") ||
         token.type.name === tokenNames.blockEnd ||
@@ -749,7 +842,104 @@ export default class Parser {
         this.pos++;
       }
     }
+
     return node;
+  }
+
+  /**
+   * Метод для парсинга \page
+   */
+  private parsePage(): Node {
+    this.require(tokenTypesList.page);
+    const pageNode = new Node(nodeNames.page);
+    const fullObjectNameNode = new Node(nodeNames.fullObjectName);
+    const objectName = this.require(tokenTypesList.word);
+
+    fullObjectNameNode.addChild(new Node(nodeNames.nameNode, objectName.text));
+    pageNode.addChild(fullObjectNameNode);
+
+    return pageNode;
+  }
+
+  /**
+   * Метод для парсинга \qmlmodule
+   */
+  private parseQmlModule(): Node {
+    this.require(tokenTypesList.qmlModule);
+    const qmlModuleNode = new Node(nodeNames.qmlModule);
+    const fullObjectNameNode = new Node(nodeNames.fullObjectName);
+    const objectName = this.require(tokenTypesList.word);
+    const objectVersion = this.require(tokenTypesList.word);
+
+    fullObjectNameNode.addChild(new Node(nodeNames.nameNode, objectName.text));
+    fullObjectNameNode.addChild(new Node(nodeNames.version, objectVersion.text));
+
+    qmlModuleNode.addChild(fullObjectNameNode);
+
+    return qmlModuleNode;
+  }
+
+  private parsephrase(): string {
+    let phrase = "";
+    while (this.pos < this.tokens.length) {
+      const token = this.tokens[this.pos];
+      if (
+        token.text.startsWith("\\") ||
+        token.type.name === tokenNames.blockEnd ||
+        this.conditionTextStartsWithN(token)
+      ) {
+        break;
+      } else {
+        phrase += token.text;
+        this.pos++;
+      }
+    }
+    return phrase.trim();
+  }
+
+  /**
+   * Метод для парсинга \startPage
+   */
+  private parseStartPage(): Node {
+    this.require(tokenTypesList.startPage);
+    const startPageNode = new Node(nodeNames.startPage);
+    const fullObjectNameNode = new Node(nodeNames.fullObjectName);
+    const objectName = this.parsephrase();
+
+    fullObjectNameNode.addChild(new Node(nodeNames.nameNode, objectName));
+    startPageNode.addChild(fullObjectNameNode);
+
+    return startPageNode;
+  }
+
+  /**
+   * Метод для парсинга \title
+   */
+  private parseTitle(): Node {
+    this.require(tokenTypesList.title);
+    const titleNode = new Node(nodeNames.title);
+    const fullObjectNameNode = new Node(nodeNames.fullObjectName);
+    const objectName = this.parsephrase();
+
+    fullObjectNameNode.addChild(new Node(nodeNames.nameNode, objectName));
+    titleNode.addChild(fullObjectNameNode);
+
+    return titleNode;
+  }
+
+  /**
+   * Метод для парсинга \annotatedlist
+   */
+  private parseAnnotatedList(): Node {
+    this.require(tokenTypesList.annotatedList);
+    const annotatedListNode = new Node(nodeNames.annotatedList);
+    const fullObjectNameNode = new Node(nodeNames.fullObjectName);
+    const objectName = this.require(tokenTypesList.word);
+
+    fullObjectNameNode.addChild(new Node(nodeNames.nameNode, objectName.text));
+    annotatedListNode.addChild(fullObjectNameNode);
+
+    return annotatedListNode;
   }
 
   /**
@@ -876,7 +1066,6 @@ export default class Parser {
   /**
    * Метод для парсинга \e (emphasis, italics)
    */
-  // TODO: работает не совсем корректно, смотреть дерево
   private parseE(): Node {
     const e = this.require(tokenTypesList.e);
     const eNode = new Node(nodeNames.e, e.text);
@@ -888,6 +1077,7 @@ export default class Parser {
         while (this.pos < this.tokens.length) {
           const curToken = this.tokens[this.pos];
           if (curToken.type.name === tokenNames.rcb) {
+            this.pos++;
             break;
           }
           eValue += curToken.text;
@@ -896,9 +1086,11 @@ export default class Parser {
         break;
       } else if (token.type.name === tokenNames.word) {
         eValue += token.text;
+        this.pos++;
         break;
+      } else {
+        this.pos++;
       }
-      this.pos++;
     }
     const eNodeValue = new Node(nodeNames.target, eValue);
     eNode.addChild(eNodeValue);

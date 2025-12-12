@@ -400,7 +400,7 @@ export default class MarkdownTemplate {
     while (pos < textLength) {
       const currentWord = text.children[pos];
 
-      if (currentWord.type === tokenNames.endqml) {
+      if (currentWord.type === tokenNames.endQml) {
         pos++;
         break;
       }
@@ -517,14 +517,16 @@ export default class MarkdownTemplate {
       //   procText += this.renderLinks(target, desc, linkScope ?? null, type ?? "");
       // }
       // }
-      else if (token.type === tokenNames.qml) {
-        const codeType = codeTypes.qml;
-        pos++;
+      // else if (token.type === tokenNames.qml) {
+      //   // console.log(token);
+      //   const codeType = codeTypes.qml;
+      //   pos++;
 
-        const { codeStr: code, pos: curPos } = this.renderCode(text, pos, textLength, codeType);
-        procText += code;
-        pos = curPos;
-      } else if (token.type === tokenNames.l) {
+      //   const { codeStr: code, pos: curPos } = this.renderCode(text, pos, textLength, codeType);
+      //   procText += code;
+      //   pos = curPos;
+      // }
+      else if (token.type === tokenNames.l) {
         procText += this.renderL(token);
         pos++;
       } else {

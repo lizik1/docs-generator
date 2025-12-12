@@ -81,41 +81,7 @@ progress : qreal
 и скрытия PopupMenu, например для произвольного эффекта скрытия контента приложения
 и акцентирования внимания на PopupMenu.
 
-```qml
-
-    import Sailfish.Silica 1.0
-    import Aurora.Controls 1.0
-
-    Page {
-        Label {
-            anchors {
-                bottom: button.top
-                bottomMargin: Theme.paddingLarge
-                horizontalCenter: button.horizontalCenter
-            }
-
-            text: "Some Application content"
-            // change opacity from 1.0 to Theme.opacityLow with popup.progress
-            opacity: 1.0 - (1.0 - Theme.opacityLow) * popup.progress
-        }
-
-        Button {
-            id: button
-            onClicked: popup.open(button)
-            anchors.centerIn: parent
-        }
-
-        PopupMenu {
-            id: popup
-
-            PopupMenuItem { text: "Item 1" }
-            PopupMenuItem { text: "Item 2" }
-            PopupMenuItem { text: "Item 3" }
-        }
-    }
-    
-```
-
+null
 ```qml { #opened-prop }
 opened : bool
 ```

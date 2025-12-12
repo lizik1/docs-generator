@@ -16,64 +16,7 @@
 
 Его можно использовать для набора переключаемых опций внутри меню.
 
-```qml
-
-    import Sailfish.Silica 1.0
-    import Aurora.Controls 1.0
-
-    Page {
-        Rectangle {
-            id: rectangle
-
-            anchors {
-                bottom: button.top
-                horizontalCenter: button.horizontalCenter
-                bottomMargin: Theme.paddingMedium
-            }
-
-            width: Theme.iconSizeLauncher
-            height: Theme.iconSizeLauncher
-
-            color: colorCheckable.checked ? "red" : "green"
-            opacity: opacityCheckable.checked ? Theme.opacityLow : 1
-            radius: radiusCheckable.checked ? Theme.paddingMedium : 0
-        }
-
-        Button {
-            id: button
-
-            onClicked: popup.open()
-
-            anchors.centerIn: parent
-            text: "Setup"
-
-            PopupMenu {
-                id: popup
-
-                headerText: "Choose Rectangle color"
-
-                PopupMenuCheckableItem {
-                    id: colorCheckable
-                    text: "Red color"
-                    hint: "Use red color for Rectangle"
-                }
-
-                PopupMenuCheckableItem {
-                    id: opacityCheckable
-                    text: "Low opacity"
-                    hint: "Use low opacity for Rectangle"
-                }
-
-                PopupMenuCheckableItem {
-                    id: radiusCheckable
-                    text: "Rounded"
-                    hint: "Use rounded corners for Rectangle"
-                }
-            }
-        }
-    }
-    
-```
+null
 
 ## Описание свойств {#описание-свойств} 
 ```qml { #text-prop }
