@@ -132,6 +132,7 @@ export const tokenNames = {
   blockEnd: "blockEnd",
   space: "space",
   qmlProperty: "qmlProperty",
+  qmlAttachedProperty: "qmlAttachedProperty",
   sa: "sa",
   note: "note",
   c: "c",

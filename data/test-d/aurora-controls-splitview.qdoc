@@ -9,15 +9,23 @@
     SplitView implements a stack-based navigation model, that displays one or multiple items arranged
     horizontally from left to right.
 
+    \list G
+    \li If the SplitView is in single-item mode, the item's width is set to the SplitView width
+    \li If the SplitView is in multi-item mode:
+        \list
+        \li For active items, except for the last one, the preferred width is set
+        \li If a pinned item is displayed and overlaps the first active item, the width of the first active
+            item is set to the width of the pinned item
+        \li The width of the last item is set equal to the width of the remaining free space between the right
+            edge of the penultimate item and the left edge of the SplitView
+        \endlist
+    \endlist
+
     Stack-based navigation model makes it simple to provide hierarchical navigation within an application.
     When the application is required to provide a page of content, a new page can be pushed into the
     SplitView; if a user requests to return to the previous page, the current page can be popped to reveal
     the previous page. Otherwise, another page can be pushed into the SplitView to navigate deeper into the
     user interface hierarchy, and so on.
-
-    SplitView can be configured to display one or more items from the top of the stack. This, for example,
-    can be used to display a single top-most page in portrait orientation, and multiple top-most pages in
-    landscape orientation.
 
     \code
     splitView.pop()
@@ -25,9 +33,11 @@
     splitView.pop(someItem, SplitView.Immediate)
     \endcode
 
-    The following code example demonstrates pushing and popping items from the SplitView:
+    SplitView can be configured to display one or more items from the top of the stack. This, for example,
+    can be used to display a single top-most page in portrait orientation, and multiple top-most pages in
+    landscape orientation.
 
-    \qml
+     \qml
     import QtQuick 2.0
     import Sailfish.Silica 1.0
     import Aurora.Controls 1.0
@@ -79,6 +89,8 @@
         }
     }
     \endqml
+
+    The following code example demonstrates pushing and popping items from the SplitView
 
     \section1 Single- and Multi-Item Modes
     Current SplitView mode is defined by \l firstActiveItem and \l lastActiveItem properties. The first one
@@ -146,18 +158,6 @@
     splitters.
 
     When positioning items, SplitView sets their width according to the following algorithm:
-
-    \list G
-    \li If the SplitView is in single-item mode, the item's width is set to the SplitView width
-    \li If the SplitView is in multi-item mode:
-        \list
-        \li For active items, except for the last one, the preferred width is set
-        \li If a pinned item is displayed and overlaps the first active item, the width of the first active
-            item is set to the width of the pinned item
-        \li The width of the last item is set equal to the width of the remaining free space between the right
-            edge of the penultimate item and the left edge of the SplitView
-        \endlist
-    \endlist
 
     The height of the items is set equal to the SplitView height.
 

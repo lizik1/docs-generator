@@ -1,7 +1,7 @@
-import { Node, nodeNames } from "./AST/node";
 import Token from "./token";
 import TokenType, { tokenNames, tokenTypesList } from "./token-type";
 import { LinksMapType } from "./types";
+import { Node, nodeNames } from "./AST/node";
 
 export const linksMap: LinksMapType = {};
 
@@ -153,6 +153,25 @@ export default class Parser {
           groupNode.addChild(qmlSignalNode);
         } else {
           blockNode.addChild(qmlSignalNode);
+        }
+      } else if (token.type.name === tokenNames.qmlAttachedProperty) {
+        const { qmlAttachedPropertyNode, group } = this.parseQmlAttachedProperty();
+        if (group) {
+          if (!groupNode) {
+            groupNode = new Node(nodeNames.groupNode, group);
+            blockNode.addChild(groupNode);
+            linksMap[`${groupNode.value}`] = {
+              target: `${groupNode.value}`,
+              desc: `${groupNode.value}`,
+              type: linksTypes.method,
+              lb: null,
+              rb: null,
+              args: null,
+            };
+          }
+          groupNode.addChild(qmlAttachedPropertyNode);
+        } else {
+          blockNode.addChild(qmlAttachedPropertyNode);
         }
       } else if (token.type.name === tokenNames.qmlMethod) {
         const { qmlMethodNode, group } = this.parseQmlMethod();
@@ -311,58 +330,47 @@ export default class Parser {
    */
 
   private parseList(): Node {
-    const listNode = new Node(nodeNames.list);
+    const list = this.require(tokenTypesList.list);
+    const listNode = new Node(nodeNames.list, list.text);
 
-    while (this.pos < this.tokens.length) {
-      const nextToken = this.tokens[this.pos];
-      if (this.conditionTextStartsWithN(nextToken)) {
-        break;
-      } else if (nextToken.type.name === tokenNames.word) {
-        const numberingNode = new Node(nodeNames.numbering, nextToken.text);
-        listNode.addChild(numberingNode);
-        this.pos++;
-        break;
-      }
-      this.pos++;
+    const value = this.tokens[this.pos];
+    if (!this.conditionTextStartsWithN(value)) {
+      const numberingValue = this.require(tokenTypesList.word);
+      const numberingNode = new Node(nodeNames.numbering, numberingValue.text);
+      listNode.addChild(numberingNode);
     }
+    this.skipSpace();
 
     while (this.pos < this.tokens.length) {
       const token = this.tokens[this.pos];
-
       if (token.type.name === tokenNames.li) {
         const liNode = new Node(nodeNames.li, token.text);
-
-        this.require(tokenTypesList.li);
+        const liValue = this.parseLi();
+        liNode.addChild(liValue);
         listNode.addChild(liNode);
-
-        this.parseText(
-          liNode,
-          (token) => token.type.name === tokenNames.endlist || token.type.name === tokenNames.li,
-        );
-
-        // while (this.pos < this.tokens.length) {
-        //   const curToken = this.tokens[this.pos];
-
-        //   if (curToken.type.name === tokenNames.endlist) {
-        //     break;
-        //   }
-        //   this.parseText(
-        //     liNode,
-        //     (token) => token.type.name === tokenNames.endlist || token.type.name === tokenNames.li,
-        //   );
-        //   break;
-        // }
-        
-      } else {
+      } else if (token.type.name === tokenNames.endlist) {
         this.pos++;
+        break;
       }
     }
-
-    console.log(this.tokens[this.pos]);
-
     return listNode;
   }
 
+  private parseLi(): Node {
+    this.require(tokenTypesList.li);
+    const liValue = new Node(nodeNames.text);
+    this.parseText(
+      liValue,
+      (token) => token.type.name === tokenNames.endlist || token.type.name === tokenNames.li,
+    );
+    return liValue;
+  }
+
+  /**
+   * Метод для парсинга кода
+   * @param endToken
+   * @returns
+   */
   private parseCode(endToken: string) {
     const params = {
       endQml: {
@@ -392,7 +400,7 @@ export default class Parser {
   /**
    * Условие, что токен начинается с \n
    */
-  private conditionTextStartsWithN = (token: Token) => token.text.startsWith("\n");
+  private conditionTextStartsWithN = (token: Token) => token.text.includes("\n");
 
   /**
    * Условие, что у токена тип endqml
@@ -677,8 +685,6 @@ export default class Parser {
    * Метод для парсинга qmlProperty
    */
   private parseQmlProperty(): { qmlPropertyNode: Node; group: string | null } {
-    let group = null;
-
     this.require(tokenTypesList.qmlProperty);
     const qmlPropertyNode = new Node(nodeNames.qmlProperty);
 
@@ -686,12 +692,22 @@ export default class Parser {
     if (typeToken) {
       qmlPropertyNode.addChild(new Node(nodeNames.type, typeToken.text));
     }
+    const { fullObjectNameNode, group } = this.parseProperty();
 
+    qmlPropertyNode.addChild(fullObjectNameNode);
+
+    return { qmlPropertyNode, group };
+  }
+
+  /**
+   * Метод для парсинга свойств
+   */
+  private parseProperty(): { fullObjectNameNode: Node; group: string | null } {
+    let group = null;
     const fullObjectNameNode = new Node(nodeNames.fullObjectName);
+
     const scopeName = this.require(tokenTypesList.word);
-
     this.require(tokenTypesList.scopeResolution);
-
     const objectName = this.require(tokenTypesList.word);
 
     const propertyGroupAndName = objectName.text.split(".");
@@ -704,9 +720,6 @@ export default class Parser {
     if (group) {
       fullObjectNameNode.addChild(new Node(nodeNames.groupNode, group));
     }
-
-    qmlPropertyNode.addChild(fullObjectNameNode);
-
     // добавляем ссылку на этот блок
     linksMap[`${scopeName.text}::${objectName.text}`] = {
       target: `${objectName.text}`,
@@ -718,7 +731,25 @@ export default class Parser {
       args: null,
     };
 
-    return { qmlPropertyNode, group };
+    return { fullObjectNameNode, group };
+  }
+
+  /**
+   * Метод для парсинга QmlAttachedProperty
+   */
+  private parseQmlAttachedProperty(): { qmlAttachedPropertyNode: Node; group: string | null } {
+    this.require(tokenTypesList.qmlAttachedProperty);
+    const qmlAttachedPropertyNode = new Node(nodeNames.qmlAttachedProperty);
+
+    const typeToken = this.match(tokenTypesList.word);
+    if (typeToken) {
+      qmlAttachedPropertyNode.addChild(new Node(nodeNames.type, typeToken.text));
+    }
+    const { fullObjectNameNode, group } = this.parseProperty();
+
+    qmlAttachedPropertyNode.addChild(fullObjectNameNode);
+
+    return { qmlAttachedPropertyNode, group };
   }
 
   /**
@@ -801,7 +832,9 @@ export default class Parser {
   private parseText(node: Node, exitCondition?: (token: Token) => boolean): Node {
     while (this.pos < this.tokens.length) {
       const token = this.tokens[this.pos];
-      if (token.type.name === tokenNames.l) {
+      if (exitCondition && exitCondition(token)) {
+        break;
+      } else if (token.type.name === tokenNames.l) {
         const l = this.parseL();
         node.addChild(l);
       } else if (token.type.name === tokenNames.qml) {
@@ -831,11 +864,7 @@ export default class Parser {
       } else if (this.isTokenAllowed(token)) {
         this.pos++;
         node.addChild(new Node(token.type.name, token.text));
-      } else if (
-        token.text.startsWith("\\") ||
-        token.type.name === tokenNames.blockEnd ||
-        (exitCondition && exitCondition(token))
-      ) {
+      } else if (token.text.startsWith("\\") || token.type.name === tokenNames.blockEnd) {
         break;
       } else {
         node.addChild(new Node(token.type.name, token.text));

@@ -1,14 +1,14 @@
 import path from "node:path";
 
 import { Node, nodeNames } from "../AST/node";
-import { dedent } from "../lib";
-import { linksMap } from "../parser";
-import { tokenNames } from "../token-type";
 import { Object, ObjectType } from "../types";
+import { dedent } from "../lib";
 import { extractMethods } from "./extract-methods";
 import { extractProperties } from "./extract-properties";
 import { extractQmlType } from "./extract-qmltype";
 import { extractSignals } from "./extract-signals";
+import { linksMap } from "../parser";
+import { tokenNames } from "../token-type";
 
 /**
  * виды контента
@@ -25,6 +25,7 @@ const propsKeys = {
  */
 const codeTypes = {
   qml: "qml",
+  cpp: "cpp",
 };
 
 /**
@@ -493,13 +494,13 @@ export default class MarkdownTemplate {
     const textLength = text.children.length ?? 0;
     while (pos < textLength) {
       const token = text.children[pos];
-      if (token.type === tokenNames.c) {
+      if (token.type === nodeNames.c) {
         procText += this.renderC(token);
         pos++;
-      } else if (token.type === tokenNames.image) {
+      } else if (token.type === nodeNames.image) {
         procText += this.renderImage(token);
         pos++;
-      } else if (token.type === tokenNames.b) {
+      } else if (token.type === nodeNames.b) {
         procText += this.renderB(token);
         pos++;
       }
@@ -517,16 +518,21 @@ export default class MarkdownTemplate {
       //   procText += this.renderLinks(target, desc, linkScope ?? null, type ?? "");
       // }
       // }
-      // else if (token.type === tokenNames.qml) {
-      //   // console.log(token);
-      //   const codeType = codeTypes.qml;
-      //   pos++;
+      else if (token.type === nodeNames.qmlCode) {
+        const codeType = codeTypes.qml;
+        pos++;
 
-      //   const { codeStr: code, pos: curPos } = this.renderCode(text, pos, textLength, codeType);
-      //   procText += code;
-      //   pos = curPos;
-      // }
-      else if (token.type === tokenNames.l) {
+        const { codeStr: code, pos: curPos } = this.renderCode(text, pos, textLength, codeType);
+        procText += code;
+        pos = curPos;
+      } else if (token.type === nodeNames.cppCode) {
+        const codeType = codeTypes.cpp;
+        pos++;
+
+        const { codeStr: code, pos: curPos } = this.renderCode(text, pos, textLength, codeType);
+        procText += code;
+        pos = curPos;
+      } else if (token.type === nodeNames.l) {
         procText += this.renderL(token);
         pos++;
       } else {

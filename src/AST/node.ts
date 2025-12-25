@@ -4,6 +4,7 @@
 export const nodeNames = {
   block: "Block",
   qmlProperty: "QmlProperty",
+  qmlAttachedProperty: "QmlAttachedProperty",
   qmlSignal: "QmlSignal",
   qmlMethod: "QmlMethod",
   qmlAttachedMethod: "QmlAttachedMethod",
